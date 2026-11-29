@@ -1716,7 +1716,7 @@
       "area_max": 95,
       "area_min": 25,
       "code": "SA",
-      "count": 83,
+      "count": 80,
       "data_code": "SA",
       "district": "Sakura",
       "first_seen": "2026-10-30",
@@ -1740,16 +1740,16 @@
           "price_min": 8000000
         },
         {
-          "count": 17,
-          "name": "Studio",
-          "price_max": 8500000,
-          "price_min": 5500000
-        },
-        {
           "count": 14,
           "name": "1 Ngủ",
           "price_max": 10000000,
           "price_min": 6500000
+        },
+        {
+          "count": 14,
+          "name": "Studio",
+          "price_max": 8500000,
+          "price_min": 5500000
         },
         {
           "count": 8,
