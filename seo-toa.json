@@ -608,7 +608,7 @@
       "area_max": 76,
       "area_min": 28,
       "code": "IMPERIA",
-      "count": 48,
+      "count": 49,
       "data_code": "Imperia",
       "district": "Imperia",
       "first_seen": "2026-10-30",
@@ -622,7 +622,7 @@
         {
           "count": 12,
           "name": "1 Ngủ",
-          "price_max": 11000000,
+          "price_max": 10500000,
           "price_min": 7500000
         },
         {
@@ -632,7 +632,7 @@
           "price_min": 9000000
         },
         {
-          "count": 10,
+          "count": 11,
           "name": "2 Ngủ +",
           "price_max": 15000000,
           "price_min": 10000000
@@ -655,7 +655,7 @@
       "area_max": 93,
       "area_min": 30,
       "code": "LUMIERE",
-      "count": 96,
+      "count": 98,
       "data_code": "Lumiere",
       "district": "Lumiere",
       "first_seen": "2026-10-30",
@@ -667,7 +667,7 @@
       "price_min": 8000000,
       "types": [
         {
-          "count": 46,
+          "count": 47,
           "name": "2 Ngủ",
           "price_max": 22000000,
           "price_min": 10000000
@@ -679,9 +679,9 @@
           "price_min": 9000000
         },
         {
-          "count": 13,
+          "count": 14,
           "name": "2 Ngủ +",
-          "price_max": 18500000,
+          "price_max": 19000000,
           "price_min": 12500000
         },
         {

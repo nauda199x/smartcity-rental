@@ -7855,6 +7855,14 @@
   "phan_khu": "Imperia",
   "toa": "Imperia"
  },
+ "cho-thue-can-ho-2-ngu-imperia-62m2-tt-2np-6674": {
+  "dien_tich": 62,
+  "loai": "2 Ngủ +",
+  "ma": "TT.2NP.6674",
+  "ngay_xuat_hien": "2026-11-29",
+  "phan_khu": "Imperia",
+  "toa": "Imperia"
+ },
  "cho-thue-can-ho-2-ngu-imperia-63m2-ct-2n-271": {
   "dien_tich": 63,
   "loai": "2 Ngủ +",
@@ -8252,6 +8260,14 @@
   "loai": "2 Ngủ",
   "ma": "TT.2N.5638",
   "ngay_xuat_hien": "2026-10-30",
+  "phan_khu": "Lumiere",
+  "toa": "Lumiere"
+ },
+ "cho-thue-can-ho-2-ngu-lumiere-52m2-tt-2n-6673": {
+  "dien_tich": 52,
+  "loai": "2 Ngủ",
+  "ma": "TT.2N.6673",
+  "ngay_xuat_hien": "2026-11-29",
   "phan_khu": "Lumiere",
   "toa": "Lumiere"
  },
@@ -9748,6 +9764,14 @@
   "loai": "2 Ngủ +",
   "ma": "TT.2NP.5549",
   "ngay_xuat_hien": "2026-10-30",
+  "phan_khu": "Lumiere",
+  "toa": "Lumiere"
+ },
+ "cho-thue-can-ho-2-ngu-lumiere-74m2-tt-2np-6672": {
+  "dien_tich": 74,
+  "loai": "2 Ngủ +",
+  "ma": "TT.2NP.6672",
+  "ngay_xuat_hien": "2026-11-29",
   "phan_khu": "Lumiere",
   "toa": "Lumiere"
  },
