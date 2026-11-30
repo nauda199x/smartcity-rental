@@ -10,7 +10,7 @@
       "url": "/",
       "label": "Trang thuê Smart City",
       "reason": "landing chính cho cụm từ khóa thuê Smart City",
-      "inbound_pages": 1829,
+      "inbound_pages": 1830,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -20,7 +20,7 @@
       "url": "/can-ho/",
       "label": "Căn hộ đang cho thuê",
       "reason": "hub URL chi tiết căn active",
-      "inbound_pages": 1776,
+      "inbound_pages": 1777,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -30,7 +30,7 @@
       "url": "/studio/",
       "label": "Thuê Studio",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1817,
+      "inbound_pages": 1818,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -50,7 +50,7 @@
       "url": "/1pn-plus/",
       "label": "Thuê 1PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1817,
+      "inbound_pages": 1818,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -60,7 +60,7 @@
       "url": "/2pn/",
       "label": "Thuê 2PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1817,
+      "inbound_pages": 1818,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -80,7 +80,7 @@
       "url": "/3pn/",
       "label": "Thuê 3PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1817,
+      "inbound_pages": 1818,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -90,7 +90,7 @@
       "url": "/bang-gia-thue-vinhomes-smart-city.html",
       "label": "Bảng giá thuê",
       "reason": "intent giá thuê có dữ liệu thực tế",
-      "inbound_pages": 1819,
+      "inbound_pages": 1820,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -368,7 +368,16 @@
       "tower": "G1",
       "type": "2 Ngủ",
       "district": "Sola Park",
-      "inbound_pages": 5
+      "inbound_pages": 3
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-55m2-ct-2n2-650/",
+      "first_seen": "2026-11-30",
+      "code": "CT.2N2.650",
+      "tower": "G1",
+      "type": "2 Ngủ",
+      "district": "Sola Park",
+      "inbound_pages": 11
     },
     {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-55m2-ct-2n2-649/",
@@ -377,7 +386,7 @@
       "tower": "G1",
       "type": "2 Ngủ",
       "district": "Sola Park",
-      "inbound_pages": 10
+      "inbound_pages": 11
     },
     {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-55m2-ct-2n2-647/",
@@ -386,7 +395,7 @@
       "tower": "G1",
       "type": "2 Ngủ",
       "district": "Sola Park",
-      "inbound_pages": 10
+      "inbound_pages": 11
     },
     {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-54m2-tt-2n-6679/",
@@ -413,16 +422,7 @@
       "tower": "G1",
       "type": "2 Ngủ",
       "district": "Sola Park",
-      "inbound_pages": 10
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-2-ngu-sapphire-64m2-tt-2np-6687/",
-      "first_seen": "2026-11-30",
-      "code": "TT.2NP.6687",
-      "tower": "S1",
-      "type": "2 Ngủ +",
-      "district": "Sapphire",
-      "inbound_pages": 8
+      "inbound_pages": 9
     }
   ],
   "district_inventory": {
