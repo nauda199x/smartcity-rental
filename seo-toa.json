@@ -702,7 +702,7 @@
       "area_max": 80,
       "area_min": 27,
       "code": "MAS",
-      "count": 113,
+      "count": 114,
       "data_code": "MAS",
       "district": "Masteri",
       "first_seen": "2026-10-30",
@@ -720,7 +720,7 @@
           "price_min": 8000000
         },
         {
-          "count": 23,
+          "count": 24,
           "name": "2 Ngủ",
           "price_max": 16000000,
           "price_min": 10000000
@@ -1370,7 +1370,7 @@
       "area_max": 94,
       "area_min": 24,
       "code": "S3",
-      "count": 35,
+      "count": 34,
       "data_code": "S3",
       "district": "Sapphire",
       "first_seen": "2026-10-30",
@@ -1382,7 +1382,7 @@
       "price_min": 5000000,
       "types": [
         {
-          "count": 13,
+          "count": 12,
           "name": "Studio",
           "price_max": 8500000,
           "price_min": 5000000
@@ -1417,7 +1417,7 @@
       "area_max": 80,
       "area_min": 25,
       "code": "S301",
-      "count": 13,
+      "count": 12,
       "data_code": "S301",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1429,7 +1429,7 @@
       "price_min": 5500000,
       "types": [
         {
-          "count": 7,
+          "count": 6,
           "name": "Studio",
           "price_max": 7500000,
           "price_min": 5500000
@@ -1781,7 +1781,7 @@
       "area_max": 63,
       "area_min": 28,
       "code": "SA1",
-      "count": 7,
+      "count": 8,
       "data_code": "SA1",
       "district": "Sakura",
       "first_seen": "2026-09-10",
@@ -1793,7 +1793,7 @@
       "price_min": 5600000,
       "types": [
         {
-          "count": 4,
+          "count": 5,
           "name": "Studio",
           "price_max": 6000000,
           "price_min": 5600000
