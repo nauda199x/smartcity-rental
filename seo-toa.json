@@ -151,7 +151,7 @@
       "area_max": 82,
       "area_min": 27,
       "code": "GS",
-      "count": 66,
+      "count": 67,
       "data_code": "GS",
       "district": "Miami",
       "first_seen": "2026-10-30",
@@ -169,16 +169,16 @@
           "price_min": 8000000
         },
         {
+          "count": 14,
+          "name": "2 Ngủ +",
+          "price_max": 14000000,
+          "price_min": 9000000
+        },
+        {
           "count": 13,
           "name": "1 Ngủ",
           "price_max": 11000000,
           "price_min": 6500000
-        },
-        {
-          "count": 13,
-          "name": "2 Ngủ +",
-          "price_max": 14000000,
-          "price_min": 9000000
         },
         {
           "count": 12,
@@ -608,7 +608,7 @@
       "area_max": 76,
       "area_min": 28,
       "code": "IMPERIA",
-      "count": 49,
+      "count": 50,
       "data_code": "Imperia",
       "district": "Imperia",
       "first_seen": "2026-10-30",
@@ -632,7 +632,7 @@
           "price_min": 9000000
         },
         {
-          "count": 11,
+          "count": 12,
           "name": "2 Ngủ +",
           "price_max": 15000000,
           "price_min": 10000000
@@ -931,7 +931,7 @@
       "area_max": 75,
       "area_min": 28,
       "code": "S1",
-      "count": 54,
+      "count": 55,
       "data_code": "S1",
       "district": "Sapphire",
       "first_seen": "2026-10-30",
@@ -949,16 +949,16 @@
           "price_min": 5500000
         },
         {
+          "count": 13,
+          "name": "2 Ngủ +",
+          "price_max": 12000000,
+          "price_min": 8000000
+        },
+        {
           "count": 12,
           "name": "2 Ngủ",
           "price_max": 10000000,
           "price_min": 7000000
-        },
-        {
-          "count": 12,
-          "name": "2 Ngủ +",
-          "price_max": 12000000,
-          "price_min": 8000000
         },
         {
           "count": 9,
@@ -1171,7 +1171,7 @@
       "area_max": 75,
       "area_min": 31,
       "code": "S2",
-      "count": 29,
+      "count": 30,
       "data_code": "S2",
       "district": "Sapphire",
       "first_seen": "2026-10-30",
@@ -1183,7 +1183,7 @@
       "price_min": 6800000,
       "types": [
         {
-          "count": 13,
+          "count": 14,
           "name": "2 Ngủ",
           "price_max": 10500000,
           "price_min": 8000000
@@ -1933,7 +1933,7 @@
       "area_max": 84,
       "area_min": 25,
       "code": "TC",
-      "count": 85,
+      "count": 86,
       "data_code": "TC",
       "district": "Canopy",
       "first_seen": "2026-10-30",
@@ -1942,7 +1942,7 @@
       "name": "TC Canopy",
       "path": "/tc-canopy-smart-city/",
       "price_max": 18000000,
-      "price_min": 6000000,
+      "price_min": 5500000,
       "types": [
         {
           "count": 28,
@@ -1960,7 +1960,7 @@
           "count": 17,
           "name": "Studio",
           "price_max": 9000000,
-          "price_min": 6000000
+          "price_min": 5500000
         },
         {
           "count": 12,
@@ -1969,7 +1969,7 @@
           "price_min": 11000000
         },
         {
-          "count": 10,
+          "count": 11,
           "name": "2 Ngủ +",
           "price_max": 15000000,
           "price_min": 9000000
