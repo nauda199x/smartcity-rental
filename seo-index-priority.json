@@ -10,7 +10,7 @@
       "url": "/",
       "label": "Trang thuê Smart City",
       "reason": "landing chính cho cụm từ khóa thuê Smart City",
-      "inbound_pages": 1830,
+      "inbound_pages": 1832,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -20,7 +20,7 @@
       "url": "/can-ho/",
       "label": "Căn hộ đang cho thuê",
       "reason": "hub URL chi tiết căn active",
-      "inbound_pages": 1777,
+      "inbound_pages": 1779,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -30,7 +30,7 @@
       "url": "/studio/",
       "label": "Thuê Studio",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1818,
+      "inbound_pages": 1820,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -50,7 +50,7 @@
       "url": "/1pn-plus/",
       "label": "Thuê 1PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1818,
+      "inbound_pages": 1820,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -60,7 +60,7 @@
       "url": "/2pn/",
       "label": "Thuê 2PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1818,
+      "inbound_pages": 1820,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -80,7 +80,7 @@
       "url": "/3pn/",
       "label": "Thuê 3PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1818,
+      "inbound_pages": 1820,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -90,7 +90,7 @@
       "url": "/bang-gia-thue-vinhomes-smart-city.html",
       "label": "Bảng giá thuê",
       "reason": "intent giá thuê có dữ liệu thực tế",
-      "inbound_pages": 1820,
+      "inbound_pages": 1822,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -100,7 +100,7 @@
       "url": "/sapphire/",
       "label": "Thuê Sapphire",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 336,
+      "inbound_pages": 337,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -272,6 +272,15 @@
       "inbound_pages": 9
     },
     {
+      "url": "/can-ho/cho-thue-can-ho-studio-sapphire-28m2-ct-stu-1123/",
+      "first_seen": "2026-11-30",
+      "code": "CT.Stu.1123",
+      "tower": "S402",
+      "type": "Studio",
+      "district": "Sapphire",
+      "inbound_pages": 12
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-studio-sapphire-28m2-ct-stu-1120/",
       "first_seen": "2026-11-30",
       "code": "CT.Stu.1120",
@@ -281,13 +290,22 @@
       "inbound_pages": 10
     },
     {
+      "url": "/can-ho/cho-thue-can-ho-studio-imperia-31m2-ct-stu-1122/",
+      "first_seen": "2026-11-30",
+      "code": "CT.Stu.1122",
+      "tower": "I2",
+      "type": "Studio",
+      "district": "Imperia",
+      "inbound_pages": 13
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-studio-imperia-28m2-ct-stu-1119/",
       "first_seen": "2026-11-30",
       "code": "CT.Stu.1119",
       "tower": "I5",
       "type": "Studio",
       "district": "Imperia",
-      "inbound_pages": 12
+      "inbound_pages": 11
     },
     {
       "url": "/can-ho/cho-thue-can-ho-3-ngu-sapphire-75m2-ct-3n-255/",
@@ -405,34 +423,16 @@
       "type": "2 Ngủ",
       "district": "Sola Park",
       "inbound_pages": 3
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-54m2-ct-2n2-646/",
-      "first_seen": "2026-11-30",
-      "code": "CT.2N2.646",
-      "tower": "G1",
-      "type": "2 Ngủ",
-      "district": "Sola Park",
-      "inbound_pages": 10
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-54m2-ct-2n2-645/",
-      "first_seen": "2026-11-30",
-      "code": "CT.2N2.645",
-      "tower": "G1",
-      "type": "2 Ngủ",
-      "district": "Sola Park",
-      "inbound_pages": 9
     }
   ],
   "district_inventory": {
-    "Sapphire": 266,
+    "Sapphire": 267,
     "Masteri": 194,
     "Lumiere": 161,
     "Canopy": 132,
     "Sakura": 124,
     "Miami": 122,
-    "Imperia": 96,
+    "Imperia": 97,
     "Tonkin": 41
   },
   "summary": {

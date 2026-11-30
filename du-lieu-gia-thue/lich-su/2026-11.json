@@ -1,10 +1,10 @@
 {
   "updated": "2026-11-30",
   "source": "data.json",
-  "active_count": 1257,
+  "active_count": 1259,
   "min_sample": 3,
   "overall": {
-    "n": 1257,
+    "n": 1259,
     "min": 5000000,
     "max": 23000000,
     "median": 9500000
@@ -41,7 +41,7 @@
       "median": 13000000.0
     },
     "Studio": {
-      "n": 218,
+      "n": 220,
       "min": 5000000,
       "max": 11500000,
       "median": 7000000.0
@@ -55,10 +55,10 @@
       "median": 10500000.0
     },
     "Imperia": {
-      "n": 46,
+      "n": 47,
       "min": 7000000,
       "max": 17500000,
-      "median": 10000000.0
+      "median": 10000000
     },
     "Lumiere": {
       "n": 63,
@@ -85,10 +85,10 @@
       "median": 10000000.0
     },
     "Sapphire": {
-      "n": 266,
+      "n": 267,
       "min": 5000000,
       "max": 17000000,
-      "median": 9000000.0
+      "median": 9000000
     },
     "Sola Park": {
       "n": 269,
@@ -111,7 +111,7 @@
       "median": 9500000.0
     },
     "Full nội thất": {
-      "n": 642,
+      "n": 644,
       "min": 5800000,
       "max": 23000000,
       "median": 10500000.0
@@ -395,10 +395,10 @@
       "zone": "Imperia",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 6,
+      "n": 7,
       "min": 7000000,
       "max": 7500000,
-      "median": 7350000.0
+      "median": 7300000
     },
     {
       "zone": "Lumiere",
@@ -1214,10 +1214,10 @@
       "zone": "Sapphire",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 50,
+      "n": 51,
       "min": 5800000,
       "max": 8500000,
-      "median": 7000000.0
+      "median": 7000000
     },
     {
       "zone": "Sapphire",
