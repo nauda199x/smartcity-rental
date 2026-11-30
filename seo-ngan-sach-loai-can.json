@@ -1,6 +1,6 @@
 {
   "1pn-10-12-trieu": {
-    "count": 34,
+    "count": 33,
     "created": "2026-09-12",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -40,7 +40,7 @@
     "updated": "2026-11-30"
   },
   "2pn-12-15-trieu": {
-    "count": 60,
+    "count": 59,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -48,7 +48,7 @@
     "updated": "2026-11-30"
   },
   "2pn-plus-10-12-trieu": {
-    "count": 102,
+    "count": 101,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ +",
