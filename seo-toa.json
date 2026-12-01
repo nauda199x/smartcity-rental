@@ -160,7 +160,7 @@
       "name": "GS Miami",
       "path": "/gs-miami-smart-city/",
       "price_max": 18000000,
-      "price_min": 5000000,
+      "price_min": 4500000,
       "types": [
         {
           "count": 20,
@@ -190,7 +190,7 @@
           "count": 8,
           "name": "Studio",
           "price_max": 8000000,
-          "price_min": 5000000
+          "price_min": 4500000
         }
       ]
     },
