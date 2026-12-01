@@ -1743,6 +1743,14 @@
   "phan_khu": "Lumiere",
   "toa": "Lumiere"
  },
+ "cho-thue-can-ho-1-ngu-lumiere-48m2-tt-1n-6697": {
+  "dien_tich": 48,
+  "loai": "1 Ngủ",
+  "ma": "TT.1N.6697",
+  "ngay_xuat_hien": "2026-12-01",
+  "phan_khu": "Lumiere",
+  "toa": "Lumiere"
+ },
  "cho-thue-can-ho-1-ngu-masteri-41m2-ct-1n-446": {
   "dien_tich": 41,
   "loai": "1 Ngủ +",
@@ -4566,6 +4574,14 @@
   "ngay_xuat_hien": "2026-11-29",
   "phan_khu": "Sapphire",
   "toa": "S3"
+ },
+ "cho-thue-can-ho-1-ngu-sapphire-43m2-tt-1n-6704": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ",
+  "ma": "TT.1N.6704",
+  "ngay_xuat_hien": "2026-12-01",
+  "phan_khu": "Sapphire",
+  "toa": "S4"
  },
  "cho-thue-can-ho-1-ngu-sapphire-48m2-cc29": {
   "dien_tich": 48,
@@ -10455,6 +10471,14 @@
   "phan_khu": "Masteri",
   "toa": "MAS"
  },
+ "cho-thue-can-ho-2-ngu-masteri-60m2-tt-2n-6702": {
+  "dien_tich": 60,
+  "loai": "2 Ngủ",
+  "ma": "TT.2N.6702",
+  "ngay_xuat_hien": "2026-12-01",
+  "phan_khu": "Masteri",
+  "toa": "MAS"
+ },
  "cho-thue-can-ho-2-ngu-masteri-61m2-ct-2n2-537": {
   "dien_tich": 61,
   "loai": "2 Ngủ",
@@ -11751,6 +11775,14 @@
   "phan_khu": "Miami",
   "toa": "GS"
  },
+ "cho-thue-can-ho-2-ngu-miami-63m2-tt-2n-6699": {
+  "dien_tich": 63,
+  "loai": "2 Ngủ",
+  "ma": "TT.2N.6699",
+  "ngay_xuat_hien": "2026-12-01",
+  "phan_khu": "Miami",
+  "toa": "GS"
+ },
  "cho-thue-can-ho-2-ngu-miami-63m2-tt-2np-4903": {
   "dien_tich": 63,
   "loai": "2 Ngủ +",
@@ -11828,6 +11860,14 @@
   "loai": "2 Ngủ +",
   "ma": "TT.2NP.6399",
   "ngay_xuat_hien": "2026-11-20",
+  "phan_khu": "Miami",
+  "toa": "GS"
+ },
+ "cho-thue-can-ho-2-ngu-miami-63m2-tt-2np-6698": {
+  "dien_tich": 63,
+  "loai": "2 Ngủ +",
+  "ma": "TT.2NP.6698",
+  "ngay_xuat_hien": "2026-12-01",
   "phan_khu": "Miami",
   "toa": "GS"
  },
@@ -13326,6 +13366,14 @@
   "ngay_xuat_hien": "2026-11-30",
   "phan_khu": "Sapphire",
   "toa": "S2"
+ },
+ "cho-thue-can-ho-2-ngu-sapphire-54m2-tt-2n-6695": {
+  "dien_tich": 54,
+  "loai": "2 Ngủ",
+  "ma": "TT.2N.6695",
+  "ngay_xuat_hien": "2026-12-01",
+  "phan_khu": "Sapphire",
+  "toa": "S1"
  },
  "cho-thue-can-ho-2-ngu-sapphire-55m2-ct-2n1-150": {
   "dien_tich": 55,
@@ -17207,6 +17255,14 @@
   "phan_khu": "Sola Park",
   "toa": "SolaPark"
  },
+ "cho-thue-can-ho-2-ngu-sola-park-64m2-tt-2np-6696": {
+  "dien_tich": 64,
+  "loai": "2 Ngủ +",
+  "ma": "TT.2NP.6696",
+  "ngay_xuat_hien": "2026-12-01",
+  "phan_khu": "Sola Park",
+  "toa": "SolaPark"
+ },
  "cho-thue-can-ho-2-ngu-tonkin-59m2-tt-2n-5986": {
   "dien_tich": 59,
   "loai": "2 Ngủ",
@@ -18108,6 +18164,14 @@
   "loai": "3 Ngủ",
   "ma": "TT.3N.6134",
   "ngay_xuat_hien": "2026-11-10",
+  "phan_khu": "Masteri",
+  "toa": "MAS"
+ },
+ "cho-thue-can-ho-3-ngu-masteri-74m2-tt-3n-6694": {
+  "dien_tich": 74,
+  "loai": "3 Ngủ",
+  "ma": "TT.3N.6694",
+  "ngay_xuat_hien": "2026-12-01",
   "phan_khu": "Masteri",
   "toa": "MAS"
  },
@@ -22791,6 +22855,14 @@
   "phan_khu": "Sakura",
   "toa": "SA"
  },
+ "cho-thue-can-ho-studio-sakura-34m2-tt-st-6700": {
+  "dien_tich": 34,
+  "loai": "Studio",
+  "ma": "TT.ST.6700",
+  "ngay_xuat_hien": "2026-12-01",
+  "phan_khu": "Sakura",
+  "toa": "SA"
+ },
  "cho-thue-can-ho-studio-sakura-36m2-ct-stu-917": {
   "dien_tich": 36,
   "loai": "Studio",
@@ -24110,6 +24182,14 @@
   "ngay_xuat_hien": "2026-11-28",
   "phan_khu": "Sapphire",
   "toa": "S1"
+ },
+ "cho-thue-can-ho-studio-sapphire-32m2-tt-st-6703": {
+  "dien_tich": 32,
+  "loai": "Studio",
+  "ma": "TT.ST.6703",
+  "ngay_xuat_hien": "2026-12-01",
+  "phan_khu": "Sapphire",
+  "toa": "S2"
  },
  "cho-thue-can-ho-studio-sapphire-34m2-ct-stu-1001": {
   "dien_tich": 34,
