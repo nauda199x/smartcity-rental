@@ -10,7 +10,7 @@
       "url": "/",
       "label": "Trang thuê Smart City",
       "reason": "landing chính cho cụm từ khóa thuê Smart City",
-      "inbound_pages": 1844,
+      "inbound_pages": 1847,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -20,7 +20,7 @@
       "url": "/can-ho/",
       "label": "Căn hộ đang cho thuê",
       "reason": "hub URL chi tiết căn active",
-      "inbound_pages": 1791,
+      "inbound_pages": 1794,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -30,7 +30,7 @@
       "url": "/studio/",
       "label": "Thuê Studio",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1832,
+      "inbound_pages": 1835,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -50,7 +50,7 @@
       "url": "/1pn-plus/",
       "label": "Thuê 1PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1832,
+      "inbound_pages": 1835,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -60,7 +60,7 @@
       "url": "/2pn/",
       "label": "Thuê 2PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1832,
+      "inbound_pages": 1835,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -70,7 +70,7 @@
       "url": "/2pn-plus/",
       "label": "Thuê 2PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 348,
+      "inbound_pages": 347,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -80,7 +80,7 @@
       "url": "/3pn/",
       "label": "Thuê 3PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1832,
+      "inbound_pages": 1835,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -90,7 +90,7 @@
       "url": "/bang-gia-thue-vinhomes-smart-city.html",
       "label": "Bảng giá thuê",
       "reason": "intent giá thuê có dữ liệu thực tế",
-      "inbound_pages": 1834,
+      "inbound_pages": 1837,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -100,7 +100,7 @@
       "url": "/sapphire/",
       "label": "Thuê Sapphire",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 335,
+      "inbound_pages": 336,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -263,13 +263,22 @@
       "inbound_pages": 13
     },
     {
+      "url": "/can-ho/cho-thue-can-ho-3-ngu-sola-park-75m2-ct-3n-265/",
+      "first_seen": "2026-12-01",
+      "code": "CT.3N.265",
+      "tower": "G1",
+      "type": "3 Ngủ",
+      "district": "Sola Park",
+      "inbound_pages": 8
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-3-ngu-sola-park-75m2-ct-3n-264/",
       "first_seen": "2026-12-01",
       "code": "CT.3N.264",
       "tower": "G1",
       "type": "3 Ngủ",
       "district": "Sola Park",
-      "inbound_pages": 6
+      "inbound_pages": 7
     },
     {
       "url": "/can-ho/cho-thue-can-ho-3-ngu-sola-park-75m2-ct-3n-263/",
@@ -359,7 +368,7 @@
       "tower": "SolaPark",
       "type": "2 Ngủ +",
       "district": "Sola Park",
-      "inbound_pages": 2
+      "inbound_pages": 8
     },
     {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-sapphire-54m2-tt-2n-6695/",
@@ -407,26 +416,17 @@
       "inbound_pages": 13
     },
     {
-      "url": "/can-ho/cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-843/",
+      "url": "/can-ho/cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-845/",
       "first_seen": "2026-12-01",
-      "code": "CT.1N+.843",
-      "tower": "G1",
+      "code": "CT.1N+.845",
+      "tower": "G2",
       "type": "1 Ngủ +",
       "district": "Sola Park",
-      "inbound_pages": 3
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-1-ngu-sapphire-43m2-tt-1n-6704/",
-      "first_seen": "2026-12-01",
-      "code": "TT.1N.6704",
-      "tower": "S4",
-      "type": "1 Ngủ",
-      "district": "Sapphire",
-      "inbound_pages": 17
+      "inbound_pages": 10
     }
   ],
   "district_inventory": {
-    "Sapphire": 265,
+    "Sapphire": 266,
     "Masteri": 191,
     "Lumiere": 162,
     "Canopy": 132,

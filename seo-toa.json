@@ -1599,7 +1599,7 @@
       "area_max": 75,
       "area_min": 32,
       "code": "S401",
-      "count": 9,
+      "count": 10,
       "data_code": "S401",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1612,15 +1612,15 @@
       "types": [
         {
           "count": 3,
-          "name": "3 Ngủ",
-          "price_max": 15000000,
-          "price_min": 8500000
-        },
-        {
-          "count": 2,
           "name": "1 Ngủ +",
           "price_max": 8500000,
           "price_min": 8000000
+        },
+        {
+          "count": 3,
+          "name": "3 Ngủ",
+          "price_max": 15000000,
+          "price_min": 8500000
         },
         {
           "count": 2,
@@ -1760,7 +1760,7 @@
         {
           "count": 15,
           "name": "Studio",
-          "price_max": 8500000,
+          "price_max": 8000000,
           "price_min": 5500000
         },
         {
