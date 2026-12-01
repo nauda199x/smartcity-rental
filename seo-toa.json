@@ -702,7 +702,7 @@
       "area_max": 80,
       "area_min": 27,
       "code": "MAS",
-      "count": 109,
+      "count": 108,
       "data_code": "MAS",
       "district": "Masteri",
       "first_seen": "2026-10-30",
@@ -726,7 +726,7 @@
           "price_min": 10000000
         },
         {
-          "count": 21,
+          "count": 20,
           "name": "Studio",
           "price_max": 11500000,
           "price_min": 6000000
