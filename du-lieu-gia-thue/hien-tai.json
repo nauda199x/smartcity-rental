@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-02",
   "source": "data.json",
-  "active_count": 1234,
+  "active_count": 1229,
   "min_sample": 3,
   "overall": {
-    "n": 1234,
+    "n": 1229,
     "min": 4500000,
     "max": 23000000,
-    "median": 9500000.0
+    "median": 9500000
   },
   "by_type": {
     "1 Ngủ": {
@@ -17,10 +17,10 @@
       "median": 9000000
     },
     "1 Ngủ +": {
-      "n": 173,
+      "n": 172,
       "min": 6500000,
       "max": 12500000,
-      "median": 8000000
+      "median": 8000000.0
     },
     "2 Ngủ": {
       "n": 330,
@@ -29,22 +29,22 @@
       "median": 10000000.0
     },
     "2 Ngủ +": {
-      "n": 220,
+      "n": 218,
       "min": 7500000,
       "max": 18500000,
       "median": 11000000.0
     },
     "3 Ngủ": {
-      "n": 156,
+      "n": 155,
       "min": 8500000,
       "max": 23000000,
-      "median": 13000000.0
+      "median": 13000000
     },
     "Studio": {
-      "n": 212,
+      "n": 211,
       "min": 4500000,
       "max": 11500000,
-      "median": 7000000.0
+      "median": 7000000
     }
   },
   "by_zone": {
@@ -55,19 +55,19 @@
       "median": 10500000.0
     },
     "Imperia": {
-      "n": 47,
+      "n": 46,
       "min": 7000000,
-      "max": 17500000,
-      "median": 10000000
+      "max": 15000000,
+      "median": 10000000.0
     },
     "Lumiere": {
-      "n": 53,
+      "n": 52,
       "min": 8000000,
       "max": 17000000,
-      "median": 11500000
+      "median": 11250000.0
     },
     "Masteri": {
-      "n": 172,
+      "n": 170,
       "min": 6000000,
       "max": 23000000,
       "median": 12000000.0
@@ -85,10 +85,10 @@
       "median": 10000000
     },
     "Sapphire": {
-      "n": 267,
+      "n": 266,
       "min": 5000000,
       "max": 17000000,
-      "median": 9000000
+      "median": 9000000.0
     },
     "Sola Park": {
       "n": 275,
@@ -105,13 +105,13 @@
   },
   "by_interior": {
     "Full gỗ": {
-      "n": 32,
-      "min": 5500000,
+      "n": 31,
+      "min": 6300000,
       "max": 14500000,
-      "median": 9500000.0
+      "median": 9500000
     },
     "Full nội thất": {
-      "n": 624,
+      "n": 620,
       "min": 6000000,
       "max": 23000000,
       "median": 10500000.0
@@ -377,10 +377,10 @@
       "zone": "Imperia",
       "type": "3 Ngủ",
       "interior": "Full nội thất",
-      "n": 4,
+      "n": 3,
       "min": 13500000,
-      "max": 17500000,
-      "median": 14750000.0
+      "max": 15000000,
+      "median": 14500000
     },
     {
       "zone": "Imperia",
@@ -476,10 +476,10 @@
       "zone": "Lumiere",
       "type": "2 Ngủ +",
       "interior": "Full nội thất",
-      "n": 3,
+      "n": 2,
       "min": 16000000,
       "max": 17000000,
-      "median": 16500000
+      "median": 16500000.0
     },
     {
       "zone": "Lumiere",
@@ -575,10 +575,10 @@
       "zone": "Masteri",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 23,
+      "n": 22,
       "min": 9000000,
-      "max": 12500000,
-      "median": 11000000
+      "max": 12000000,
+      "median": 11000000.0
     },
     {
       "zone": "Masteri",
@@ -638,10 +638,10 @@
       "zone": "Masteri",
       "type": "2 Ngủ +",
       "interior": "Full nội thất",
-      "n": 30,
+      "n": 29,
       "min": 11000000,
       "max": 18500000,
-      "median": 14000000.0
+      "median": 14000000
     },
     {
       "zone": "Masteri",
@@ -1223,10 +1223,10 @@
       "zone": "Sapphire",
       "type": "Studio",
       "interior": "Full gỗ",
-      "n": 2,
-      "min": 5500000,
+      "n": 1,
+      "min": 6300000,
       "max": 6300000,
-      "median": 5900000.0
+      "median": 6300000
     },
     {
       "zone": "Sapphire",
