@@ -11,7 +11,7 @@
   },
   "by_type": {
     "1 Ngủ": {
-      "n": 143,
+      "n": 145,
       "min": 6000000,
       "max": 14500000,
       "median": 9000000
@@ -23,7 +23,7 @@
       "median": 8000000.0
     },
     "2 Ngủ": {
-      "n": 336,
+      "n": 334,
       "min": 7000000,
       "max": 16000000,
       "median": 10000000.0
@@ -557,19 +557,19 @@
       "zone": "Masteri",
       "type": "1 Ngủ",
       "interior": "Full nội thất",
-      "n": 21,
+      "n": 22,
       "min": 9000000,
       "max": 14000000,
-      "median": 11000000
+      "median": 11000000.0
     },
     {
       "zone": "Masteri",
       "type": "1 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 4,
+      "n": 5,
       "min": 8000000,
-      "max": 10000000,
-      "median": 8750000.0
+      "max": 12000000,
+      "median": 9000000
     },
     {
       "zone": "Masteri",
@@ -611,19 +611,19 @@
       "zone": "Masteri",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 33,
-      "min": 10000000,
+      "n": 32,
+      "min": 11500000,
       "max": 16000000,
-      "median": 13000000
+      "median": 13000000.0
     },
     {
       "zone": "Masteri",
       "type": "2 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 4,
+      "n": 3,
       "min": 10000000,
       "max": 14000000,
-      "median": 11500000.0
+      "median": 11000000
     },
     {
       "zone": "Masteri",

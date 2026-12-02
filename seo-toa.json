@@ -714,13 +714,13 @@
       "price_min": 6000000,
       "types": [
         {
-          "count": 27,
+          "count": 29,
           "name": "1 Ngủ",
           "price_max": 14000000,
           "price_min": 8000000
         },
         {
-          "count": 27,
+          "count": 25,
           "name": "2 Ngủ",
           "price_max": 16000000,
           "price_min": 10000000
