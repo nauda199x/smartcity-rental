@@ -1,10 +1,10 @@
 {
   "critical": [],
   "critical_count": 0,
-  "data_fingerprint": "5e83f344e2d5779c",
-  "html_pages": 3360,
+  "data_fingerprint": "bd864e417652bdc1",
+  "html_pages": 3372,
   "indexable_pages": 1869,
-  "query_guard_pages": 3360,
+  "query_guard_pages": 3372,
   "tower_indexable": 52,
   "tower_registry": 52,
   "version": 2,
