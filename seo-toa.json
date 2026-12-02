@@ -98,7 +98,7 @@
       "area_max": 85,
       "area_min": 32,
       "code": "A3",
-      "count": 17,
+      "count": 15,
       "data_code": "A3",
       "district": "Lumiere",
       "first_seen": "2026-09-10",
@@ -110,16 +110,16 @@
       "price_min": 8000000,
       "types": [
         {
-          "count": 5,
-          "name": "1 Ngủ +",
-          "price_max": 12000000,
-          "price_min": 8500000
-        },
-        {
           "count": 4,
           "name": "2 Ngủ",
           "price_max": 13000000,
           "price_min": 10500000
+        },
+        {
+          "count": 3,
+          "name": "1 Ngủ +",
+          "price_max": 12000000,
+          "price_min": 8500000
         },
         {
           "count": 3,
@@ -198,7 +198,7 @@
       "area_max": 81,
       "area_min": 43,
       "code": "GS1",
-      "count": 11,
+      "count": 10,
       "data_code": "GS1",
       "district": "Miami",
       "first_seen": "2026-09-10",
@@ -222,16 +222,16 @@
           "price_min": 10000000
         },
         {
-          "count": 3,
-          "name": "3 Ngủ",
-          "price_max": 13000000,
-          "price_min": 10500000
-        },
-        {
           "count": 2,
           "name": "2 Ngủ",
           "price_max": 11500000,
           "price_min": 11500000
+        },
+        {
+          "count": 2,
+          "name": "3 Ngủ",
+          "price_max": 13000000,
+          "price_min": 11000000
         }
       ]
     },
@@ -749,7 +749,7 @@
       "area_max": 79,
       "area_min": 42,
       "code": "MASA",
-      "count": 19,
+      "count": 18,
       "data_code": "MasA",
       "district": "Masteri",
       "first_seen": "2026-09-10",
@@ -761,7 +761,7 @@
       "price_min": 8000000,
       "types": [
         {
-          "count": 10,
+          "count": 9,
           "name": "1 Ngủ +",
           "price_max": 12000000,
           "price_min": 8000000
@@ -790,7 +790,7 @@
       "area_max": 79,
       "area_min": 31,
       "code": "MASB",
-      "count": 24,
+      "count": 23,
       "data_code": "MasB",
       "district": "Masteri",
       "first_seen": "2026-09-10",
@@ -802,7 +802,7 @@
       "price_min": 7000000,
       "types": [
         {
-          "count": 10,
+          "count": 9,
           "name": "1 Ngủ +",
           "price_max": 12500000,
           "price_min": 10000000
@@ -884,7 +884,7 @@
       "area_max": 75,
       "area_min": 30,
       "code": "MASD",
-      "count": 14,
+      "count": 13,
       "data_code": "MasD",
       "district": "Masteri",
       "first_seen": "2026-09-10",
@@ -896,7 +896,7 @@
       "price_min": 6500000,
       "types": [
         {
-          "count": 6,
+          "count": 5,
           "name": "1 Ngủ +",
           "price_max": 11000000,
           "price_min": 9000000
@@ -1980,7 +1980,7 @@
       "area_max": 80,
       "area_min": 30,
       "code": "TC1",
-      "count": 14,
+      "count": 13,
       "data_code": "TC1",
       "district": "Canopy",
       "first_seen": "2026-09-10",
@@ -2005,12 +2005,6 @@
         },
         {
           "count": 3,
-          "name": "3 Ngủ",
-          "price_max": 14000000,
-          "price_min": 12000000
-        },
-        {
-          "count": 3,
           "name": "Studio",
           "price_max": 7500000,
           "price_min": 6100000
@@ -2020,6 +2014,12 @@
           "name": "1 Ngủ",
           "price_max": 8000000,
           "price_min": 7200000
+        },
+        {
+          "count": 2,
+          "name": "3 Ngủ",
+          "price_max": 14000000,
+          "price_min": 12000000
         }
       ]
     },
