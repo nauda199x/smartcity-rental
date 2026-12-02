@@ -149,9 +149,9 @@
     },
     "GS": {
       "area_max": 82,
-      "area_min": 27,
+      "area_min": 28,
       "code": "GS",
-      "count": 71,
+      "count": 70,
       "data_code": "GS",
       "district": "Miami",
       "first_seen": "2026-10-30",
@@ -160,7 +160,7 @@
       "name": "GS Miami",
       "path": "/gs-miami-smart-city/",
       "price_max": 18000000,
-      "price_min": 4500000,
+      "price_min": 6000000,
       "types": [
         {
           "count": 23,
@@ -187,10 +187,10 @@
           "price_min": 9500000
         },
         {
-          "count": 8,
+          "count": 7,
           "name": "Studio",
           "price_max": 8000000,
-          "price_min": 4500000
+          "price_min": 6000000
         }
       ]
     },
