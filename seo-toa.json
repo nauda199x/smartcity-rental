@@ -837,7 +837,7 @@
       "area_max": 74,
       "area_min": 27,
       "code": "MASC",
-      "count": 19,
+      "count": 18,
       "data_code": "MasC",
       "district": "Masteri",
       "first_seen": "2026-09-10",
@@ -849,10 +849,10 @@
       "price_min": 8000000,
       "types": [
         {
-          "count": 6,
+          "count": 5,
           "name": "1 Ngủ +",
           "price_max": 12000000,
-          "price_min": 8000000
+          "price_min": 9000000
         },
         {
           "count": 5,
@@ -1124,7 +1124,7 @@
       "area_max": 64,
       "area_min": 28,
       "code": "S106",
-      "count": 7,
+      "count": 6,
       "data_code": "S106",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1146,12 +1146,6 @@
           "name": "2 Ngủ +",
           "price_max": 11500000,
           "price_min": 9000000
-        },
-        {
-          "count": 1,
-          "name": "1 Ngủ +",
-          "price_max": 8000000,
-          "price_min": 8000000
         },
         {
           "count": 1,
@@ -2092,7 +2086,7 @@
       "area_max": 83,
       "area_min": 25,
       "code": "TC3",
-      "count": 14,
+      "count": 13,
       "data_code": "TC3",
       "district": "Canopy",
       "first_seen": "2026-09-10",
@@ -2126,12 +2120,6 @@
           "name": "2 Ngủ +",
           "price_max": 13000000,
           "price_min": 12000000
-        },
-        {
-          "count": 1,
-          "name": "1 Ngủ +",
-          "price_max": 8000000,
-          "price_min": 8000000
         }
       ]
     },
