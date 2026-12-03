@@ -33,22 +33,6 @@
       },
       "cover": "/video-can-ho/970abf1a14a96190ab45.webp"
     },
-    "CT.2N+.237": {
-      "videos": [
-        "https://drive.google.com/file/d/1DucAk62g13NqyNLoD8kB847L97460bC7/preview"
-      ],
-      "sources": {
-        "https://drive.google.com/file/d/1DucAk62g13NqyNLoD8kB847L97460bC7/preview": {
-          "src": "/video-can-ho/90b2c5cad49e128e87bf.mp4",
-          "width": 540,
-          "height": 720,
-          "duration": 266.29,
-          "bytes": 26294532,
-          "poster": "/video-can-ho/90b2c5cad49e128e87bf.webp"
-        }
-      },
-      "cover": "/video-can-ho/90b2c5cad49e128e87bf.webp"
-    },
     "CT.2N+.264": {
       "videos": [
         "https://drive.google.com/file/d/1aRClvcjgtsf1waBk25ewJs2IPv9PvoEd/preview"
@@ -146,5 +130,5 @@
       "cover": "/video-can-ho/3abedbd77f96a1dbf822.webp"
     }
   },
-  "updatedAt": "2026-12-02T10:47:43+00:00"
+  "updatedAt": "2026-12-03T11:03:09+00:00"
 }
