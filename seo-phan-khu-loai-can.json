@@ -24,7 +24,7 @@
     "updated": "2026-12-03"
   },
   "cho-thue-1pn-masteri-smart-city": {
-    "count": 29,
+    "count": 27,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -56,7 +56,7 @@
     "updated": "2026-12-03"
   },
   "cho-thue-1pn-plus-masteri-smart-city": {
-    "count": 27,
+    "count": 26,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "1 Ngủ +",
@@ -112,7 +112,7 @@
     "updated": "2026-12-03"
   },
   "cho-thue-2pn-canopy-smart-city": {
-    "count": 41,
+    "count": 42,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -152,7 +152,7 @@
     "updated": "2026-12-03"
   },
   "cho-thue-2pn-plus-canopy-smart-city": {
-    "count": 10,
+    "count": 11,
     "created": "2026-09-17",
     "indexable": true,
     "loai": "2 Ngủ +",

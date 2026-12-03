@@ -40,7 +40,7 @@
       "url": "/1pn/",
       "label": "Thuê 1PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 312,
+      "inbound_pages": 310,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -70,7 +70,7 @@
       "url": "/2pn-plus/",
       "label": "Thuê 2PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 254,
+      "inbound_pages": 255,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -110,7 +110,7 @@
       "url": "/masteri/",
       "label": "Thuê Masteri West Heights",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 219,
+      "inbound_pages": 216,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -130,7 +130,7 @@
       "url": "/canopy/",
       "label": "Thuê The Canopy",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 174,
+      "inbound_pages": 176,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -162,7 +162,7 @@
       "url": "/mas-masteri-smart-city/",
       "label": "MAS Masteri",
       "district": "Masteri",
-      "inventory": 93,
+      "inventory": 91,
       "inbound_pages": 12
     },
     {
@@ -427,13 +427,13 @@
   ],
   "district_inventory": {
     "Sapphire": 257,
-    "Masteri": 162,
+    "Masteri": 159,
     "Lumiere": 132,
-    "Canopy": 119,
+    "Canopy": 121,
     "Miami": 117,
     "Sakura": 117,
     "Imperia": 92,
-    "Tonkin": 35
+    "Tonkin": 36
   },
   "summary": {
     "tier_1_count": 15,

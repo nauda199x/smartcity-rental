@@ -7119,6 +7119,14 @@
   "phan_khu": "Tonkin",
   "toa": "TK2"
  },
+ "cho-thue-can-ho-1-ngu-tonkin-49m2-ct-1n-856": {
+  "dien_tich": 49,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.856",
+  "ngay_xuat_hien": "2026-12-03",
+  "phan_khu": "Tonkin",
+  "toa": "TK2"
+ },
  "cho-thue-can-ho-1-ngu-tonkin-49m2-tt-1n-5572": {
   "dien_tich": 49,
   "loai": "1 Ngủ",
@@ -7478,6 +7486,14 @@
   "ngay_xuat_hien": "2026-11-05",
   "phan_khu": "Canopy",
   "toa": "TC1"
+ },
+ "cho-thue-can-ho-2-ngu-canopy-63m2-ct-2n2-658": {
+  "dien_tich": 63,
+  "loai": "2 Ngủ",
+  "ma": "CT.2N2.658",
+  "ngay_xuat_hien": "2026-12-03",
+  "phan_khu": "Canopy",
+  "toa": "TC2"
  },
  "cho-thue-can-ho-2-ngu-canopy-63m2-tt-2n-3139": {
   "dien_tich": 63,
@@ -7900,6 +7916,14 @@
   "loai": "2 Ngủ +",
   "ma": "CT.2N+.404",
   "ngay_xuat_hien": "2026-11-11",
+  "phan_khu": "Canopy",
+  "toa": "TC1"
+ },
+ "cho-thue-can-ho-2-ngu-canopy-76m2-ct-2n-493": {
+  "dien_tich": 76,
+  "loai": "2 Ngủ +",
+  "ma": "CT.2N+.493",
+  "ngay_xuat_hien": "2026-12-03",
   "phan_khu": "Canopy",
   "toa": "TC1"
  },
