@@ -1,6 +1,6 @@
 {
   "1pn-10-12-trieu": {
-    "count": 29,
+    "count": 30,
     "created": "2026-09-12",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -16,7 +16,7 @@
     "updated": "2026-12-03"
   },
   "1pn-7-10-trieu": {
-    "count": 172,
+    "count": 170,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -48,7 +48,7 @@
     "updated": "2026-12-03"
   },
   "2pn-plus-10-12-trieu": {
-    "count": 105,
+    "count": 106,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ +",
@@ -72,7 +72,7 @@
     "updated": "2026-12-03"
   },
   "3pn-10-12-trieu": {
-    "count": 82,
+    "count": 83,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "3 Ngủ",
