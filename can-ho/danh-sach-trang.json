@@ -17695,6 +17695,14 @@
   "phan_khu": "Sola Park",
   "toa": "G3"
  },
+ "cho-thue-can-ho-2-ngu-sola-park-64m2-ct-2n-492": {
+  "dien_tich": 64,
+  "loai": "2 Ngủ +",
+  "ma": "CT.2N+.492",
+  "ngay_xuat_hien": "2026-12-03",
+  "phan_khu": "Sola Park",
+  "toa": "G1"
+ },
  "cho-thue-can-ho-2-ngu-sola-park-64m2-tt-2np-5599": {
   "dien_tich": 64,
   "loai": "2 Ngủ +",
@@ -22660,6 +22668,14 @@
   "loai": "Studio",
   "ma": "CT.Stu.1036",
   "ngay_xuat_hien": "2026-11-12",
+  "phan_khu": "Masteri",
+  "toa": "MasB"
+ },
+ "cho-thue-can-ho-studio-masteri-35m2-ct-stu-1133": {
+  "dien_tich": 35,
+  "loai": "Studio",
+  "ma": "CT.Stu.1133",
+  "ngay_xuat_hien": "2026-12-03",
   "phan_khu": "Masteri",
   "toa": "MasB"
  },
