@@ -6311,6 +6311,14 @@
   "phan_khu": "Sola Park",
   "toa": "SolaPark"
  },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-tt-1n-6849": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ",
+  "ma": "TT.1N.6849",
+  "ngay_xuat_hien": "2026-12-04",
+  "phan_khu": "Sola Park",
+  "toa": "SolaPark"
+ },
  "cho-thue-can-ho-1-ngu-sola-park-47m2-ct-1n-700": {
   "dien_tich": 47,
   "loai": "1 Ngủ +",
@@ -26403,6 +26411,14 @@
   "dien_tich": 32,
   "loai": "Studio",
   "ma": "TT.ST.6838",
+  "ngay_xuat_hien": "2026-12-04",
+  "phan_khu": "Sola Park",
+  "toa": "SolaPark"
+ },
+ "cho-thue-can-ho-studio-sola-park-32m2-tt-st-6848": {
+  "dien_tich": 32,
+  "loai": "Studio",
+  "ma": "TT.ST.6848",
   "ngay_xuat_hien": "2026-12-04",
   "phan_khu": "Sola Park",
   "toa": "SolaPark"

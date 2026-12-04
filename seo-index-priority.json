@@ -40,7 +40,7 @@
       "url": "/1pn/",
       "label": "Thuê 1PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 315,
+      "inbound_pages": 316,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -245,6 +245,15 @@
   ],
   "tier_3": [
     {
+      "url": "/can-ho/cho-thue-can-ho-studio-sola-park-32m2-tt-st-6848/",
+      "first_seen": "2026-12-04",
+      "code": "TT.ST.6848",
+      "tower": "SolaPark",
+      "type": "Studio",
+      "district": "Sola Park",
+      "inbound_pages": 3
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-studio-sola-park-32m2-tt-st-6838/",
       "first_seen": "2026-12-04",
       "code": "TT.ST.6838",
@@ -414,15 +423,6 @@
       "type": "2 Ngủ",
       "district": "Sola Park",
       "inbound_pages": 3
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-61m2-ct-2n2-659/",
-      "first_seen": "2026-12-04",
-      "code": "CT.2N2.659",
-      "tower": "G3",
-      "type": "2 Ngủ",
-      "district": "Sola Park",
-      "inbound_pages": 9
     }
   ],
   "district_inventory": {
