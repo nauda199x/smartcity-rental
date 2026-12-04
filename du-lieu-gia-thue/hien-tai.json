@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-04",
   "source": "data.json",
-  "active_count": 1179,
+  "active_count": 1178,
   "min_sample": 3,
   "overall": {
-    "n": 1179,
+    "n": 1178,
     "min": 5000000,
     "max": 23000000,
-    "median": 9500000
+    "median": 9500000.0
   },
   "by_type": {
     "1 Ngủ": {
@@ -41,10 +41,10 @@
       "median": 13000000.0
     },
     "Studio": {
-      "n": 214,
+      "n": 213,
       "min": 5000000,
       "max": 11500000,
-      "median": 7000000.0
+      "median": 7000000
     }
   },
   "by_zone": {
@@ -91,10 +91,10 @@
       "median": 8500000.0
     },
     "Sola Park": {
-      "n": 271,
+      "n": 270,
       "min": 5500000,
       "max": 15000000,
-      "median": 9000000
+      "median": 9000000.0
     },
     "Tonkin": {
       "n": 37,
@@ -123,10 +123,10 @@
       "median": 8500000
     },
     "Đồ Cơ bản": {
-      "n": 335,
+      "n": 334,
       "min": 5500000,
       "max": 17000000,
-      "median": 9000000
+      "median": 9000000.0
     }
   },
   "zone_type_interior": [
@@ -1349,10 +1349,10 @@
       "zone": "Sola Park",
       "type": "Studio",
       "interior": "Đồ Cơ bản",
-      "n": 16,
+      "n": 15,
       "min": 5500000,
       "max": 6500000,
-      "median": 6000000.0
+      "median": 6000000
     },
     {
       "zone": "Tonkin",
