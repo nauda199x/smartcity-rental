@@ -16,7 +16,7 @@
     "updated": "2026-12-05"
   },
   "cho-thue-1pn-lumiere-smart-city": {
-    "count": 39,
+    "count": 37,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -80,7 +80,7 @@
     "updated": "2026-12-05"
   },
   "cho-thue-1pn-plus-sapphire-smart-city": {
-    "count": 24,
+    "count": 26,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "1 Ngủ +",
@@ -120,7 +120,7 @@
     "updated": "2026-12-05"
   },
   "cho-thue-2pn-imperia-smart-city": {
-    "count": 25,
+    "count": 24,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -136,7 +136,7 @@
     "updated": "2026-12-05"
   },
   "cho-thue-2pn-masteri-smart-city": {
-    "count": 38,
+    "count": 39,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -192,15 +192,15 @@
     "updated": "2026-12-05"
   },
   "cho-thue-2pn-plus-sakura-smart-city": {
-    "count": 3,
+    "count": 4,
     "created": "2026-09-12",
-    "indexable": false,
+    "indexable": true,
     "loai": "2 Ngủ +",
     "phanKhu": "Sakura",
     "updated": "2026-12-05"
   },
   "cho-thue-2pn-plus-sapphire-smart-city": {
-    "count": 38,
+    "count": 39,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ +",
@@ -264,7 +264,7 @@
     "updated": "2026-12-05"
   },
   "cho-thue-3pn-masteri-smart-city": {
-    "count": 19,
+    "count": 18,
     "created": "2026-10-16",
     "indexable": true,
     "loai": "3 Ngủ",
@@ -272,7 +272,7 @@
     "updated": "2026-12-05"
   },
   "cho-thue-3pn-miami-smart-city": {
-    "count": 18,
+    "count": 17,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "3 Ngủ",
@@ -352,7 +352,7 @@
     "updated": "2026-12-05"
   },
   "cho-thue-studio-sapphire-smart-city": {
-    "count": 70,
+    "count": 72,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "Studio",
