@@ -1,17 +1,17 @@
 {
   "updated": "2026-12-05",
   "source": "data.json",
-  "active_count": 1194,
+  "active_count": 1192,
   "min_sample": 3,
   "overall": {
-    "n": 1194,
+    "n": 1192,
     "min": 5000000,
     "max": 20000000,
     "median": 9500000.0
   },
   "by_type": {
     "1 Ngủ": {
-      "n": 144,
+      "n": 142,
       "min": 6000000,
       "max": 14500000,
       "median": 9000000.0
@@ -67,7 +67,7 @@
       "median": 11000000
     },
     "Masteri": {
-      "n": 158,
+      "n": 156,
       "min": 6000000,
       "max": 20000000,
       "median": 12000000.0
@@ -111,7 +111,7 @@
       "median": 9000000
     },
     "Full nội thất": {
-      "n": 612,
+      "n": 610,
       "min": 6000000,
       "max": 20000000,
       "median": 10500000.0
@@ -557,7 +557,7 @@
       "zone": "Masteri",
       "type": "1 Ngủ",
       "interior": "Full nội thất",
-      "n": 21,
+      "n": 19,
       "min": 9000000,
       "max": 14000000,
       "median": 11000000
