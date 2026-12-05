@@ -308,6 +308,15 @@
       "inbound_pages": 8
     },
     {
+      "url": "/can-ho/cho-thue-can-ho-3-ngu-sola-park-74m2-tt-3n-5806/",
+      "first_seen": "2026-12-05",
+      "code": "TT.3N.5806",
+      "tower": "SolaPark",
+      "type": "3 Ngủ",
+      "district": "Sola Park",
+      "inbound_pages": 9
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-3-ngu-lumiere-84m2-tt-3n-6851/",
       "first_seen": "2026-12-05",
       "code": "TT.3N.6851",
@@ -414,15 +423,6 @@
       "type": "Studio",
       "district": "Sola Park",
       "inbound_pages": 3
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-studio-sola-park-32m2-tt-st-6825/",
-      "first_seen": "2026-12-04",
-      "code": "TT.ST.6825",
-      "tower": "SolaPark",
-      "type": "Studio",
-      "district": "Sola Park",
-      "inbound_pages": 6
     }
   ],
   "district_inventory": {
