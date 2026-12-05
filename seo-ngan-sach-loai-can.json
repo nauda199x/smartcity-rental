@@ -24,7 +24,7 @@
     "updated": "2026-12-05"
   },
   "1pn-plus-10-12-trieu": {
-    "count": 23,
+    "count": 24,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "1 Ngủ +",
@@ -72,7 +72,7 @@
     "updated": "2026-12-05"
   },
   "3pn-10-12-trieu": {
-    "count": 88,
+    "count": 89,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "3 Ngủ",
@@ -88,7 +88,7 @@
     "updated": "2026-12-05"
   },
   "studio-10-12-trieu": {
-    "count": 6,
+    "count": 4,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "Studio",

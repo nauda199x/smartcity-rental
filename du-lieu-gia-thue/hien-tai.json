@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-05",
   "source": "data.json",
-  "active_count": 1184,
+  "active_count": 1187,
   "min_sample": 3,
   "overall": {
-    "n": 1184,
+    "n": 1187,
     "min": 5000000,
     "max": 23000000,
-    "median": 9500000.0
+    "median": 9500000
   },
   "by_type": {
     "1 Ngủ": {
@@ -17,16 +17,16 @@
       "median": 9000000.0
     },
     "1 Ngủ +": {
-      "n": 167,
+      "n": 168,
       "min": 6500000,
       "max": 12500000,
-      "median": 8000000
+      "median": 8000000.0
     },
     "2 Ngủ": {
-      "n": 340,
+      "n": 341,
       "min": 7000000,
       "max": 16000000,
-      "median": 10000000.0
+      "median": 10000000
     },
     "2 Ngủ +": {
       "n": 158,
@@ -41,18 +41,18 @@
       "median": 13000000
     },
     "Studio": {
-      "n": 218,
+      "n": 219,
       "min": 5000000,
       "max": 11500000,
-      "median": 7000000.0
+      "median": 7000000
     }
   },
   "by_zone": {
     "Canopy": {
-      "n": 121,
+      "n": 120,
       "min": 5500000,
       "max": 18000000,
-      "median": 10000000
+      "median": 10250000.0
     },
     "Imperia": {
       "n": 45,
@@ -67,10 +67,10 @@
       "median": 11000000
     },
     "Masteri": {
-      "n": 161,
+      "n": 162,
       "min": 6000000,
       "max": 23000000,
-      "median": 12000000
+      "median": 12000000.0
     },
     "Miami": {
       "n": 119,
@@ -85,13 +85,13 @@
       "median": 9500000.0
     },
     "Sapphire": {
-      "n": 262,
+      "n": 263,
       "min": 5000000,
       "max": 17000000,
-      "median": 8500000.0
+      "median": 8500000
     },
     "Sola Park": {
-      "n": 268,
+      "n": 270,
       "min": 5500000,
       "max": 15000000,
       "median": 9000000.0
@@ -111,10 +111,10 @@
       "median": 9250000.0
     },
     "Full nội thất": {
-      "n": 609,
+      "n": 610,
       "min": 6000000,
       "max": 23000000,
-      "median": 10500000
+      "median": 10500000.0
     },
     "Nhà Nguyên Bản": {
       "n": 218,
@@ -123,7 +123,7 @@
       "median": 8500000.0
     },
     "Đồ Cơ bản": {
-      "n": 331,
+      "n": 333,
       "min": 5500000,
       "max": 17000000,
       "median": 9000000
@@ -278,10 +278,10 @@
       "zone": "Canopy",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 17,
+      "n": 16,
       "min": 7000000,
       "max": 9000000,
-      "median": 7500000
+      "median": 7500000.0
     },
     {
       "zone": "Canopy",
@@ -575,10 +575,10 @@
       "zone": "Masteri",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 24,
+      "n": 25,
       "min": 8500000,
       "max": 12000000,
-      "median": 11000000.0
+      "median": 11000000
     },
     {
       "zone": "Masteri",
@@ -1115,10 +1115,10 @@
       "zone": "Sapphire",
       "type": "2 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 5,
+      "n": 6,
       "min": 7500000,
       "max": 9500000,
-      "median": 8500000
+      "median": 8000000.0
     },
     {
       "zone": "Sapphire",
@@ -1216,8 +1216,8 @@
       "interior": "Đồ Cơ bản",
       "n": 2,
       "min": 5500000,
-      "max": 6200000,
-      "median": 5850000.0
+      "max": 6000000,
+      "median": 5750000.0
     },
     {
       "zone": "Sola Park",
@@ -1331,10 +1331,10 @@
       "zone": "Sola Park",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 4,
+      "n": 5,
       "min": 7500000,
       "max": 8000000,
-      "median": 7750000.0
+      "median": 7500000
     },
     {
       "zone": "Sola Park",
@@ -1349,10 +1349,10 @@
       "zone": "Sola Park",
       "type": "Studio",
       "interior": "Đồ Cơ bản",
-      "n": 14,
+      "n": 15,
       "min": 5500000,
       "max": 6500000,
-      "median": 6000000.0
+      "median": 6000000
     },
     {
       "zone": "Tonkin",
