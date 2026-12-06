@@ -1127,10 +1127,10 @@
       ]
     },
     "S106": {
-      "area_max": 64,
+      "area_max": 62,
       "area_min": 28,
       "code": "S106",
-      "count": 6,
+      "count": 5,
       "data_code": "S106",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1138,7 +1138,7 @@
       "last_seen": "2026-12-06",
       "name": "S1.06",
       "path": "/s1-06-vinhomes-smart-city/",
-      "price_max": 11000000,
+      "price_max": 9500000,
       "price_min": 6000000,
       "types": [
         {
@@ -1148,16 +1148,16 @@
           "price_min": 6000000
         },
         {
-          "count": 2,
-          "name": "2 Ngủ +",
-          "price_max": 11000000,
-          "price_min": 9000000
-        },
-        {
           "count": 1,
           "name": "2 Ngủ",
           "price_max": 9500000,
           "price_min": 9500000
+        },
+        {
+          "count": 1,
+          "name": "2 Ngủ +",
+          "price_max": 9000000,
+          "price_min": 9000000
         }
       ]
     },
