@@ -14247,6 +14247,14 @@
   "phan_khu": "Sapphire",
   "toa": "S201"
  },
+ "cho-thue-can-ho-2-ngu-sapphire-54m2-ct-2n1-338": {
+  "dien_tich": 54,
+  "loai": "2 Ngủ",
+  "ma": "CT.2N1.338",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sapphire",
+  "toa": "S202"
+ },
  "cho-thue-can-ho-2-ngu-sapphire-54m2-tt-2n-4634": {
   "dien_tich": 54,
   "loai": "2 Ngủ",
@@ -16566,6 +16574,14 @@
   "ngay_xuat_hien": "2026-12-04",
   "phan_khu": "Sola Park",
   "toa": "G3"
+ },
+ "cho-thue-can-ho-2-ngu-sola-park-54m2-ct-2n2-667": {
+  "dien_tich": 54,
+  "loai": "2 Ngủ",
+  "ma": "CT.2N2.667",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
  },
  "cho-thue-can-ho-2-ngu-sola-park-54m2-tt-2n-5605": {
   "dien_tich": 54,
@@ -21663,6 +21679,14 @@
   "phan_khu": "Sola Park",
   "toa": "G2"
  },
+ "cho-thue-can-ho-3-ngu-sola-park-75m2-ct-3n-271": {
+  "dien_tich": 75,
+  "loai": "3 Ngủ",
+  "ma": "CT.3N.271",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G3"
+ },
  "cho-thue-can-ho-3-ngu-sola-park-75m2-tt-3n-5606": {
   "dien_tich": 75,
   "loai": "3 Ngủ",
@@ -25383,6 +25407,14 @@
   "phan_khu": "Sapphire",
   "toa": "S402"
  },
+ "cho-thue-can-ho-studio-sapphire-28m2-ct-stu-1147": {
+  "dien_tich": 28,
+  "loai": "Studio",
+  "ma": "CT.Stu.1147",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sapphire",
+  "toa": "S303"
+ },
  "cho-thue-can-ho-studio-sapphire-28m2-ct-stu-731": {
   "dien_tich": 28,
   "loai": "Studio",
@@ -26942,6 +26974,22 @@
   "ngay_xuat_hien": "2026-12-05",
   "phan_khu": "Sola Park",
   "toa": "G1"
+ },
+ "cho-thue-can-ho-studio-sola-park-32m2-ct-stu-1145": {
+  "dien_tich": 32,
+  "loai": "Studio",
+  "ma": "CT.Stu.1145",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
+ },
+ "cho-thue-can-ho-studio-sola-park-32m2-ct-stu-1146": {
+  "dien_tich": 32,
+  "loai": "Studio",
+  "ma": "CT.Stu.1146",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
  },
  "cho-thue-can-ho-studio-sola-park-32m2-ct-stu-987": {
   "dien_tich": 32,
