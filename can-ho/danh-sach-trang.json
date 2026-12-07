@@ -663,6 +663,14 @@
   "phan_khu": "Imperia",
   "toa": "I2"
  },
+ "cho-thue-can-ho-1-ngu-imperia-43m2-ct-1n-868": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.868",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Imperia",
+  "toa": "I1"
+ },
  "cho-thue-can-ho-1-ngu-imperia-43m2-tt-1n-2603": {
   "dien_tich": 43,
   "loai": "1 Ngủ",
@@ -2983,6 +2991,14 @@
   "phan_khu": "Masteri",
   "toa": "MasD"
  },
+ "cho-thue-can-ho-1-ngu-masteri-47m2-ct-1n-865": {
+  "dien_tich": 47,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.865",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Masteri",
+  "toa": "MasB"
+ },
  "cho-thue-can-ho-1-ngu-masteri-47m2-tt-1n-4223": {
   "dien_tich": 47,
   "loai": "1 Ngủ",
@@ -4575,6 +4591,22 @@
   "phan_khu": "Sapphire",
   "toa": "S203"
  },
+ "cho-thue-can-ho-1-ngu-sapphire-43m2-ct-1n-866": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.866",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sapphire",
+  "toa": "S402"
+ },
+ "cho-thue-can-ho-1-ngu-sapphire-43m2-ct-1n-867": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.867",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sapphire",
+  "toa": "S105"
+ },
  "cho-thue-can-ho-1-ngu-sapphire-43m2-tt-1n-2692": {
   "dien_tich": 43,
   "loai": "1 Ngủ",
@@ -5710,6 +5742,14 @@
   "ngay_xuat_hien": "2026-12-04",
   "phan_khu": "Sola Park",
   "toa": "G2"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-864": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.864",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G1"
  },
  "cho-thue-can-ho-1-ngu-sola-park-43m2-tt-1n-5614": {
   "dien_tich": 43,
@@ -15927,6 +15967,14 @@
   "phan_khu": "Sapphire",
   "toa": "S301"
  },
+ "cho-thue-can-ho-2-ngu-sapphire-64m2-ct-2n-494": {
+  "dien_tich": 64,
+  "loai": "2 Ngủ +",
+  "ma": "CT.2N+.494",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sapphire",
+  "toa": "S103"
+ },
  "cho-thue-can-ho-2-ngu-sapphire-64m2-ct-2n2-366": {
   "dien_tich": 64,
   "loai": "2 Ngủ",
@@ -22238,6 +22286,14 @@
   "ngay_xuat_hien": "2026-11-30",
   "phan_khu": "Imperia",
   "toa": "I5"
+ },
+ "cho-thue-can-ho-studio-imperia-28m2-ct-stu-1143": {
+  "dien_tich": 28,
+  "loai": "Studio",
+  "ma": "CT.Stu.1143",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Imperia",
+  "toa": "I4"
  },
  "cho-thue-can-ho-studio-imperia-28m2-ct-stu-808": {
   "dien_tich": 28,
