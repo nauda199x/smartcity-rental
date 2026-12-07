@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-07",
   "source": "data.json",
-  "active_count": 1210,
+  "active_count": 1214,
   "min_sample": 3,
   "overall": {
-    "n": 1210,
+    "n": 1214,
     "min": 5000000,
     "max": 20000000,
     "median": 9500000.0
@@ -17,7 +17,7 @@
       "median": 9000000
     },
     "1 Ngủ +": {
-      "n": 173,
+      "n": 177,
       "min": 6500000,
       "max": 13000000,
       "median": 8000000
@@ -29,10 +29,10 @@
       "median": 10000000
     },
     "2 Ngủ +": {
-      "n": 160,
+      "n": 161,
       "min": 7500000,
       "max": 18500000,
-      "median": 11000000.0
+      "median": 11000000
     },
     "3 Ngủ": {
       "n": 157,
@@ -41,10 +41,10 @@
       "median": 13000000
     },
     "Studio": {
-      "n": 222,
+      "n": 221,
       "min": 5000000,
       "max": 11500000,
-      "median": 7000000.0
+      "median": 7000000
     }
   },
   "by_zone": {
@@ -61,10 +61,10 @@
       "median": 10000000
     },
     "Lumiere": {
-      "n": 51,
+      "n": 52,
       "min": 8000000,
       "max": 17000000,
-      "median": 11000000
+      "median": 11000000.0
     },
     "Masteri": {
       "n": 160,
@@ -85,13 +85,13 @@
       "median": 10000000
     },
     "Sapphire": {
-      "n": 279,
+      "n": 280,
       "min": 5000000,
       "max": 17000000,
-      "median": 8500000
+      "median": 8500000.0
     },
     "Sola Park": {
-      "n": 274,
+      "n": 276,
       "min": 6000000,
       "max": 15000000,
       "median": 8500000.0
@@ -111,22 +111,22 @@
       "median": 9000000.0
     },
     "Full nội thất": {
-      "n": 624,
+      "n": 628,
       "min": 6000000,
       "max": 20000000,
-      "median": 10250000.0
+      "median": 10000000.0
     },
     "Nhà Nguyên Bản": {
-      "n": 221,
+      "n": 220,
       "min": 5000000,
       "max": 17000000,
-      "median": 8500000
+      "median": 8500000.0
     },
     "Đồ Cơ bản": {
-      "n": 337,
+      "n": 338,
       "min": 5500000,
       "max": 17000000,
-      "median": 9000000
+      "median": 9000000.0
     }
   },
   "zone_type_interior": [
@@ -449,10 +449,10 @@
       "zone": "Lumiere",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 4,
+      "n": 5,
       "min": 12000000,
       "max": 16000000,
-      "median": 14000000.0
+      "median": 15000000
     },
     {
       "zone": "Lumiere",
@@ -1070,10 +1070,10 @@
       "zone": "Sapphire",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 23,
+      "n": 24,
       "min": 7300000,
       "max": 9500000,
-      "median": 8500000
+      "median": 8500000.0
     },
     {
       "zone": "Sapphire",
@@ -1232,28 +1232,28 @@
       "zone": "Sola Park",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 11,
+      "n": 12,
       "min": 8000000,
       "max": 9500000,
-      "median": 9000000
+      "median": 9000000.0
     },
     {
       "zone": "Sola Park",
       "type": "1 Ngủ +",
       "interior": "Nhà Nguyên Bản",
-      "n": 17,
+      "n": 16,
       "min": 7000000,
       "max": 8000000,
-      "median": 7500000
+      "median": 7500000.0
     },
     {
       "zone": "Sola Park",
       "type": "1 Ngủ +",
       "interior": "Đồ Cơ bản",
-      "n": 63,
+      "n": 66,
       "min": 6500000,
       "max": 8500000,
-      "median": 7500000
+      "median": 7250000.0
     },
     {
       "zone": "Sola Park",
@@ -1277,19 +1277,19 @@
       "zone": "Sola Park",
       "type": "2 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 47,
+      "n": 46,
       "min": 7500000,
       "max": 10000000,
-      "median": 8500000
+      "median": 8500000.0
     },
     {
       "zone": "Sola Park",
       "type": "2 Ngủ +",
       "interior": "Full nội thất",
-      "n": 2,
-      "min": 11500000,
+      "n": 3,
+      "min": 9500000,
       "max": 12000000,
-      "median": 11750000.0
+      "median": 11500000
     },
     {
       "zone": "Sola Park",
@@ -1358,10 +1358,10 @@
       "zone": "Sola Park",
       "type": "Studio",
       "interior": "Đồ Cơ bản",
-      "n": 17,
+      "n": 16,
       "min": 6000000,
       "max": 6500000,
-      "median": 6000000
+      "median": 6000000.0
     },
     {
       "zone": "Tonkin",

@@ -1551,6 +1551,14 @@
   "phan_khu": "Lumiere",
   "toa": "A1"
  },
+ "cho-thue-can-ho-1-ngu-lumiere-44m2-ct-1n-250": {
+  "dien_tich": 43.5,
+  "loai": "1 Ngủ",
+  "ma": "CT.1N.250",
+  "ngay_xuat_hien": "2026-11-26",
+  "phan_khu": "Lumiere",
+  "toa": "A1"
+ },
  "cho-thue-can-ho-1-ngu-lumiere-44m2-ct-1n-251": {
   "dien_tich": 44,
   "loai": "1 Ngủ",
@@ -5023,6 +5031,14 @@
   "phan_khu": "Sapphire",
   "toa": "S402"
  },
+ "cho-thue-can-ho-1-ngu-sapphire-48m2-ct-1n-869": {
+  "dien_tich": 48,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.869",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sapphire",
+  "toa": "S205"
+ },
  "cho-thue-can-ho-1-ngu-sapphire-48m2-tt-1n-4793": {
   "dien_tich": 48,
   "loai": "1 Ngủ",
@@ -5750,6 +5766,62 @@
   "ngay_xuat_hien": "2026-12-07",
   "phan_khu": "Sola Park",
   "toa": "G1"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-870": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.870",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-871": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.871",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-872": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.872",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G1"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-873": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.873",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-874": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.874",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G1"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-875": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.875",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-876": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.876",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
  },
  "cho-thue-can-ho-1-ngu-sola-park-43m2-tt-1n-5614": {
   "dien_tich": 43,
@@ -9404,6 +9476,14 @@
   "loai": "2 Ngủ",
   "ma": "CT.2N2.588",
   "ngay_xuat_hien": "2026-11-18",
+  "phan_khu": "Lumiere",
+  "toa": "A2"
+ },
+ "cho-thue-can-ho-2-ngu-lumiere-60m2-ct-2n2-665": {
+  "dien_tich": 60,
+  "loai": "2 Ngủ",
+  "ma": "CT.2N2.665",
+  "ngay_xuat_hien": "2026-12-07",
   "phan_khu": "Lumiere",
   "toa": "A2"
  },
@@ -18359,6 +18439,14 @@
   "phan_khu": "Sola Park",
   "toa": "G1"
  },
+ "cho-thue-can-ho-2-ngu-sola-park-64m2-ct-2n-495": {
+  "dien_tich": 64,
+  "loai": "2 Ngủ +",
+  "ma": "CT.2N+.495",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
+ },
  "cho-thue-can-ho-2-ngu-sola-park-64m2-tt-2np-5599": {
   "dien_tich": 64,
   "loai": "2 Ngủ +",
@@ -25774,6 +25862,14 @@
   "ngay_xuat_hien": "2026-12-04",
   "phan_khu": "Sapphire",
   "toa": "S401"
+ },
+ "cho-thue-can-ho-studio-sapphire-32m2-ct-stu-1144": {
+  "dien_tich": 32,
+  "loai": "Studio",
+  "ma": "CT.Stu.1144",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sapphire",
+  "toa": "S101"
  },
  "cho-thue-can-ho-studio-sapphire-32m2-ct-stu-732": {
   "dien_tich": 32,
