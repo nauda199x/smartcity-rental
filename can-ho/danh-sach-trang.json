@@ -3783,6 +3783,14 @@
   "phan_khu": "Sakura",
   "toa": "SA1"
  },
+ "cho-thue-can-ho-1-ngu-sakura-43m2-ct-1n-879": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.879",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sakura",
+  "toa": "SA5"
+ },
  "cho-thue-can-ho-1-ngu-sakura-43m2-tt-1n-2313": {
   "dien_tich": 43,
   "loai": "1 Ngủ",
@@ -5823,6 +5831,46 @@
   "phan_khu": "Sola Park",
   "toa": "G2"
  },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-877": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.877",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G1"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-880": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.880",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-881": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.881",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-882": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.882",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-883": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.883",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
+ },
  "cho-thue-can-ho-1-ngu-sola-park-43m2-tt-1n-5614": {
   "dien_tich": 43,
   "loai": "1 Ngủ",
@@ -7207,6 +7255,14 @@
   "phan_khu": "Sola Park",
   "toa": "G1"
  },
+ "cho-thue-can-ho-1-ngu-sola-park-48m2-ct-1n-878": {
+  "dien_tich": 48,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.878",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Sola Park",
+  "toa": "G1"
+ },
  "cho-thue-can-ho-1-ngu-sola-park-48m2-tt-1n-5712": {
   "dien_tich": 48,
   "loai": "1 Ngủ",
@@ -8023,6 +8079,14 @@
   "phan_khu": "Canopy",
   "toa": "TC2"
  },
+ "cho-thue-can-ho-2-ngu-canopy-65m2-ct-2n2-666": {
+  "dien_tich": 65,
+  "loai": "2 Ngủ",
+  "ma": "CT.2N2.666",
+  "ngay_xuat_hien": "2026-12-07",
+  "phan_khu": "Canopy",
+  "toa": "TC3"
+ },
  "cho-thue-can-ho-2-ngu-canopy-65m2-tt-2n-4286": {
   "dien_tich": 65,
   "loai": "2 Ngủ",
@@ -8148,6 +8212,14 @@
   "loai": "2 Ngủ +",
   "ma": "CT.2N+.395",
   "ngay_xuat_hien": "2026-11-06",
+  "phan_khu": "Canopy",
+  "toa": "TC2"
+ },
+ "cho-thue-can-ho-2-ngu-canopy-72m2-ct-2n-496": {
+  "dien_tich": 72,
+  "loai": "2 Ngủ +",
+  "ma": "CT.2N+.496",
+  "ngay_xuat_hien": "2026-12-07",
   "phan_khu": "Canopy",
   "toa": "TC2"
  },

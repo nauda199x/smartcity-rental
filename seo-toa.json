@@ -978,7 +978,7 @@
       "area_max": 62,
       "area_min": 28,
       "code": "S101",
-      "count": 6,
+      "count": 5,
       "data_code": "S101",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -987,19 +987,19 @@
       "name": "S1.01",
       "path": "/s1-01-vinhomes-smart-city/",
       "price_max": 12000000,
-      "price_min": 6800000,
+      "price_min": 7000000,
       "types": [
-        {
-          "count": 3,
-          "name": "Studio",
-          "price_max": 7500000,
-          "price_min": 6800000
-        },
         {
           "count": 2,
           "name": "2 Ngủ +",
           "price_max": 12000000,
           "price_min": 11000000
+        },
+        {
+          "count": 2,
+          "name": "Studio",
+          "price_max": 7500000,
+          "price_min": 7000000
         },
         {
           "count": 1,
@@ -1614,7 +1614,7 @@
           "count": 3,
           "name": "1 Ngủ +",
           "price_max": 8000000,
-          "price_min": 7500000
+          "price_min": 7000000
         },
         {
           "count": 2,
@@ -1898,7 +1898,7 @@
       "area_max": 75,
       "area_min": 25,
       "code": "SA5",
-      "count": 18,
+      "count": 19,
       "data_code": "SA5",
       "district": "Sakura",
       "first_seen": "2026-09-10",
@@ -1926,6 +1926,12 @@
           "name": "Studio",
           "price_max": 7500000,
           "price_min": 5500000
+        },
+        {
+          "count": 1,
+          "name": "1 Ngủ +",
+          "price_max": 9000000,
+          "price_min": 9000000
         },
         {
           "count": 1,
@@ -2039,7 +2045,7 @@
       "area_max": 80,
       "area_min": 26,
       "code": "TC2",
-      "count": 17,
+      "count": 18,
       "data_code": "TC2",
       "district": "Canopy",
       "first_seen": "2026-09-10",
@@ -2047,7 +2053,7 @@
       "last_seen": "2026-12-07",
       "name": "TC2 The Canopy",
       "path": "/tc2-canopy-smart-city/",
-      "price_max": 13000000,
+      "price_max": 14000000,
       "price_min": 7000000,
       "types": [
         {
@@ -2064,15 +2070,15 @@
         },
         {
           "count": 3,
+          "name": "2 Ngủ +",
+          "price_max": 14000000,
+          "price_min": 10500000
+        },
+        {
+          "count": 3,
           "name": "Studio",
           "price_max": 8000000,
           "price_min": 7000000
-        },
-        {
-          "count": 2,
-          "name": "2 Ngủ +",
-          "price_max": 13000000,
-          "price_min": 10500000
         },
         {
           "count": 1,
@@ -2092,7 +2098,7 @@
       "area_max": 83,
       "area_min": 25,
       "code": "TC3",
-      "count": 11,
+      "count": 12,
       "data_code": "TC3",
       "district": "Canopy",
       "first_seen": "2026-09-10",
@@ -2104,9 +2110,9 @@
       "price_min": 6000000,
       "types": [
         {
-          "count": 4,
+          "count": 5,
           "name": "2 Ngủ",
-          "price_max": 10000000,
+          "price_max": 13500000,
           "price_min": 8500000
         },
         {
