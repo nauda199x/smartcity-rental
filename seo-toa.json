@@ -1370,7 +1370,7 @@
       "area_max": 94,
       "area_min": 24,
       "code": "S3",
-      "count": 33,
+      "count": 32,
       "data_code": "S3",
       "district": "Sapphire",
       "first_seen": "2026-10-30",
@@ -1382,7 +1382,7 @@
       "price_min": 5000000,
       "types": [
         {
-          "count": 13,
+          "count": 12,
           "name": "Studio",
           "price_max": 8500000,
           "price_min": 5000000
