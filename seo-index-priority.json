@@ -10,7 +10,7 @@
       "url": "/",
       "label": "Trang thuê Smart City",
       "reason": "landing chính cho cụm từ khóa thuê Smart City",
-      "inbound_pages": 1876,
+      "inbound_pages": 1896,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -20,7 +20,7 @@
       "url": "/can-ho/",
       "label": "Căn hộ đang cho thuê",
       "reason": "hub URL chi tiết căn active",
-      "inbound_pages": 1823,
+      "inbound_pages": 1843,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -30,7 +30,7 @@
       "url": "/studio/",
       "label": "Thuê Studio",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1864,
+      "inbound_pages": 1884,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -40,7 +40,7 @@
       "url": "/1pn/",
       "label": "Thuê 1PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 329,
+      "inbound_pages": 332,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -50,7 +50,7 @@
       "url": "/1pn-plus/",
       "label": "Thuê 1PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1864,
+      "inbound_pages": 1884,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -60,7 +60,7 @@
       "url": "/2pn/",
       "label": "Thuê 2PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1864,
+      "inbound_pages": 1884,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -70,7 +70,7 @@
       "url": "/2pn-plus/",
       "label": "Thuê 2PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 288,
+      "inbound_pages": 293,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -80,7 +80,7 @@
       "url": "/3pn/",
       "label": "Thuê 3PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1864,
+      "inbound_pages": 1884,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -90,7 +90,7 @@
       "url": "/bang-gia-thue-vinhomes-smart-city.html",
       "label": "Bảng giá thuê",
       "reason": "intent giá thuê có dữ liệu thực tế",
-      "inbound_pages": 1866,
+      "inbound_pages": 1886,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -100,7 +100,7 @@
       "url": "/sapphire/",
       "label": "Thuê Sapphire",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 362,
+      "inbound_pages": 368,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -110,7 +110,7 @@
       "url": "/masteri/",
       "label": "Thuê Masteri West Heights",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 217,
+      "inbound_pages": 218,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -120,7 +120,7 @@
       "url": "/lumiere/",
       "label": "Thuê Lumière Evergreen",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 189,
+      "inbound_pages": 188,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -130,7 +130,7 @@
       "url": "/sakura/",
       "label": "Thuê The Sakura",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 182,
+      "inbound_pages": 183,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -140,7 +140,7 @@
       "url": "/miami/",
       "label": "Thuê The Miami",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 177,
+      "inbound_pages": 178,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -150,7 +150,7 @@
       "url": "/canopy/",
       "label": "Thuê The Canopy",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 173,
+      "inbound_pages": 174,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -162,70 +162,70 @@
       "url": "/mas-masteri-smart-city/",
       "label": "MAS Masteri",
       "district": "Masteri",
-      "inventory": 91,
+      "inventory": 92,
       "inbound_pages": 12
     },
     {
       "url": "/lumiere-lumiere-smart-city/",
       "label": "Lumiere Lumiere",
       "district": "Lumiere",
-      "inventory": 80,
+      "inventory": 79,
       "inbound_pages": 11
     },
     {
       "url": "/sa-sakura-smart-city/",
       "label": "SA Sakura",
       "district": "Sakura",
-      "inventory": 78,
+      "inventory": 79,
       "inbound_pages": 11
     },
     {
       "url": "/tc-canopy-smart-city/",
       "label": "TC Canopy",
       "district": "Canopy",
-      "inventory": 75,
+      "inventory": 76,
       "inbound_pages": 10
     },
     {
       "url": "/gs-miami-smart-city/",
       "label": "GS Miami",
       "district": "Miami",
-      "inventory": 66,
+      "inventory": 67,
       "inbound_pages": 13
     },
     {
       "url": "/s1-sapphire-smart-city/",
       "label": "S1 Sapphire",
       "district": "Sapphire",
-      "inventory": 59,
+      "inventory": 60,
       "inbound_pages": 26
     },
     {
       "url": "/imperia-imperia-smart-city/",
       "label": "Imperia Imperia",
       "district": "Imperia",
-      "inventory": 49,
+      "inventory": 50,
       "inbound_pages": 13
     },
     {
       "url": "/s4-sapphire-smart-city/",
       "label": "S4 Sapphire",
       "district": "Sapphire",
-      "inventory": 46,
+      "inventory": 47,
       "inbound_pages": 26
     },
     {
       "url": "/s2-sapphire-smart-city/",
       "label": "S2 Sapphire",
       "district": "Sapphire",
-      "inventory": 41,
+      "inventory": 42,
       "inbound_pages": 26
     },
     {
       "url": "/s3-sapphire-smart-city/",
       "label": "S3 Sapphire",
       "district": "Sapphire",
-      "inventory": 30,
+      "inventory": 33,
       "inbound_pages": 26
     },
     {
@@ -245,13 +245,22 @@
   ],
   "tier_3": [
     {
+      "url": "/can-ho/cho-thue-can-ho-studio-sola-park-32m2-tt-st-6961/",
+      "first_seen": "2026-12-08",
+      "code": "TT.ST.6961",
+      "tower": "SolaPark",
+      "type": "Studio",
+      "district": "Sola Park",
+      "inbound_pages": 4
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-studio-sola-park-32m2-tt-st-6951/",
       "first_seen": "2026-12-08",
       "code": "TT.ST.6951",
       "tower": "SolaPark",
       "type": "Studio",
       "district": "Sola Park",
-      "inbound_pages": 6
+      "inbound_pages": 7
     },
     {
       "url": "/can-ho/cho-thue-can-ho-studio-sola-park-32m2-ct-stu-1154/",
@@ -288,6 +297,24 @@
       "type": "Studio",
       "district": "Sapphire",
       "inbound_pages": 14
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-studio-sapphire-28m2-tt-st-6964/",
+      "first_seen": "2026-12-08",
+      "code": "TT.ST.6964",
+      "tower": "S3",
+      "type": "Studio",
+      "district": "Sapphire",
+      "inbound_pages": 22
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-studio-sapphire-28m2-tt-st-6962/",
+      "first_seen": "2026-12-08",
+      "code": "TT.ST.6962",
+      "tower": "S1",
+      "type": "Studio",
+      "district": "Sapphire",
+      "inbound_pages": 16
     },
     {
       "url": "/can-ho/cho-thue-can-ho-studio-sapphire-24m2-tt-st-6948/",
@@ -344,6 +371,42 @@
       "inbound_pages": 12
     },
     {
+      "url": "/can-ho/cho-thue-can-ho-3-ngu-sola-park-75m2-tt-3n-6970/",
+      "first_seen": "2026-12-08",
+      "code": "TT.3N.6970",
+      "tower": "SolaPark",
+      "type": "3 Ngủ",
+      "district": "Sola Park",
+      "inbound_pages": 3
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-3-ngu-sola-park-75m2-tt-3n-6968/",
+      "first_seen": "2026-12-08",
+      "code": "TT.3N.6968",
+      "tower": "SolaPark",
+      "type": "3 Ngủ",
+      "district": "Sola Park",
+      "inbound_pages": 3
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-3-ngu-sola-park-74m2-tt-3n-6966/",
+      "first_seen": "2026-12-08",
+      "code": "TT.3N.6966",
+      "tower": "SolaPark",
+      "type": "3 Ngủ",
+      "district": "Sola Park",
+      "inbound_pages": 9
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-64m2-tt-2np-6967/",
+      "first_seen": "2026-12-08",
+      "code": "TT.2NP.6967",
+      "tower": "SolaPark",
+      "type": "2 Ngủ +",
+      "district": "Sola Park",
+      "inbound_pages": 2
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-64m2-tt-2np-6953/",
       "first_seen": "2026-12-08",
       "code": "TT.2NP.6953",
@@ -360,79 +423,16 @@
       "type": "2 Ngủ +",
       "district": "Sola Park",
       "inbound_pages": 8
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-61m2-ct-2n2-668/",
-      "first_seen": "2026-12-08",
-      "code": "CT.2N2.668",
-      "tower": "G2",
-      "type": "2 Ngủ",
-      "district": "Sola Park",
-      "inbound_pages": 9
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-55m2-ct-2n2-670/",
-      "first_seen": "2026-12-08",
-      "code": "CT.2N2.670",
-      "tower": "G2",
-      "type": "2 Ngủ",
-      "district": "Sola Park",
-      "inbound_pages": 6
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-54m2-tt-2n-6955/",
-      "first_seen": "2026-12-08",
-      "code": "TT.2N.6955",
-      "tower": "SolaPark",
-      "type": "2 Ngủ",
-      "district": "Sola Park",
-      "inbound_pages": 3
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-54m2-tt-2n-6945/",
-      "first_seen": "2026-12-08",
-      "code": "TT.2N.6945",
-      "tower": "SolaPark",
-      "type": "2 Ngủ",
-      "district": "Sola Park",
-      "inbound_pages": 3
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-2-ngu-sapphire-62m2-ct-2n2-669/",
-      "first_seen": "2026-12-08",
-      "code": "CT.2N2.669",
-      "tower": "S403",
-      "type": "2 Ngủ",
-      "district": "Sapphire",
-      "inbound_pages": 8
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-1-ngu-sola-park-48m2-tt-1n-6944/",
-      "first_seen": "2026-12-08",
-      "code": "TT.1N.6944",
-      "tower": "SolaPark",
-      "type": "1 Ngủ",
-      "district": "Sola Park",
-      "inbound_pages": 6
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-1-ngu-sola-park-47m2-ct-1n-890/",
-      "first_seen": "2026-12-08",
-      "code": "CT.1N+.890",
-      "tower": "G3",
-      "type": "1 Ngủ +",
-      "district": "Sola Park",
-      "inbound_pages": 6
     }
   ],
   "district_inventory": {
-    "Sapphire": 292,
-    "Masteri": 160,
-    "Lumiere": 133,
-    "Sakura": 127,
-    "Miami": 121,
-    "Canopy": 119,
-    "Imperia": 96,
+    "Sapphire": 298,
+    "Masteri": 161,
+    "Lumiere": 132,
+    "Sakura": 128,
+    "Miami": 122,
+    "Canopy": 120,
+    "Imperia": 97,
     "Tonkin": 37
   },
   "summary": {

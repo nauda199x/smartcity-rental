@@ -1,6 +1,6 @@
 {
   "cho-thue-1pn-canopy-smart-city": {
-    "count": 23,
+    "count": 24,
     "created": "2026-09-10",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -16,7 +16,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-1pn-lumiere-smart-city": {
-    "count": 37,
+    "count": 36,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -32,7 +32,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-1pn-miami-smart-city": {
-    "count": 18,
+    "count": 19,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -88,7 +88,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-1pn-sakura-smart-city": {
-    "count": 21,
+    "count": 22,
     "created": "2026-09-04",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -96,7 +96,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-1pn-sapphire-smart-city": {
-    "count": 37,
+    "count": 38,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -160,7 +160,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-2pn-plus-imperia-smart-city": {
-    "count": 16,
+    "count": 17,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ +",
@@ -176,7 +176,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-2pn-plus-masteri-smart-city": {
-    "count": 20,
+    "count": 21,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ +",
@@ -200,7 +200,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-2pn-plus-sapphire-smart-city": {
-    "count": 42,
+    "count": 43,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ +",
@@ -224,7 +224,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-2pn-sapphire-smart-city": {
-    "count": 83,
+    "count": 85,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -352,7 +352,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-studio-sapphire-smart-city": {
-    "count": 77,
+    "count": 79,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "Studio",
