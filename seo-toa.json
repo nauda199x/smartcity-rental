@@ -98,7 +98,7 @@
       "area_max": 85,
       "area_min": 32,
       "code": "A3",
-      "count": 12,
+      "count": 13,
       "data_code": "A3",
       "district": "Lumiere",
       "first_seen": "2026-09-10",
@@ -122,16 +122,16 @@
           "price_min": 8500000
         },
         {
+          "count": 3,
+          "name": "Studio",
+          "price_max": 9500000,
+          "price_min": 8000000
+        },
+        {
           "count": 2,
           "name": "1 Ngủ",
           "price_max": 11500000,
           "price_min": 9500000
-        },
-        {
-          "count": 2,
-          "name": "Studio",
-          "price_max": 8000000,
-          "price_min": 8000000
         },
         {
           "count": 1,
@@ -1773,7 +1773,7 @@
           "count": 2,
           "name": "2 Ngủ +",
           "price_max": 13500000,
-          "price_min": 12000000
+          "price_min": 11000000
         }
       ]
     },
@@ -2051,7 +2051,7 @@
       "area_max": 80,
       "area_min": 26,
       "code": "TC2",
-      "count": 17,
+      "count": 18,
       "data_code": "TC2",
       "district": "Canopy",
       "first_seen": "2026-09-10",
@@ -2081,7 +2081,7 @@
           "price_min": 10500000
         },
         {
-          "count": 2,
+          "count": 3,
           "name": "Studio",
           "price_max": 8000000,
           "price_min": 7000000
