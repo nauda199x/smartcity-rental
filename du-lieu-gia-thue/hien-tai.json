@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-08",
   "source": "data.json",
-  "active_count": 1250,
+  "active_count": 1249,
   "min_sample": 3,
   "overall": {
-    "n": 1250,
+    "n": 1249,
     "min": 5000000,
     "max": 22000000,
-    "median": 9000000.0
+    "median": 9000000
   },
   "by_type": {
     "1 Ngủ": {
@@ -17,16 +17,16 @@
       "median": 9000000
     },
     "1 Ngủ +": {
-      "n": 188,
+      "n": 187,
       "min": 6500000,
       "max": 13000000,
-      "median": 8000000.0
+      "median": 8000000
     },
     "2 Ngủ": {
-      "n": 355,
+      "n": 356,
       "min": 7000000,
       "max": 16000000,
-      "median": 10000000
+      "median": 10000000.0
     },
     "2 Ngủ +": {
       "n": 168,
@@ -41,10 +41,10 @@
       "median": 13000000
     },
     "Studio": {
-      "n": 229,
+      "n": 228,
       "min": 5000000,
       "max": 11500000,
-      "median": 7000000
+      "median": 7000000.0
     }
   },
   "by_zone": {
@@ -67,16 +67,16 @@
       "median": 11000000.0
     },
     "Masteri": {
-      "n": 161,
+      "n": 160,
       "min": 6000000,
       "max": 22000000,
-      "median": 12000000
+      "median": 12000000.0
     },
     "Miami": {
-      "n": 122,
+      "n": 121,
       "min": 6000000,
       "max": 17000000,
-      "median": 10000000.0
+      "median": 10000000
     },
     "Sakura": {
       "n": 127,
@@ -85,10 +85,10 @@
       "median": 9500000
     },
     "Sapphire": {
-      "n": 291,
+      "n": 292,
       "min": 5000000,
       "max": 17000000,
-      "median": 8500000
+      "median": 8500000.0
     },
     "Sola Park": {
       "n": 295,
@@ -111,10 +111,10 @@
       "median": 9000000.0
     },
     "Full nội thất": {
-      "n": 639,
+      "n": 638,
       "min": 6000000,
       "max": 22000000,
-      "median": 10000000
+      "median": 10000000.0
     },
     "Nhà Nguyên Bản": {
       "n": 224,
@@ -575,10 +575,10 @@
       "zone": "Masteri",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 25,
+      "n": 24,
       "min": 8500000,
       "max": 13000000,
-      "median": 11000000
+      "median": 11000000.0
     },
     {
       "zone": "Masteri",
@@ -872,10 +872,10 @@
       "zone": "Miami",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 11,
+      "n": 10,
       "min": 6500000,
       "max": 8000000,
-      "median": 7000000
+      "median": 6900000.0
     },
     {
       "zone": "Miami",
@@ -1115,10 +1115,10 @@
       "zone": "Sapphire",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 62,
+      "n": 63,
       "min": 8000000,
       "max": 12000000,
-      "median": 9500000.0
+      "median": 9500000
     },
     {
       "zone": "Sapphire",
