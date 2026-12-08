@@ -1951,7 +1951,7 @@
       "area_max": 84,
       "area_min": 25,
       "code": "TC",
-      "count": 76,
+      "count": 75,
       "data_code": "TC",
       "district": "Canopy",
       "first_seen": "2026-10-30",
@@ -1975,7 +1975,7 @@
           "price_min": 7000000
         },
         {
-          "count": 14,
+          "count": 13,
           "name": "Studio",
           "price_max": 9000000,
           "price_min": 6000000
