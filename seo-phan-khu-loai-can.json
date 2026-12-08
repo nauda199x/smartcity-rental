@@ -32,7 +32,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-1pn-miami-smart-city": {
-    "count": 20,
+    "count": 21,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -144,7 +144,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-2pn-miami-smart-city": {
-    "count": 45,
+    "count": 46,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -280,7 +280,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-3pn-sakura-smart-city": {
-    "count": 34,
+    "count": 35,
     "created": "2026-09-07",
     "indexable": true,
     "loai": "3 Ngủ",
@@ -352,7 +352,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-studio-sapphire-smart-city": {
-    "count": 78,
+    "count": 79,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "Studio",
