@@ -130,7 +130,7 @@
       "url": "/sakura/",
       "label": "Thuê The Sakura",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 182,
+      "inbound_pages": 181,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -261,6 +261,15 @@
       "type": "Studio",
       "district": "Sakura",
       "inbound_pages": 13
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-888/",
+      "first_seen": "2026-12-08",
+      "code": "CT.1N+.888",
+      "tower": "G2",
+      "type": "1 Ngủ +",
+      "district": "Sola Park",
+      "inbound_pages": 3
     },
     {
       "url": "/can-ho/cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-887/",
@@ -414,22 +423,13 @@
       "type": "2 Ngủ +",
       "district": "Sola Park",
       "inbound_pages": 3
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-64m2-tt-2np-6914/",
-      "first_seen": "2026-12-07",
-      "code": "TT.2NP.6914",
-      "tower": "SolaPark",
-      "type": "2 Ngủ +",
-      "district": "Sola Park",
-      "inbound_pages": 7
     }
   ],
   "district_inventory": {
     "Sapphire": 287,
     "Masteri": 162,
     "Lumiere": 133,
-    "Sakura": 127,
+    "Sakura": 126,
     "Miami": 123,
     "Canopy": 119,
     "Imperia": 95,

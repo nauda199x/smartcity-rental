@@ -1851,7 +1851,7 @@
       "area_max": 75,
       "area_min": 26,
       "code": "SA3",
-      "count": 11,
+      "count": 10,
       "data_code": "SA3",
       "district": "Sakura",
       "first_seen": "2026-09-10",
@@ -1863,7 +1863,7 @@
       "price_min": 6000000,
       "types": [
         {
-          "count": 5,
+          "count": 4,
           "name": "Studio",
           "price_max": 7500000,
           "price_min": 6000000
