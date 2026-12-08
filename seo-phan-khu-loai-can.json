@@ -96,7 +96,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-1pn-sapphire-smart-city": {
-    "count": 38,
+    "count": 37,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -120,7 +120,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-2pn-imperia-smart-city": {
-    "count": 24,
+    "count": 23,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -344,7 +344,7 @@
     "updated": "2026-12-08"
   },
   "cho-thue-studio-sakura-smart-city": {
-    "count": 33,
+    "count": 34,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "Studio",
