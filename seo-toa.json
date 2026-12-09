@@ -233,7 +233,7 @@
       "area_max": 75,
       "area_min": 28,
       "code": "GS2",
-      "count": 15,
+      "count": 16,
       "data_code": "GS2",
       "district": "Miami",
       "first_seen": "2026-09-10",
@@ -251,7 +251,7 @@
           "price_min": 8000000
         },
         {
-          "count": 2,
+          "count": 3,
           "name": "1 Ngủ +",
           "price_max": 9000000,
           "price_min": 8500000
@@ -526,7 +526,7 @@
       "area_max": 64,
       "area_min": 28,
       "code": "I4",
-      "count": 9,
+      "count": 10,
       "data_code": "I4",
       "district": "Imperia",
       "first_seen": "2026-09-10",
@@ -534,13 +534,13 @@
       "last_seen": "2026-12-09",
       "name": "I4 Imperia",
       "path": "/i4-imperia-smart-city/",
-      "price_max": 12000000,
+      "price_max": 12500000,
       "price_min": 7000000,
       "types": [
         {
-          "count": 3,
+          "count": 4,
           "name": "2 Ngủ +",
-          "price_max": 12000000,
+          "price_max": 12500000,
           "price_min": 10000000
         },
         {
@@ -2239,7 +2239,7 @@
       "area_max": 83,
       "area_min": 41,
       "code": "TK2",
-      "count": 9,
+      "count": 10,
       "data_code": "TK2",
       "district": "Tonkin",
       "first_seen": "2026-09-10",
@@ -2257,9 +2257,9 @@
           "price_min": 11000000
         },
         {
-          "count": 2,
+          "count": 3,
           "name": "1 Ngủ +",
-          "price_max": 9000000,
+          "price_max": 10000000,
           "price_min": 9000000
         },
         {
