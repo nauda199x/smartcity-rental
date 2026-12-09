@@ -32,7 +32,7 @@
     "updated": "2026-12-09"
   },
   "cho-thue-1pn-miami-smart-city": {
-    "count": 21,
+    "count": 22,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -136,7 +136,7 @@
     "updated": "2026-12-09"
   },
   "cho-thue-2pn-lumiere-smart-city": {
-    "count": 58,
+    "count": 57,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -232,7 +232,7 @@
     "updated": "2026-12-09"
   },
   "cho-thue-2pn-sapphire-smart-city": {
-    "count": 86,
+    "count": 87,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -312,7 +312,7 @@
     "updated": "2026-12-09"
   },
   "cho-thue-studio-canopy-smart-city": {
-    "count": 22,
+    "count": 15,
     "created": "2026-09-23",
     "indexable": true,
     "loai": "Studio",
@@ -320,7 +320,7 @@
     "updated": "2026-12-09"
   },
   "cho-thue-studio-imperia-smart-city": {
-    "count": 19,
+    "count": 15,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "Studio",
@@ -328,7 +328,7 @@
     "updated": "2026-12-09"
   },
   "cho-thue-studio-lumiere-smart-city": {
-    "count": 18,
+    "count": 10,
     "created": "2026-09-18",
     "indexable": true,
     "loai": "Studio",
@@ -336,7 +336,7 @@
     "updated": "2026-12-09"
   },
   "cho-thue-studio-masteri-smart-city": {
-    "count": 29,
+    "count": 15,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "Studio",
@@ -344,7 +344,7 @@
     "updated": "2026-12-09"
   },
   "cho-thue-studio-miami-smart-city": {
-    "count": 14,
+    "count": 10,
     "created": "2026-09-17",
     "indexable": true,
     "loai": "Studio",
@@ -352,7 +352,7 @@
     "updated": "2026-12-09"
   },
   "cho-thue-studio-sakura-smart-city": {
-    "count": 34,
+    "count": 27,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "Studio",
@@ -360,7 +360,7 @@
     "updated": "2026-12-09"
   },
   "cho-thue-studio-sapphire-smart-city": {
-    "count": 80,
+    "count": 58,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "Studio",
@@ -368,7 +368,7 @@
     "updated": "2026-12-09"
   },
   "cho-thue-studio-tonkin-smart-city": {
-    "count": 11,
+    "count": 7,
     "created": "2026-09-04",
     "indexable": true,
     "loai": "Studio",
