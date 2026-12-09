@@ -10,7 +10,7 @@
       "url": "/",
       "label": "Trang thuê Smart City",
       "reason": "landing chính cho cụm từ khóa thuê Smart City",
-      "inbound_pages": 1920,
+      "inbound_pages": 1923,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -20,7 +20,7 @@
       "url": "/can-ho/",
       "label": "Căn hộ đang cho thuê",
       "reason": "hub URL chi tiết căn active",
-      "inbound_pages": 1867,
+      "inbound_pages": 1870,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -30,7 +30,7 @@
       "url": "/studio/",
       "label": "Thuê Studio",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1908,
+      "inbound_pages": 1911,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -50,7 +50,7 @@
       "url": "/1pn-plus/",
       "label": "Thuê 1PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1908,
+      "inbound_pages": 1911,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -60,7 +60,7 @@
       "url": "/2pn/",
       "label": "Thuê 2PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1908,
+      "inbound_pages": 1911,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -80,7 +80,7 @@
       "url": "/3pn/",
       "label": "Thuê 3PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1908,
+      "inbound_pages": 1911,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -90,7 +90,7 @@
       "url": "/bang-gia-thue-vinhomes-smart-city.html",
       "label": "Bảng giá thuê",
       "reason": "intent giá thuê có dữ liệu thực tế",
-      "inbound_pages": 1910,
+      "inbound_pages": 1913,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -110,7 +110,7 @@
       "url": "/masteri/",
       "label": "Thuê Masteri West Heights",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 219,
+      "inbound_pages": 220,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -254,6 +254,15 @@
       "inbound_pages": 12
     },
     {
+      "url": "/can-ho/cho-thue-can-ho-studio-masteri-31m2-ct-stu-1157/",
+      "first_seen": "2026-12-09",
+      "code": "CT.Stu.1157",
+      "tower": "MasD",
+      "type": "Studio",
+      "district": "Masteri",
+      "inbound_pages": 10
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-studio-lumiere-32m2-tt-st-6991/",
       "first_seen": "2026-12-09",
       "code": "TT.ST.6991",
@@ -279,6 +288,15 @@
       "type": "2 Ngủ",
       "district": "Sola Park",
       "inbound_pages": 9
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-55m2-ct-2n2-674/",
+      "first_seen": "2026-12-09",
+      "code": "CT.2N2.674",
+      "tower": "G3",
+      "type": "2 Ngủ",
+      "district": "Sola Park",
+      "inbound_pages": 10
     },
     {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-55m2-ct-2n2-673/",
@@ -353,6 +371,15 @@
       "inbound_pages": 11
     },
     {
+      "url": "/can-ho/cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-898/",
+      "first_seen": "2026-12-09",
+      "code": "CT.1N+.898",
+      "tower": "G3",
+      "type": "1 Ngủ +",
+      "district": "Sola Park",
+      "inbound_pages": 6
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-894/",
       "first_seen": "2026-12-09",
       "code": "CT.1N+.894",
@@ -396,38 +423,11 @@
       "type": "1 Ngủ +",
       "district": "Masteri",
       "inbound_pages": 14
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-studio-sola-park-32m2-tt-st-6961/",
-      "first_seen": "2026-12-08",
-      "code": "TT.ST.6961",
-      "tower": "SolaPark",
-      "type": "Studio",
-      "district": "Sola Park",
-      "inbound_pages": 4
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-studio-sola-park-32m2-tt-st-6951/",
-      "first_seen": "2026-12-08",
-      "code": "TT.ST.6951",
-      "tower": "SolaPark",
-      "type": "Studio",
-      "district": "Sola Park",
-      "inbound_pages": 7
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-studio-sola-park-32m2-ct-stu-1154/",
-      "first_seen": "2026-12-08",
-      "code": "CT.Stu.1154",
-      "tower": "G2",
-      "type": "Studio",
-      "district": "Sola Park",
-      "inbound_pages": 9
     }
   ],
   "district_inventory": {
     "Sapphire": 302,
-    "Masteri": 162,
+    "Masteri": 163,
     "Lumiere": 133,
     "Sakura": 129,
     "Miami": 127,
