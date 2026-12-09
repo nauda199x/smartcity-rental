@@ -1370,7 +1370,7 @@
       "area_max": 94,
       "area_min": 25,
       "code": "S3",
-      "count": 30,
+      "count": 29,
       "data_code": "S3",
       "district": "Sapphire",
       "first_seen": "2026-10-30",
@@ -1382,10 +1382,10 @@
       "price_min": 5000000,
       "types": [
         {
-          "count": 8,
+          "count": 7,
           "name": "2 Ngủ",
           "price_max": 10000000,
-          "price_min": 7000000
+          "price_min": 8000000
         },
         {
           "count": 7,
