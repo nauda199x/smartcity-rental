@@ -3671,6 +3671,14 @@
   "phan_khu": "Miami",
   "toa": "GS6"
  },
+ "cho-thue-can-ho-1-ngu-miami-48m2-ct-1n-899": {
+  "dien_tich": 48,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.899",
+  "ngay_xuat_hien": "2026-12-09",
+  "phan_khu": "Miami",
+  "toa": "GS6"
+ },
  "cho-thue-can-ho-1-ngu-miami-48m2-tt-1n-5440": {
   "dien_tich": 48,
   "loai": "1 Ngủ",
@@ -4766,6 +4774,22 @@
   "ngay_xuat_hien": "2026-12-08",
   "phan_khu": "Sapphire",
   "toa": "S302"
+ },
+ "cho-thue-can-ho-1-ngu-sapphire-43m2-ct-1n-903": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.903",
+  "ngay_xuat_hien": "2026-12-09",
+  "phan_khu": "Sapphire",
+  "toa": "S205"
+ },
+ "cho-thue-can-ho-1-ngu-sapphire-43m2-ct-1n-904": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.904",
+  "ngay_xuat_hien": "2026-12-09",
+  "phan_khu": "Sapphire",
+  "toa": "S301"
  },
  "cho-thue-can-ho-1-ngu-sapphire-43m2-tt-1n-2692": {
   "dien_tich": 43,
@@ -6083,6 +6107,30 @@
   "dien_tich": 43,
   "loai": "1 Ngủ +",
   "ma": "CT.1N+.898",
+  "ngay_xuat_hien": "2026-12-09",
+  "phan_khu": "Sola Park",
+  "toa": "G3"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-900": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.900",
+  "ngay_xuat_hien": "2026-12-09",
+  "phan_khu": "Sola Park",
+  "toa": "G3"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-901": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.901",
+  "ngay_xuat_hien": "2026-12-09",
+  "phan_khu": "Sola Park",
+  "toa": "G3"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-902": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.902",
   "ngay_xuat_hien": "2026-12-09",
   "phan_khu": "Sola Park",
   "toa": "G3"
@@ -18127,6 +18175,14 @@
   "phan_khu": "Sola Park",
   "toa": "G3"
  },
+ "cho-thue-can-ho-2-ngu-sola-park-55m2-ct-2n2-675": {
+  "dien_tich": 55,
+  "loai": "2 Ngủ",
+  "ma": "CT.2N2.675",
+  "ngay_xuat_hien": "2026-12-09",
+  "phan_khu": "Sola Park",
+  "toa": "G1"
+ },
  "cho-thue-can-ho-2-ngu-sola-park-61m2-ct-2n2-540": {
   "dien_tich": 61,
   "loai": "2 Ngủ",
@@ -22895,6 +22951,14 @@
   "phan_khu": "Canopy",
   "toa": "TC2"
  },
+ "cho-thue-can-ho-studio-canopy-26m2-ct-stu-1159": {
+  "dien_tich": 26,
+  "loai": "Studio",
+  "ma": "CT.Stu.1159",
+  "ngay_xuat_hien": "2026-12-09",
+  "phan_khu": "Canopy",
+  "toa": "TC2"
+ },
  "cho-thue-can-ho-studio-canopy-26m2-ct-stu-752": {
   "dien_tich": 26,
   "loai": "Studio",
@@ -24822,6 +24886,14 @@
   "ngay_xuat_hien": "2026-11-21",
   "phan_khu": "Miami",
   "toa": "GS2"
+ },
+ "cho-thue-can-ho-studio-miami-28m2-ct-stu-1158": {
+  "dien_tich": 28,
+  "loai": "Studio",
+  "ma": "CT.Stu.1158",
+  "ngay_xuat_hien": "2026-12-09",
+  "phan_khu": "Miami",
+  "toa": "GS3"
  },
  "cho-thue-can-ho-studio-miami-28m2-ct-stu-862": {
   "dien_tich": 28,
