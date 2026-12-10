@@ -10,7 +10,7 @@
       "url": "/",
       "label": "Trang thuê Smart City",
       "reason": "landing chính cho cụm từ khóa thuê Smart City",
-      "inbound_pages": 1892,
+      "inbound_pages": 1896,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -20,7 +20,7 @@
       "url": "/can-ho/",
       "label": "Căn hộ đang cho thuê",
       "reason": "hub URL chi tiết căn active",
-      "inbound_pages": 1840,
+      "inbound_pages": 1844,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -30,7 +30,7 @@
       "url": "/studio/",
       "label": "Thuê Studio",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1880,
+      "inbound_pages": 1884,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -50,7 +50,7 @@
       "url": "/1pn-plus/",
       "label": "Thuê 1PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1880,
+      "inbound_pages": 1884,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -60,7 +60,7 @@
       "url": "/2pn/",
       "label": "Thuê 2PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1880,
+      "inbound_pages": 1884,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -70,7 +70,7 @@
       "url": "/2pn-plus/",
       "label": "Thuê 2PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 297,
+      "inbound_pages": 298,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -80,7 +80,7 @@
       "url": "/3pn/",
       "label": "Thuê 3PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1880,
+      "inbound_pages": 1884,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -90,7 +90,7 @@
       "url": "/bang-gia-thue-vinhomes-smart-city.html",
       "label": "Bảng giá thuê",
       "reason": "intent giá thuê có dữ liệu thực tế",
-      "inbound_pages": 1882,
+      "inbound_pages": 1886,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -100,7 +100,7 @@
       "url": "/sapphire/",
       "label": "Thuê Sapphire",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 355,
+      "inbound_pages": 356,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -110,7 +110,7 @@
       "url": "/masteri/",
       "label": "Thuê Masteri West Heights",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 212,
+      "inbound_pages": 213,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -130,7 +130,7 @@
       "url": "/lumiere/",
       "label": "Thuê Lumière Evergreen",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 183,
+      "inbound_pages": 185,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -229,18 +229,18 @@
       "inbound_pages": 26
     },
     {
+      "url": "/a1-lumiere-evergreen/",
+      "label": "A1 Lumière",
+      "district": "Lumiere",
+      "inventory": 25,
+      "inbound_pages": 11
+    },
+    {
       "url": "/west-b-masteri-smart-city/",
       "label": "West B Masteri",
       "district": "Masteri",
       "inventory": 25,
       "inbound_pages": 37
-    },
-    {
-      "url": "/a1-lumiere-evergreen/",
-      "label": "A1 Lumière",
-      "district": "Lumiere",
-      "inventory": 24,
-      "inbound_pages": 11
     }
   ],
   "tier_3": [
@@ -270,6 +270,15 @@
       "type": "Studio",
       "district": "Sapphire",
       "inbound_pages": 11
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-studio-sapphire-28m2-ct-stu-1163/",
+      "first_seen": "2026-12-10",
+      "code": "CT.Stu.1163",
+      "tower": "S203",
+      "type": "Studio",
+      "district": "Sapphire",
+      "inbound_pages": 10
     },
     {
       "url": "/can-ho/cho-thue-can-ho-studio-masteri-31m2-ct-stu-1162/",
@@ -344,6 +353,15 @@
       "inbound_pages": 8
     },
     {
+      "url": "/can-ho/cho-thue-can-ho-2-ngu-masteri-62m2-ct-2n2-685/",
+      "first_seen": "2026-12-10",
+      "code": "CT.2N2.685",
+      "tower": "MasA",
+      "type": "2 Ngủ",
+      "district": "Masteri",
+      "inbound_pages": 13
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-masteri-62m2-ct-2n-502/",
       "first_seen": "2026-12-10",
       "code": "CT.2N+.502",
@@ -353,13 +371,31 @@
       "inbound_pages": 13
     },
     {
+      "url": "/can-ho/cho-thue-can-ho-2-ngu-lumiere-73m2-ct-2n-503/",
+      "first_seen": "2026-12-10",
+      "code": "CT.2N+.503",
+      "tower": "A1",
+      "type": "2 Ngủ +",
+      "district": "Lumiere",
+      "inbound_pages": 15
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-2-ngu-lumiere-67m2-ct-2n2-686/",
+      "first_seen": "2026-12-10",
+      "code": "CT.2N2.686",
+      "tower": "A2",
+      "type": "2 Ngủ",
+      "district": "Lumiere",
+      "inbound_pages": 11
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-lumiere-64m2-ct-2n2-678/",
       "first_seen": "2026-12-10",
       "code": "CT.2N2.678",
       "tower": "A2",
       "type": "2 Ngủ",
       "district": "Lumiere",
-      "inbound_pages": 10
+      "inbound_pages": 11
     },
     {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-lumiere-62m2-ct-2n2-684/",
@@ -387,49 +423,13 @@
       "type": "1 Ngủ",
       "district": "Tonkin",
       "inbound_pages": 7
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-906/",
-      "first_seen": "2026-12-10",
-      "code": "CT.1N+.906",
-      "tower": "G1",
-      "type": "1 Ngủ +",
-      "district": "Sola Park",
-      "inbound_pages": 6
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-1-ngu-miami-48m2-tt-1n-7036/",
-      "first_seen": "2026-12-10",
-      "code": "TT.1N.7036",
-      "tower": "GS",
-      "type": "1 Ngủ",
-      "district": "Miami",
-      "inbound_pages": 11
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-1-ngu-masteri-42m2-ct-1n-907/",
-      "first_seen": "2026-12-10",
-      "code": "CT.1N+.907",
-      "tower": "MasD",
-      "type": "1 Ngủ +",
-      "district": "Masteri",
-      "inbound_pages": 10
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-studio-tonkin-25m2-tt-st-7016/",
-      "first_seen": "2026-12-09",
-      "code": "TT.ST.7016",
-      "tower": "TK",
-      "type": "Studio",
-      "district": "Tonkin",
-      "inbound_pages": 14
     }
   ],
   "district_inventory": {
-    "Sapphire": 285,
-    "Masteri": 155,
+    "Sapphire": 286,
+    "Masteri": 156,
     "Miami": 137,
-    "Lumiere": 127,
+    "Lumiere": 129,
     "Sakura": 122,
     "Canopy": 116,
     "Imperia": 96,
