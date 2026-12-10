@@ -143,9 +143,9 @@
     },
     "GS": {
       "area_max": 82,
-      "area_min": 28,
+      "area_min": 26,
       "code": "GS",
-      "count": 79,
+      "count": 80,
       "data_code": "GS",
       "district": "Miami",
       "first_seen": "2026-10-30",
@@ -175,10 +175,10 @@
           "price_min": 9500000
         },
         {
-          "count": 10,
+          "count": 11,
           "name": "Studio",
           "price_max": 7000000,
-          "price_min": 6000000
+          "price_min": 5500000
         },
         {
           "count": 8,
@@ -708,7 +708,7 @@
       "area_max": 80,
       "area_min": 27,
       "code": "MAS",
-      "count": 81,
+      "count": 83,
       "data_code": "MAS",
       "district": "Masteri",
       "first_seen": "2026-10-30",
@@ -732,13 +732,13 @@
           "price_min": 10000000
         },
         {
-          "count": 10,
+          "count": 11,
           "name": "3 Ngủ",
           "price_max": 22000000,
           "price_min": 11000000
         },
         {
-          "count": 8,
+          "count": 9,
           "name": "2 Ngủ +",
           "price_max": 17000000,
           "price_min": 12000000
@@ -1168,10 +1168,10 @@
       ]
     },
     "S2": {
-      "area_max": 75,
+      "area_max": 76,
       "area_min": 28,
       "code": "S2",
-      "count": 40,
+      "count": 42,
       "data_code": "S2",
       "district": "Sapphire",
       "first_seen": "2026-10-30",
@@ -1183,7 +1183,7 @@
       "price_min": 6000000,
       "types": [
         {
-          "count": 21,
+          "count": 22,
           "name": "2 Ngủ",
           "price_max": 10500000,
           "price_min": 7500000
@@ -1195,7 +1195,7 @@
           "price_min": 6000000
         },
         {
-          "count": 5,
+          "count": 6,
           "name": "3 Ngủ",
           "price_max": 16000000,
           "price_min": 8500000
