@@ -70,7 +70,7 @@
       "url": "/2pn-plus/",
       "label": "Thuê 2PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 298,
+      "inbound_pages": 297,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -110,7 +110,7 @@
       "url": "/masteri/",
       "label": "Thuê Masteri West Heights",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 210,
+      "inbound_pages": 212,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -130,7 +130,7 @@
       "url": "/lumiere/",
       "label": "Thuê Lumière Evergreen",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 182,
+      "inbound_pages": 183,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -194,18 +194,18 @@
       "inbound_pages": 10
     },
     {
-      "url": "/imperia-imperia-smart-city/",
-      "label": "Imperia Imperia",
-      "district": "Imperia",
-      "inventory": 50,
-      "inbound_pages": 13
-    },
-    {
       "url": "/s1-sapphire-smart-city/",
       "label": "S1 Sapphire",
       "district": "Sapphire",
       "inventory": 50,
       "inbound_pages": 26
+    },
+    {
+      "url": "/imperia-imperia-smart-city/",
+      "label": "Imperia Imperia",
+      "district": "Imperia",
+      "inventory": 49,
+      "inbound_pages": 13
     },
     {
       "url": "/s4-sapphire-smart-city/",
@@ -239,7 +239,7 @@
       "url": "/a1-lumiere-evergreen/",
       "label": "A1 Lumière",
       "district": "Lumiere",
-      "inventory": 23,
+      "inventory": 24,
       "inbound_pages": 11
     }
   ],
@@ -272,6 +272,15 @@
       "inbound_pages": 11
     },
     {
+      "url": "/can-ho/cho-thue-can-ho-studio-masteri-31m2-ct-stu-1162/",
+      "first_seen": "2026-12-10",
+      "code": "CT.Stu.1162",
+      "tower": "masD",
+      "type": "Studio",
+      "district": "Masteri",
+      "inbound_pages": 12
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-3-ngu-sola-park-75m2-ct-3n-273/",
       "first_seen": "2026-12-10",
       "code": "CT.3N.273",
@@ -290,6 +299,33 @@
       "inbound_pages": 3
     },
     {
+      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-61m2-ct-2n2-682/",
+      "first_seen": "2026-12-10",
+      "code": "CT.2N2.682",
+      "tower": "G1",
+      "type": "2 Ngủ",
+      "district": "Sola Park",
+      "inbound_pages": 3
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-54m2-ct-2n2-683/",
+      "first_seen": "2026-12-10",
+      "code": "CT.2N2.683",
+      "tower": "G1",
+      "type": "2 Ngủ",
+      "district": "Sola Park",
+      "inbound_pages": 8
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-54m2-ct-2n2-681/",
+      "first_seen": "2026-12-10",
+      "code": "CT.2N2.681",
+      "tower": "G1",
+      "type": "2 Ngủ",
+      "district": "Sola Park",
+      "inbound_pages": 8
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-54m2-ct-2n2-680/",
       "first_seen": "2026-12-10",
       "code": "CT.2N2.680",
@@ -305,7 +341,7 @@
       "tower": "G1",
       "type": "2 Ngủ",
       "district": "Sola Park",
-      "inbound_pages": 6
+      "inbound_pages": 8
     },
     {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-masteri-62m2-ct-2n-502/",
@@ -321,6 +357,15 @@
       "first_seen": "2026-12-10",
       "code": "CT.2N2.678",
       "tower": "A2",
+      "type": "2 Ngủ",
+      "district": "Lumiere",
+      "inbound_pages": 10
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-2-ngu-lumiere-62m2-ct-2n2-684/",
+      "first_seen": "2026-12-10",
+      "code": "CT.2N2.684",
+      "tower": "A1",
       "type": "2 Ngủ",
       "district": "Lumiere",
       "inbound_pages": 10
@@ -362,6 +407,15 @@
       "inbound_pages": 11
     },
     {
+      "url": "/can-ho/cho-thue-can-ho-1-ngu-masteri-42m2-ct-1n-907/",
+      "first_seen": "2026-12-10",
+      "code": "CT.1N+.907",
+      "tower": "MasD",
+      "type": "1 Ngủ +",
+      "district": "Masteri",
+      "inbound_pages": 10
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-studio-tonkin-25m2-tt-st-7016/",
       "first_seen": "2026-12-09",
       "code": "TT.ST.7016",
@@ -369,70 +423,16 @@
       "type": "Studio",
       "district": "Tonkin",
       "inbound_pages": 14
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-studio-sola-park-32m2-tt-st-7025/",
-      "first_seen": "2026-12-09",
-      "code": "TT.ST.7025",
-      "tower": "SolaPark",
-      "type": "Studio",
-      "district": "Sola Park",
-      "inbound_pages": 8
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-studio-sola-park-32m2-tt-st-7023/",
-      "first_seen": "2026-12-09",
-      "code": "TT.ST.7023",
-      "tower": "SolaPark",
-      "type": "Studio",
-      "district": "Sola Park",
-      "inbound_pages": 6
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-studio-sola-park-32m2-tt-st-6996/",
-      "first_seen": "2026-12-09",
-      "code": "TT.ST.6996",
-      "tower": "SolaPark",
-      "type": "Studio",
-      "district": "Sola Park",
-      "inbound_pages": 4
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-studio-sapphire-32m2-ct-stu-1156/",
-      "first_seen": "2026-12-09",
-      "code": "CT.Stu.1156",
-      "tower": "S101",
-      "type": "Studio",
-      "district": "Sapphire",
-      "inbound_pages": 13
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-studio-miami-34m2-tt-st-7033/",
-      "first_seen": "2026-12-09",
-      "code": "TT.ST.7033",
-      "tower": "GS",
-      "type": "Studio",
-      "district": "Miami",
-      "inbound_pages": 10
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-studio-miami-32m2-tt-st-7030/",
-      "first_seen": "2026-12-09",
-      "code": "TT.ST.7030",
-      "tower": "GS",
-      "type": "Studio",
-      "district": "Miami",
-      "inbound_pages": 14
     }
   ],
   "district_inventory": {
     "Sapphire": 285,
-    "Masteri": 153,
+    "Masteri": 155,
     "Miami": 137,
-    "Lumiere": 126,
+    "Lumiere": 127,
     "Sakura": 122,
     "Canopy": 116,
-    "Imperia": 97,
+    "Imperia": 96,
     "Tonkin": 37
   },
   "summary": {
