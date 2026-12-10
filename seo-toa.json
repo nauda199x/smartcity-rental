@@ -2245,7 +2245,7 @@
       "area_max": 83,
       "area_min": 41,
       "code": "TK2",
-      "count": 10,
+      "count": 9,
       "data_code": "TK2",
       "district": "Tonkin",
       "first_seen": "2026-09-10",
@@ -2263,7 +2263,7 @@
           "price_min": 11000000
         },
         {
-          "count": 3,
+          "count": 2,
           "name": "1 Ngủ +",
           "price_max": 10000000,
           "price_min": 9000000

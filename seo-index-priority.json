@@ -70,7 +70,7 @@
       "url": "/2pn-plus/",
       "label": "Thuê 2PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 300,
+      "inbound_pages": 301,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -344,6 +344,15 @@
       "inbound_pages": 2
     },
     {
+      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-64m2-ct-2n-504/",
+      "first_seen": "2026-12-10",
+      "code": "CT.2N+.504",
+      "tower": "G3",
+      "type": "2 Ngủ +",
+      "district": "Sola Park",
+      "inbound_pages": 8
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-61m2-tt-2n-7039/",
       "first_seen": "2026-12-10",
       "code": "TT.2N.7039",
@@ -360,6 +369,15 @@
       "type": "2 Ngủ",
       "district": "Sola Park",
       "inbound_pages": 3
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-55m2-ct-2n2-687/",
+      "first_seen": "2026-12-10",
+      "code": "CT.2N2.687",
+      "tower": "G3",
+      "type": "2 Ngủ",
+      "district": "Sola Park",
+      "inbound_pages": 4
     },
     {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-54m2-tt-2n-7043/",
@@ -395,7 +413,7 @@
       "tower": "G3",
       "type": "2 Ngủ",
       "district": "Sola Park",
-      "inbound_pages": 6
+      "inbound_pages": 7
     },
     {
       "url": "/can-ho/cho-thue-can-ho-2-ngu-sola-park-54m2-ct-2n2-679/",
@@ -405,24 +423,6 @@
       "type": "2 Ngủ",
       "district": "Sola Park",
       "inbound_pages": 8
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-2-ngu-sapphire-55m2-tt-2n-7041/",
-      "first_seen": "2026-12-10",
-      "code": "TT.2N.7041",
-      "tower": "S2",
-      "type": "2 Ngủ",
-      "district": "Sapphire",
-      "inbound_pages": 13
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-2-ngu-masteri-62m2-ct-2n2-685/",
-      "first_seen": "2026-12-10",
-      "code": "CT.2N2.685",
-      "tower": "MasA",
-      "type": "2 Ngủ",
-      "district": "Masteri",
-      "inbound_pages": 13
     }
   ],
   "district_inventory": {
@@ -433,7 +433,7 @@
     "Sakura": 122,
     "Canopy": 116,
     "Imperia": 96,
-    "Tonkin": 37
+    "Tonkin": 36
   },
   "summary": {
     "tier_1_count": 15,

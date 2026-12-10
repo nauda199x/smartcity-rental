@@ -88,9 +88,9 @@
     "updated": "2026-12-10"
   },
   "cho-thue-1pn-plus-tonkin-smart-city": {
-    "count": 4,
+    "count": 3,
     "created": "2026-12-09",
-    "indexable": true,
+    "indexable": false,
     "loai": "1 Ngủ +",
     "phanKhu": "Tonkin",
     "updated": "2026-12-10"
