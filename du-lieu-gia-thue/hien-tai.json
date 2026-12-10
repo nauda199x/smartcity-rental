@@ -1,26 +1,26 @@
 {
   "updated": "2026-12-10",
   "source": "data.json",
-  "active_count": 1284,
+  "active_count": 1286,
   "min_sample": 3,
   "overall": {
-    "n": 1284,
+    "n": 1286,
     "min": 5000000,
     "max": 22000000,
     "median": 9500000.0
   },
   "by_type": {
     "1 Ngủ": {
-      "n": 169,
+      "n": 170,
       "min": 5500000,
       "max": 14500000,
-      "median": 8600000
+      "median": 8550000.0
     },
     "1 Ngủ +": {
-      "n": 201,
+      "n": 202,
       "min": 6500000,
       "max": 13000000,
-      "median": 8000000
+      "median": 8000000.0
     },
     "2 Ngủ": {
       "n": 384,
@@ -79,10 +79,10 @@
       "median": 9250000.0
     },
     "Sakura": {
-      "n": 122,
+      "n": 123,
       "min": 5400000,
       "max": 18000000,
-      "median": 10000000.0
+      "median": 10000000
     },
     "Sapphire": {
       "n": 288,
@@ -91,10 +91,10 @@
       "median": 9000000.0
     },
     "Sola Park": {
-      "n": 321,
+      "n": 322,
       "min": 5800000,
       "max": 15000000,
-      "median": 8500000
+      "median": 8500000.0
     },
     "Tonkin": {
       "n": 36,
@@ -117,16 +117,16 @@
       "median": 10500000.0
     },
     "Nhà Nguyên Bản": {
-      "n": 229,
+      "n": 230,
       "min": 5000000,
       "max": 17000000,
-      "median": 8500000
+      "median": 8500000.0
     },
     "Đồ Cơ bản": {
-      "n": 377,
+      "n": 378,
       "min": 5500000,
       "max": 17000000,
-      "median": 8500000
+      "median": 8500000.0
     }
   },
   "zone_type_interior": [
@@ -908,10 +908,10 @@
       "zone": "Sakura",
       "type": "1 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 11,
+      "n": 12,
       "min": 6500000,
       "max": 7500000,
-      "median": 7000000
+      "median": 7000000.0
     },
     {
       "zone": "Sakura",
@@ -1259,10 +1259,10 @@
       "zone": "Sola Park",
       "type": "1 Ngủ +",
       "interior": "Đồ Cơ bản",
-      "n": 83,
+      "n": 84,
       "min": 6500000,
       "max": 8500000,
-      "median": 7000000
+      "median": 7000000.0
     },
     {
       "zone": "Sola Park",
