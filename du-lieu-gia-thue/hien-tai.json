@@ -441,9 +441,9 @@
       "type": "1 Ngủ +",
       "interior": "Đồ Cơ bản",
       "n": 1,
-      "min": 8500000,
-      "max": 8500000,
-      "median": 8500000
+      "min": 8000000,
+      "max": 8000000,
+      "median": 8000000
     },
     {
       "zone": "Lumiere",
