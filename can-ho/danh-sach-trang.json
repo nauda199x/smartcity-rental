@@ -19487,6 +19487,14 @@
   "phan_khu": "Sola Park",
   "toa": "SolaPark"
  },
+ "cho-thue-can-ho-2-ngu-sola-park-61m2-tt-2n-7095": {
+  "dien_tich": 61,
+  "loai": "2 Ngủ",
+  "ma": "TT.2N.7095",
+  "ngay_xuat_hien": "2026-12-11",
+  "phan_khu": "Sola Park",
+  "toa": "SolaPark"
+ },
  "cho-thue-can-ho-2-ngu-sola-park-62m2-ct-2n2-614": {
   "dien_tich": 62,
   "loai": "2 Ngủ",
@@ -20644,6 +20652,14 @@
   "loai": "2 Ngủ +",
   "ma": "TT.2NP.7040",
   "ngay_xuat_hien": "2026-12-10",
+  "phan_khu": "Sola Park",
+  "toa": "SolaPark"
+ },
+ "cho-thue-can-ho-2-ngu-sola-park-64m2-tt-2np-7096": {
+  "dien_tich": 64,
+  "loai": "2 Ngủ +",
+  "ma": "TT.2NP.7096",
+  "ngay_xuat_hien": "2026-12-11",
   "phan_khu": "Sola Park",
   "toa": "SolaPark"
  },

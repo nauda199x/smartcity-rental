@@ -40,7 +40,7 @@
       "url": "/1pn/",
       "label": "Thuê 1PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 364,
+      "inbound_pages": 363,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -70,7 +70,7 @@
       "url": "/2pn-plus/",
       "label": "Thuê 2PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 305,
+      "inbound_pages": 306,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -150,7 +150,7 @@
       "url": "/canopy/",
       "label": "Thuê The Canopy",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 175,
+      "inbound_pages": 174,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -180,18 +180,18 @@
       "inbound_pages": 11
     },
     {
-      "url": "/tc-canopy-smart-city/",
-      "label": "TC Canopy",
-      "district": "Canopy",
-      "inventory": 73,
-      "inbound_pages": 10
-    },
-    {
       "url": "/lumiere-lumiere-smart-city/",
       "label": "Lumiere Lumiere",
       "district": "Lumiere",
       "inventory": 72,
       "inbound_pages": 11
+    },
+    {
+      "url": "/tc-canopy-smart-city/",
+      "label": "TC Canopy",
+      "district": "Canopy",
+      "inventory": 72,
+      "inbound_pages": 10
     },
     {
       "url": "/s1-sapphire-smart-city/",
@@ -431,7 +431,7 @@
     "Miami": 145,
     "Lumiere": 130,
     "Sakura": 127,
-    "Canopy": 121,
+    "Canopy": 120,
     "Imperia": 103,
     "Tonkin": 40
   },
