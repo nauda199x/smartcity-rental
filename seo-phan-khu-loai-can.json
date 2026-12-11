@@ -8,7 +8,7 @@
     "updated": "2026-12-11"
   },
   "cho-thue-1pn-imperia-smart-city": {
-    "count": 19,
+    "count": 20,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -24,7 +24,7 @@
     "updated": "2026-12-11"
   },
   "cho-thue-1pn-masteri-smart-city": {
-    "count": 28,
+    "count": 27,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -280,7 +280,7 @@
     "updated": "2026-12-11"
   },
   "cho-thue-3pn-miami-smart-city": {
-    "count": 17,
+    "count": 18,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "3 Ngủ",
@@ -320,7 +320,7 @@
     "updated": "2026-12-11"
   },
   "cho-thue-studio-imperia-smart-city": {
-    "count": 15,
+    "count": 16,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "Studio",
@@ -336,7 +336,7 @@
     "updated": "2026-12-11"
   },
   "cho-thue-studio-masteri-smart-city": {
-    "count": 18,
+    "count": 19,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "Studio",
@@ -344,7 +344,7 @@
     "updated": "2026-12-11"
   },
   "cho-thue-studio-miami-smart-city": {
-    "count": 19,
+    "count": 20,
     "created": "2026-09-17",
     "indexable": true,
     "loai": "Studio",
@@ -360,7 +360,7 @@
     "updated": "2026-12-11"
   },
   "cho-thue-studio-sapphire-smart-city": {
-    "count": 59,
+    "count": 60,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "Studio",
@@ -368,7 +368,7 @@
     "updated": "2026-12-11"
   },
   "cho-thue-studio-tonkin-smart-city": {
-    "count": 8,
+    "count": 9,
     "created": "2026-09-04",
     "indexable": true,
     "loai": "Studio",
