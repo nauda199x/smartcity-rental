@@ -8687,6 +8687,14 @@
   "phan_khu": "Canopy",
   "toa": "TC3"
  },
+ "cho-thue-can-ho-2-ngu-canopy-65m2-ct-2n2-689": {
+  "dien_tich": 65,
+  "loai": "2 Ngủ",
+  "ma": "CT.2N2.689",
+  "ngay_xuat_hien": "2026-12-11",
+  "phan_khu": "Canopy",
+  "toa": "TC1"
+ },
  "cho-thue-can-ho-2-ngu-canopy-65m2-tt-2n-4286": {
   "dien_tich": 65,
   "loai": "2 Ngủ",
@@ -16486,6 +16494,14 @@
   "ngay_xuat_hien": "2026-11-20",
   "phan_khu": "Sapphire",
   "toa": "S203"
+ },
+ "cho-thue-can-ho-2-ngu-sapphire-63m2-ct-2n-505": {
+  "dien_tich": 63,
+  "loai": "2 Ngủ +",
+  "ma": "CT.2N+.505",
+  "ngay_xuat_hien": "2026-12-11",
+  "phan_khu": "Sapphire",
+  "toa": "S105"
  },
  "cho-thue-can-ho-2-ngu-sapphire-63m2-tt-2n-5555": {
   "dien_tich": 63,
@@ -26182,6 +26198,14 @@
   "ngay_xuat_hien": "2026-12-01",
   "phan_khu": "Sakura",
   "toa": "SA2"
+ },
+ "cho-thue-can-ho-studio-sakura-30m2-ct-stu-1165": {
+  "dien_tich": 30,
+  "loai": "Studio",
+  "ma": "CT.Stu.1165",
+  "ngay_xuat_hien": "2026-12-11",
+  "phan_khu": "Sakura",
+  "toa": "SA1"
  },
  "cho-thue-can-ho-studio-sakura-30m2-ct-stu-660": {
   "dien_tich": 30,
