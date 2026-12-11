@@ -7,7 +7,7 @@
     "n": 1318,
     "min": 5000000,
     "max": 22000000,
-    "median": 9500000.0
+    "median": 9350000.0
   },
   "by_type": {
     "1 Ngủ": {
@@ -111,16 +111,16 @@
       "median": 9000000.0
     },
     "Full nội thất": {
-      "n": 675,
+      "n": 674,
       "min": 6000000,
       "max": 22000000,
-      "median": 10500000
+      "median": 10500000.0
     },
     "Nhà Nguyên Bản": {
-      "n": 232,
+      "n": 233,
       "min": 5000000,
       "max": 17000000,
-      "median": 8500000.0
+      "median": 8500000
     },
     "Đồ Cơ bản": {
       "n": 381,
@@ -1268,19 +1268,19 @@
       "zone": "Sola Park",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 7,
-      "min": 9500000,
+      "n": 6,
+      "min": 10000000,
       "max": 13000000,
-      "median": 11000000
+      "median": 11000000.0
     },
     {
       "zone": "Sola Park",
       "type": "2 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 19,
-      "min": 8500000,
+      "n": 20,
+      "min": 8000000,
       "max": 10000000,
-      "median": 9000000
+      "median": 9000000.0
     },
     {
       "zone": "Sola Park",
