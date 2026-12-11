@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-11",
   "source": "data.json",
-  "active_count": 1316,
+  "active_count": 1318,
   "min_sample": 3,
   "overall": {
-    "n": 1316,
+    "n": 1318,
     "min": 5000000,
     "max": 22000000,
     "median": 9500000.0
@@ -17,10 +17,10 @@
       "median": 8600000
     },
     "1 Ngủ +": {
-      "n": 207,
+      "n": 208,
       "min": 6000000,
       "max": 13000000,
-      "median": 8000000
+      "median": 8000000.0
     },
     "2 Ngủ": {
       "n": 393,
@@ -41,10 +41,10 @@
       "median": 13000000
     },
     "Studio": {
-      "n": 198,
+      "n": 199,
       "min": 5000000,
       "max": 9500000,
-      "median": 7000000.0
+      "median": 7000000
     }
   },
   "by_zone": {
@@ -55,10 +55,10 @@
       "median": 10500000
     },
     "Imperia": {
-      "n": 51,
+      "n": 52,
       "min": 7000000,
       "max": 14500000,
-      "median": 9500000
+      "median": 9500000.0
     },
     "Lumiere": {
       "n": 58,
@@ -67,10 +67,10 @@
       "median": 11000000.0
     },
     "Masteri": {
-      "n": 161,
+      "n": 162,
       "min": 6000000,
       "max": 22000000,
-      "median": 12000000
+      "median": 12000000.0
     },
     "Miami": {
       "n": 143,
@@ -111,7 +111,7 @@
       "median": 9000000.0
     },
     "Full nội thất": {
-      "n": 673,
+      "n": 675,
       "min": 6000000,
       "max": 22000000,
       "median": 10500000
@@ -386,10 +386,10 @@
       "zone": "Imperia",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 9,
+      "n": 10,
       "min": 7000000,
       "max": 8000000,
-      "median": 7000000
+      "median": 7000000.0
     },
     {
       "zone": "Lumiere",
@@ -575,10 +575,10 @@
       "zone": "Masteri",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 27,
+      "n": 28,
       "min": 8500000,
       "max": 13000000,
-      "median": 11000000
+      "median": 11000000.0
     },
     {
       "zone": "Masteri",

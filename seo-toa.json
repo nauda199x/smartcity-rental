@@ -532,7 +532,7 @@
       "area_max": 64,
       "area_min": 28,
       "code": "I4",
-      "count": 10,
+      "count": 11,
       "data_code": "I4",
       "district": "Imperia",
       "first_seen": "2026-09-10",
@@ -550,6 +550,12 @@
           "price_min": 10000000
         },
         {
+          "count": 3,
+          "name": "Studio",
+          "price_max": 7000000,
+          "price_min": 7000000
+        },
+        {
           "count": 2,
           "name": "1 Ngủ +",
           "price_max": 10000000,
@@ -560,12 +566,6 @@
           "name": "2 Ngủ",
           "price_max": 10000000,
           "price_min": 10000000
-        },
-        {
-          "count": 2,
-          "name": "Studio",
-          "price_max": 7000000,
-          "price_min": 7000000
         }
       ]
     },
@@ -896,7 +896,7 @@
       "area_max": 75,
       "area_min": 30,
       "code": "MASD",
-      "count": 14,
+      "count": 15,
       "data_code": "MasD",
       "district": "Masteri",
       "first_seen": "2026-09-10",
@@ -908,7 +908,7 @@
       "price_min": 6000000,
       "types": [
         {
-          "count": 5,
+          "count": 6,
           "name": "1 Ngủ +",
           "price_max": 12000000,
           "price_min": 9000000
