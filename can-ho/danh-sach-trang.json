@@ -6359,6 +6359,14 @@
   "phan_khu": "Sola Park",
   "toa": "G1"
  },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-915": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.915",
+  "ngay_xuat_hien": "2026-12-11",
+  "phan_khu": "Sola Park",
+  "toa": "G1"
+ },
  "cho-thue-can-ho-1-ngu-sola-park-43m2-tt-1n-5614": {
   "dien_tich": 43,
   "loai": "1 Ngủ",
@@ -9292,6 +9300,14 @@
   "loai": "2 Ngủ",
   "ma": "CT.2N1.335",
   "ngay_xuat_hien": "2026-12-01",
+  "phan_khu": "Imperia",
+  "toa": "I2"
+ },
+ "cho-thue-can-ho-2-ngu-imperia-54m2-ct-2n1-340": {
+  "dien_tich": 54,
+  "loai": "2 Ngủ",
+  "ma": "CT.2N1.340",
+  "ngay_xuat_hien": "2026-12-11",
   "phan_khu": "Imperia",
   "toa": "I2"
  },
@@ -22196,6 +22212,14 @@
   "loai": "3 Ngủ",
   "ma": "TT.3N.6885",
   "ngay_xuat_hien": "2026-12-06",
+  "phan_khu": "Sakura",
+  "toa": "SA"
+ },
+ "cho-thue-can-ho-3-ngu-sakura-78m2-tt-3n-7085": {
+  "dien_tich": 78,
+  "loai": "3 Ngủ",
+  "ma": "TT.3N.7085",
+  "ngay_xuat_hien": "2026-12-11",
   "phan_khu": "Sakura",
   "toa": "SA"
  },
