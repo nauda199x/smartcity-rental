@@ -403,7 +403,7 @@
       "area_max": 75,
       "area_min": 32,
       "code": "I1",
-      "count": 12,
+      "count": 13,
       "data_code": "I1",
       "district": "Imperia",
       "first_seen": "2026-09-10",
@@ -421,7 +421,7 @@
           "price_min": 7500000
         },
         {
-          "count": 4,
+          "count": 5,
           "name": "2 Ngủ",
           "price_max": 11000000,
           "price_min": 9000000
@@ -676,7 +676,7 @@
       "name": "Lumiere Lumiere",
       "path": "/lumiere-lumiere-smart-city/",
       "price_max": 26000000,
-      "price_min": 7500000,
+      "price_min": 7000000,
       "types": [
         {
           "count": 38,
@@ -706,7 +706,7 @@
           "count": 4,
           "name": "Studio",
           "price_max": 9500000,
-          "price_min": 7500000
+          "price_min": 7000000
         }
       ]
     },
@@ -714,7 +714,7 @@
       "area_max": 80,
       "area_min": 27,
       "code": "MAS",
-      "count": 84,
+      "count": 83,
       "data_code": "MAS",
       "district": "Masteri",
       "first_seen": "2026-10-30",
@@ -727,15 +727,15 @@
       "types": [
         {
           "count": 28,
-          "name": "1 Ngủ",
-          "price_max": 14000000,
-          "price_min": 8000000
-        },
-        {
-          "count": 28,
           "name": "2 Ngủ",
           "price_max": 16000000,
           "price_min": 10000000
+        },
+        {
+          "count": 27,
+          "name": "1 Ngủ",
+          "price_max": 14000000,
+          "price_min": 8000000
         },
         {
           "count": 11,
@@ -849,7 +849,7 @@
       "area_max": 74,
       "area_min": 27,
       "code": "MASC",
-      "count": 17,
+      "count": 19,
       "data_code": "MasC",
       "district": "Masteri",
       "first_seen": "2026-09-10",
@@ -858,13 +858,19 @@
       "name": "West C Masteri",
       "path": "/west-c-masteri-smart-city/",
       "price_max": 14000000,
-      "price_min": 8000000,
+      "price_min": 6500000,
       "types": [
         {
           "count": 5,
           "name": "2 Ngủ +",
           "price_max": 14000000,
           "price_min": 10500000
+        },
+        {
+          "count": 5,
+          "name": "Studio",
+          "price_max": 9000000,
+          "price_min": 6500000
         },
         {
           "count": 4,
@@ -879,12 +885,6 @@
           "price_min": 11500000
         },
         {
-          "count": 3,
-          "name": "Studio",
-          "price_max": 9000000,
-          "price_min": 8000000
-        },
-        {
           "count": 1,
           "name": "3 Ngủ",
           "price_max": 13000000,
@@ -896,7 +896,7 @@
       "area_max": 75,
       "area_min": 30,
       "code": "MASD",
-      "count": 13,
+      "count": 14,
       "data_code": "MasD",
       "district": "Masteri",
       "first_seen": "2026-09-10",
@@ -908,9 +908,9 @@
       "price_min": 6000000,
       "types": [
         {
-          "count": 4,
+          "count": 5,
           "name": "1 Ngủ +",
-          "price_max": 11000000,
+          "price_max": 12000000,
           "price_min": 9000000
         },
         {
@@ -1478,7 +1478,7 @@
       "last_seen": "2026-12-11",
       "name": "S3.02",
       "path": "/s3-02-vinhomes-smart-city/",
-      "price_max": 11000000,
+      "price_max": 10500000,
       "price_min": 6500000,
       "types": [
         {
@@ -1496,7 +1496,7 @@
         {
           "count": 2,
           "name": "2 Ngủ +",
-          "price_max": 11000000,
+          "price_max": 10500000,
           "price_min": 8000000
         },
         {
@@ -1828,7 +1828,7 @@
       "area_max": 80,
       "area_min": 26,
       "code": "SA2",
-      "count": 12,
+      "count": 13,
       "data_code": "SA2",
       "district": "Sakura",
       "first_seen": "2026-09-18",
@@ -1840,7 +1840,7 @@
       "price_min": 6000000,
       "types": [
         {
-          "count": 6,
+          "count": 7,
           "name": "Studio",
           "price_max": 8500000,
           "price_min": 6000000
@@ -1969,7 +1969,7 @@
       "area_max": 84,
       "area_min": 25,
       "code": "TC",
-      "count": 70,
+      "count": 69,
       "data_code": "TC",
       "district": "Canopy",
       "first_seen": "2026-10-30",
@@ -1981,7 +1981,7 @@
       "price_min": 6000000,
       "types": [
         {
-          "count": 30,
+          "count": 29,
           "name": "2 Ngủ",
           "price_max": 16000000,
           "price_min": 8000000
@@ -2063,7 +2063,7 @@
       "area_max": 80,
       "area_min": 26,
       "code": "TC2",
-      "count": 19,
+      "count": 20,
       "data_code": "TC2",
       "district": "Canopy",
       "first_seen": "2026-09-10",
@@ -2099,10 +2099,10 @@
           "price_min": 10500000
         },
         {
-          "count": 1,
+          "count": 2,
           "name": "1 Ngủ +",
           "price_max": 10500000,
-          "price_min": 10500000
+          "price_min": 9000000
         },
         {
           "count": 1,
@@ -2116,7 +2116,7 @@
       "area_max": 83,
       "area_min": 25,
       "code": "TC3",
-      "count": 12,
+      "count": 13,
       "data_code": "TC3",
       "district": "Canopy",
       "first_seen": "2026-09-10",
@@ -2144,6 +2144,12 @@
           "name": "Studio",
           "price_max": 7500000,
           "price_min": 6000000
+        },
+        {
+          "count": 1,
+          "name": "1 Ngủ +",
+          "price_max": 10000000,
+          "price_min": 10000000
         },
         {
           "count": 1,
@@ -2251,7 +2257,7 @@
       "area_max": 83,
       "area_min": 41,
       "code": "TK2",
-      "count": 9,
+      "count": 10,
       "data_code": "TK2",
       "district": "Tonkin",
       "first_seen": "2026-09-10",
@@ -2259,7 +2265,7 @@
       "last_seen": "2026-12-11",
       "name": "TK2 Tonkin",
       "path": "/tk2-tonkin-smart-city/",
-      "price_max": 15000000,
+      "price_max": 15500000,
       "price_min": 8500000,
       "types": [
         {
@@ -2275,6 +2281,12 @@
           "price_min": 9000000
         },
         {
+          "count": 2,
+          "name": "3 Ngủ",
+          "price_max": 15500000,
+          "price_min": 15000000
+        },
+        {
           "count": 1,
           "name": "1 Ngủ",
           "price_max": 8500000,
@@ -2285,12 +2297,6 @@
           "name": "2 Ngủ +",
           "price_max": 14500000,
           "price_min": 14500000
-        },
-        {
-          "count": 1,
-          "name": "3 Ngủ",
-          "price_max": 15000000,
-          "price_min": 15000000
         }
       ]
     }
