@@ -101,7 +101,7 @@ class PhotoSyncTest(unittest.TestCase):
         responses = iter(["Temporary Drive challenge", fixture([photo(A)])])
         delays = []
         files = scanner.fetch_folder_with_retry(
-            FOLDER, fetch_text=lambda _: next(responses),
+            FOLDER, fetch_text=lambda url: "challenge" if "embeddedfolderview" in url else next(responses),
             sleep=delays.append, attempts=2,
         )
         self.assertEqual([f["id"] for f in files], [A])
@@ -280,6 +280,65 @@ class DownloadCacheTest(unittest.TestCase):
             self.assertEqual(m.xu_ly_anh(bg, True), ("error", "404"))
             fetch.assert_called_once_with(bg, False, True)
 
+
+
+def embedded(entries):
+    """Mô phỏng trang https://drive.google.com/embeddedfolderview?id=..."""
+    parts = []
+    for ident, name, kind in entries:
+        href = ("https://drive.google.com/drive/folders/" + ident if kind == "folder"
+                else "https://drive.google.com/file/d/" + ident + "/view?usp=drive_web")
+        parts.append('<div class="flip-entry" id="entry-' + ident + '" tabindex="0" role="link">'
+                     '<a href="' + href + '" target="_blank"><div class="flip-entry-thumb">'
+                     '<img src="https://lh3.google.com/u/0/d/' + ident + '=w200"></div>'
+                     '<div class="flip-entry-info"><div class="flip-entry-title">' + name + '</div>'
+                     '<div class="flip-entry-last-modified"><div>12 thg 12</div></div></div></a></div>')
+    return ('<html><body><div class="flip-entries">' + "".join(parts) + '</div></body></html>')
+
+
+class EmbeddedFallbackTest(unittest.TestCase):
+    def test_new_drive_layout_falls_back_to_embedded_view(self):
+        video = "video_D123456789"
+        pages = {
+            "https://drive.google.com/drive/folders/" + FOLDER: "window['_DRIVE_ivd'] = '[]';",
+            "https://drive.google.com/embeddedfolderview?id=" + FOLDER:
+                embedded([(A, "IMG_1.JPG", "file"), (B, "b &amp; c.heic", "file"),
+                          (video, "clip.MOV", "file"), ("doc_E123456789", "hop dong.pdf", "file")]),
+        }
+        with contextlib.redirect_stdout(io.StringIO()):
+            files = scanner.fetch_folder_with_retry(FOLDER, fetch_text=pages.__getitem__,
+                                                    sleep=lambda _: None, attempts=1)
+        self.assertEqual([(f["id"], f["kind"]) for f in files],
+                         [(A, "image"), (B, "image"), (video, "video")])
+        self.assertEqual(files[1]["name"], "b & c.heic")
+
+    def test_embedded_subfolder_is_scanned(self):
+        sub = "sub_F123456789"
+        pages = {
+            "https://drive.google.com/drive/folders/" + FOLDER: "x",
+            "https://drive.google.com/embeddedfolderview?id=" + FOLDER: embedded([(sub, "Anh", "folder")]),
+            "https://drive.google.com/drive/folders/" + sub: "x",
+            "https://drive.google.com/embeddedfolderview?id=" + sub: embedded([(C, "c.png", "file")]),
+        }
+        with contextlib.redirect_stdout(io.StringIO()):
+            files = scanner.fetch_folder_with_retry(FOLDER, fetch_text=pages.__getitem__,
+                                                    sleep=lambda _: None, attempts=1)
+        self.assertEqual([f["id"] for f in files], [C])
+
+    def test_embedded_empty_or_challenge_never_publishes_empty_album(self):
+        for page in ['<div class="flip-entries"></div>', "Sign in to continue"]:
+            with self.assertRaises(ValueError), contextlib.redirect_stdout(io.StringIO()):
+                scanner.fetch_folder_with_retry(FOLDER, fetch_text=lambda _u, p=page: p,
+                                                sleep=lambda _: None, attempts=1)
+
+    def test_old_layout_still_preferred(self):
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            return fixture([photo(A)])
+        files = scanner.fetch_folder_with_retry(FOLDER, fetch_text=fetch, sleep=lambda _: None, attempts=1)
+        self.assertEqual([f["id"] for f in files], [A])
+        self.assertTrue(all("embeddedfolderview" not in u for u in calls))
 
 if __name__ == "__main__":
     unittest.main()

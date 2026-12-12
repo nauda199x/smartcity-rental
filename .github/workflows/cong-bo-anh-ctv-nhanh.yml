@@ -28,7 +28,7 @@ jobs:
   cong-bo:
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - name: Lấy snapshot hiện tại từ main
         uses: actions/checkout@v7

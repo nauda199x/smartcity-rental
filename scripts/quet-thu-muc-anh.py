@@ -14,6 +14,7 @@ import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from html import unescape as html_unescape
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -62,6 +63,67 @@ def parse_folder(text, folder_id):
     return result
 
 
+IMAGE_EXT = (".jpg", ".jpeg", ".png", ".webp", ".heic", ".heif", ".gif", ".bmp", ".tif", ".tiff")
+VIDEO_EXT = (".mp4", ".mov", ".m4v", ".avi", ".3gp", ".mkv", ".webm", ".mpg", ".mpeg", ".wmv")
+EMBED_ENTRY = re.compile(r'<div class="flip-entry" id="entry-([A-Za-z0-9_-]{10,})"(.*?)(?=<div class="flip-entry" id="entry-|</div>\s*</div>\s*</body>|\Z)', re.S)
+_diagnosed = []
+
+
+def describe_drive_page(text):
+    """Chữ ký cấu trúc ngắn (không chứa tên file) để chẩn đoán khi Drive đổi giao diện."""
+    match = re.search(r"window\['_DRIVE_ivd'\]\s*=\s*'((?:\\.|[^'\\])*)'", text)
+    if not match:
+        keys = sorted(set(re.findall(r"window\['(_[A-Za-z0-9_]+)'\]", text)))[:12]
+        return f"không có _DRIVE_ivd; len={len(text)}; keys={keys}"
+    try:
+        escaped = re.sub(r"\\x([0-9a-fA-F]{2})", r"\\u00\1", match.group(1)).replace("\\'", "'")
+        data = json.loads(json.loads('"' + escaped + '"'))
+    except ValueError as error:
+        return f"_DRIVE_ivd không giải mã được: {error}"
+    def shape(v, depth=0):
+        if isinstance(v, list):
+            return "[" + ",".join(shape(x, depth + 1) for x in v[:8]) + (",…" if len(v) > 8 else "") + f"]#{len(v)}" if depth < 2 else f"list#{len(v)}"
+        return type(v).__name__
+    return "_DRIVE_ivd " + shape(data)
+
+
+def parse_embedded_folder(text):
+    """Dự phòng: trang embeddedfolderview công khai (HTML đơn giản, ổn định hơn).
+
+    Chỉ chấp nhận khi thấy khung danh sách và ít nhất một mục; thư mục rỗng ở
+    chế độ dự phòng bị coi là lỗi để giữ snapshot cũ thay vì xóa album.
+    """
+    if len(text) > 8_000_000:
+        raise ValueError("Drive response quá lớn")
+    if 'class="flip-entries"' not in text:
+        raise ValueError("embeddedfolderview không có danh sách")
+    result = []
+    entries = EMBED_ENTRY.findall(text)
+    if not entries or len(entries) >= 500:
+        raise ValueError("embeddedfolderview rỗng hoặc bất thường")
+    for ident, body in entries:
+        href = re.search(r'href="([^"]+)"', body)
+        href = href.group(1) if href else ""
+        title = re.search(r'class="flip-entry-title">([^<]*)<', body)
+        name = html_unescape(title.group(1)).strip() if title else ""
+        modified = re.search(r'class="flip-entry-last-modified"><div>([^<]*)<', body)
+        modified = modified.group(1).strip() if modified else ""
+        if "/folders/" in href:
+            result.append({"id": ident, "kind": "folder"})
+            continue
+        lower = name.lower()
+        icon = re.search(r"/type/([a-z]+)/", body)
+        icon = icon.group(1) if icon else ""
+        if lower.endswith(VIDEO_EXT) or icon == "video":
+            kind = "video"
+        elif lower.endswith(IMAGE_EXT) or icon == "image":
+            kind = "image"
+        else:
+            continue
+        result.append({"id": ident, "name": name, "modified": modified, "size": None, "kind": kind})
+    return result
+
+
 def fetch_folder_with_retry(folder, *, fetch_text=None, sleep=None, attempts=4,
                             _seen=None, _depth=0):
     """Retry both network errors and Drive HTML that lacks folder metadata.
@@ -81,9 +143,19 @@ def fetch_folder_with_retry(folder, *, fetch_text=None, sleep=None, attempts=4,
     last_error = None
     for attempt in range(attempts):
         try:
-            entries = parse_folder(
-                fetch_text("https://drive.google.com/drive/folders/" + folder), folder
-            )
+            page = fetch_text("https://drive.google.com/drive/folders/" + folder)
+            try:
+                entries = parse_folder(page, folder)
+            except ValueError as primary:
+                if not _diagnosed:
+                    _diagnosed.append(1)
+                    print(f"::notice::Trang thư mục Drive không đúng mẫu cũ ({primary}); "
+                          f"cấu trúc: {describe_drive_page(page)[:600]}", flush=True)
+                try:
+                    entries = parse_embedded_folder(
+                        fetch_text("https://drive.google.com/embeddedfolderview?id=" + folder))
+                except (OSError, UnicodeError, ValueError) as fallback:
+                    raise ValueError(f"{primary}; dự phòng: {fallback}") from fallback
             break
         except (OSError, UnicodeError, ValueError) as error:
             last_error = error
@@ -194,7 +266,7 @@ def scan(rows, sources, old, fetch_folder):
     errors = []
     folders = {sources[code]["folderId"] for code in work}
     results = {}
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=8) as pool:
         pending = {pool.submit(fetch_folder, folder): folder for folder in folders}
         for future in as_completed(pending):
             folder = pending[future]
