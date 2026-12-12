@@ -386,10 +386,21 @@ def can_tuong_tu(slug_hien_tai, toa, phan_khu, loai, active, gioi_han=6,
 
 
 def dung_the_tuong_tu(s, c):
+    """Thẻ gợi ý có ảnh bìa (ảnh WebP trong repo) + giá nổi bật.
+
+    Căn chưa có ảnh trong repo thì hiện ô màu có chữ loại căn, không gọi Drive."""
     dt = round(dien_tich_so(c["dien_tich"]))
     gia = dinh_dang_gia(so_tien(c.get("gia", 0)))
-    return ('<a class="the-nho" href="/can-ho/%s/"><b>%s</b><span>%s · %d m² · %s'
-            '</span></a>') % (esc(s), esc(c["loai"]), esc(c["toa"]), dt, esc(gia))
+    anh = c.get("anh") or ""
+    alt = "Căn hộ %s tòa %s %d m² cho thuê" % (c["loai"], c["toa"], dt)
+    hinh = ('<span class="tn-anh"><img src="%s" alt="%s" loading="lazy" decoding="async" '
+            'width="400" height="300"></span>' % (esc(anh), esc(alt)) if anh else
+            '<span class="tn-anh tn-trong"><i>%s</i></span>' % esc(c["loai"]))
+    phu = " · ".join(x for x in [("Tòa " + c["toa"]) if c.get("toa") else "",
+                                 c.get("phan_khu") or "", c.get("noi_that") or ""] if x)
+    return ('<a class="the-nho co-anh" href="/can-ho/%s/">%s<span class="tn-gia">%s<small>/tháng</small></span>'
+            '<b>%s · %d m²</b><span>%s</span></a>') % (
+        esc(s), hinh, esc(gia), esc(c["loai"]), dt, esc(phu))
 
 
 # ---------------------------------------------------------------------------
@@ -1123,6 +1134,8 @@ def main():
             "loai": str(c.get("Loại", "")).strip(),
             "dien_tich": c.get("Diện tích"),
             "gia": so_tien(c.get("Giá thuê")),
+            "noi_that": str(c.get("Nội thất", "")).strip(),
+            "_can": c,
         }
 
     so_dang_ky = doc_so_dang_ky()
@@ -1171,6 +1184,17 @@ def main():
     occupied_list = [(s, so_dang_ky[s]) for s in occupied_slugs]
 
     map_anh = doc_map_anh()
+    # Ảnh bìa cho thẻ "Căn tương tự": chỉ ảnh WebP đã có trong repo hoặc bìa video.
+    for rec in ban_do_active.values():
+        can_goc = rec.pop("_can")
+        rec["anh"] = ""
+        for u in danh_sach_anh(can_goc):
+            did = drive_id(u)
+            if did and did in map_anh:
+                rec["anh"] = map_anh[did]
+                break
+        if not rec["anh"]:
+            rec["anh"] = bia_video(can_goc) or ""
     active = {"ban_do": ban_do_active, "_map_anh": map_anh}
     print("Đang có trang (đã thuê) : %d" % len(occupied_list))
     print("Tổng trang căn (sổ đăng ký) sau lần chạy này: %d" % len(so_dang_ky))
