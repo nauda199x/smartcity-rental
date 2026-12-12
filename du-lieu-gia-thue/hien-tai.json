@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-12",
   "source": "data.json",
-  "active_count": 1309,
+  "active_count": 1308,
   "min_sample": 3,
   "overall": {
-    "n": 1309,
+    "n": 1308,
     "min": 5000000,
     "max": 22000000,
-    "median": 9000000
+    "median": 9000000.0
   },
   "by_type": {
     "1 Ngủ": {
@@ -23,10 +23,10 @@
       "median": 8000000
     },
     "2 Ngủ": {
-      "n": 391,
+      "n": 390,
       "min": 7000000,
       "max": 16000000,
-      "median": 10000000
+      "median": 10000000.0
     },
     "2 Ngủ +": {
       "n": 182,
@@ -73,10 +73,10 @@
       "median": 12000000
     },
     "Miami": {
-      "n": 146,
+      "n": 145,
       "min": 5500000,
       "max": 17000000,
-      "median": 9250000.0
+      "median": 9000000
     },
     "Sakura": {
       "n": 128,
@@ -105,10 +105,10 @@
   },
   "by_interior": {
     "Full gỗ": {
-      "n": 28,
+      "n": 27,
       "min": 6000000,
       "max": 14500000,
-      "median": 9250000.0
+      "median": 9000000
     },
     "Full nội thất": {
       "n": 677,
@@ -755,10 +755,10 @@
       "zone": "Miami",
       "type": "2 Ngủ",
       "interior": "Full gỗ",
-      "n": 3,
-      "min": 9500000,
+      "n": 2,
+      "min": 11000000,
       "max": 12000000,
-      "median": 11000000
+      "median": 11500000.0
     },
     {
       "zone": "Miami",
