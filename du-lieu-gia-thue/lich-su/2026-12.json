@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-12",
   "source": "data.json",
-  "active_count": 1322,
+  "active_count": 1323,
   "min_sample": 3,
   "overall": {
-    "n": 1322,
+    "n": 1323,
     "min": 5000000,
     "max": 22000000,
-    "median": 9000000.0
+    "median": 9000000
   },
   "by_type": {
     "1 Ngủ": {
@@ -41,18 +41,18 @@
       "median": 13000000
     },
     "Studio": {
-      "n": 210,
+      "n": 211,
       "min": 5000000,
       "max": 9500000,
-      "median": 7000000.0
+      "median": 7000000
     }
   },
   "by_zone": {
     "Canopy": {
-      "n": 123,
+      "n": 124,
       "min": 5500000,
       "max": 18000000,
-      "median": 10500000
+      "median": 10500000.0
     },
     "Imperia": {
       "n": 52,
@@ -111,10 +111,10 @@
       "median": 9000000
     },
     "Full nội thất": {
-      "n": 687,
+      "n": 688,
       "min": 6000000,
       "max": 22000000,
-      "median": 10000000
+      "median": 10000000.0
     },
     "Nhà Nguyên Bản": {
       "n": 233,
@@ -278,10 +278,10 @@
       "zone": "Canopy",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 15,
+      "n": 16,
       "min": 7000000,
       "max": 8500000,
-      "median": 7500000
+      "median": 7500000.0
     },
     {
       "zone": "Canopy",

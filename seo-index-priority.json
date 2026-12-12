@@ -10,7 +10,7 @@
       "url": "/",
       "label": "Trang thuê Smart City",
       "reason": "landing chính cho cụm từ khóa thuê Smart City",
-      "inbound_pages": 1957,
+      "inbound_pages": 1958,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -20,7 +20,7 @@
       "url": "/can-ho/",
       "label": "Căn hộ đang cho thuê",
       "reason": "hub URL chi tiết căn active",
-      "inbound_pages": 1905,
+      "inbound_pages": 1906,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -30,7 +30,7 @@
       "url": "/studio/",
       "label": "Thuê Studio",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1945,
+      "inbound_pages": 1946,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -50,7 +50,7 @@
       "url": "/1pn-plus/",
       "label": "Thuê 1PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1945,
+      "inbound_pages": 1946,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -60,7 +60,7 @@
       "url": "/2pn/",
       "label": "Thuê 2PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1945,
+      "inbound_pages": 1946,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -80,7 +80,7 @@
       "url": "/3pn/",
       "label": "Thuê 3PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 1945,
+      "inbound_pages": 1946,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -90,7 +90,7 @@
       "url": "/bang-gia-thue-vinhomes-smart-city.html",
       "label": "Bảng giá thuê",
       "reason": "intent giá thuê có dữ liệu thực tế",
-      "inbound_pages": 1947,
+      "inbound_pages": 1948,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -150,7 +150,7 @@
       "url": "/canopy/",
       "label": "Thuê The Canopy",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 177,
+      "inbound_pages": 178,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -183,7 +183,7 @@
       "url": "/tc-canopy-smart-city/",
       "label": "TC Canopy",
       "district": "Canopy",
-      "inventory": 73,
+      "inventory": 74,
       "inbound_pages": 10
     },
     {
@@ -244,6 +244,15 @@
     }
   ],
   "tier_3": [
+    {
+      "url": "/can-ho/cho-thue-can-ho-studio-sola-park-32m2-tt-st-5729/",
+      "first_seen": "2026-12-12",
+      "code": "TT.ST.5729",
+      "tower": "SolaPark",
+      "type": "Studio",
+      "district": "Sola Park",
+      "inbound_pages": 20
+    },
     {
       "url": "/can-ho/cho-thue-can-ho-studio-sapphire-32m2-tt-st-7114/",
       "first_seen": "2026-12-12",
@@ -332,7 +341,7 @@
       "tower": "TC",
       "type": "Studio",
       "district": "Canopy",
-      "inbound_pages": 21
+      "inbound_pages": 20
     },
     {
       "url": "/can-ho/cho-thue-can-ho-3-ngu-sola-park-75m2-tt-3n-7113/",
@@ -414,15 +423,6 @@
       "type": "2 Ngủ",
       "district": "Miami",
       "inbound_pages": 11
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-2-ngu-canopy-62m2-ct-2n2-692/",
-      "first_seen": "2026-12-12",
-      "code": "CT.2N2.692",
-      "tower": "TC2",
-      "type": "2 Ngủ",
-      "district": "Canopy",
-      "inbound_pages": 17
     }
   ],
   "district_inventory": {
@@ -431,7 +431,7 @@
     "Miami": 148,
     "Lumiere": 129,
     "Sakura": 128,
-    "Canopy": 123,
+    "Canopy": 124,
     "Imperia": 103,
     "Tonkin": 41
   },
