@@ -39,7 +39,7 @@
       if (typeof window.NGON_NGU_APDUNG === "function") window.NGON_NGU_APDUNG(el);
     } catch (e) { /* im lặng — hỏng ở đây không được kéo sập gallery */ }
   }
-  var khung = null, track = null, oDem = null;
+  var khung = null, track = null, oDem = null, dai = null;
   var danhSach = [], viTri = 0, doCuonCu = 0, dangMo = false, daDayLichSu = false;
 
   /* ---------- 1. CSS tự chèn: file này chạy độc lập, không phụ thuộc v3.css ---------- */
@@ -79,7 +79,24 @@
       "#" + ID + " .gl-nut{display:grid;place-items:center;position:absolute;top:50%;z-index:3;",
       "  transform:translateY(-50%);width:44px;height:44px;border:0;border-radius:50%;",
       "  background:rgba(0,0,0,.42);color:#fff;font-size:24px;cursor:pointer}",
-      "#" + ID + " .gl-truoc{left:16px}#" + ID + " .gl-sau{right:16px}}"
+      "#" + ID + " .gl-truoc{left:16px}#" + ID + " .gl-sau{right:16px}}",
+      /* 12/12/2026: dải ảnh nhỏ phía dưới (cả mobile & desktop) để nhảy nhanh tới ảnh
+         bất kỳ; ảnh lớn chừa chỗ cho dải để không bị che. */
+      "#" + ID + ".co-dai .gl-slide{padding:56px 0 calc(78px + env(safe-area-inset-bottom));box-sizing:border-box}",
+      "#" + ID + " .gl-dai{position:absolute;left:0;right:0;bottom:0;z-index:3;display:flex;gap:6px;",
+      "  justify-content:safe center;overflow-x:auto;scrollbar-width:none;",
+      "  padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(0deg,rgba(0,0,0,.7),rgba(0,0,0,0))}",
+      "#" + ID + " .gl-dai::-webkit-scrollbar{display:none}",
+      "#" + ID + " .gl-tn{flex:0 0 auto;width:68px;height:52px;padding:0;border:2px solid transparent;border-radius:8px;",
+      "  overflow:hidden;background:#1b1b1b;cursor:pointer;opacity:.55;transition:opacity .15s,border-color .15s}",
+      "#" + ID + " .gl-tn img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}",
+      "#" + ID + " .gl-tn.on{opacity:1;border-color:#fff}",
+      "#" + ID + " .gl-tn:hover{opacity:.9}",
+      "@media (max-width:640px){#" + ID + " .gl-tn{width:54px;height:42px;border-radius:7px}",
+      "  #" + ID + ".co-dai .gl-slide{padding:52px 0 calc(66px + env(safe-area-inset-bottom))}}",
+      "@media (min-width:860px) and (pointer:fine){#" + ID + " .gl-nut{width:54px;height:54px;font-size:30px;",
+      "  background:rgba(255,255,255,.16);backdrop-filter:blur(6px)}#" + ID + " .gl-nut:hover{background:rgba(255,255,255,.3)}",
+      "  #" + ID + " .gl-nut[disabled]{opacity:.25;cursor:default}}"
     ].join("");
     document.head.appendChild(s);
   }
@@ -106,12 +123,18 @@
       + '<div class="gl-top"><button class="gl-x" type="button" aria-label="Đóng" data-i18n-al="g.close">&times;</button>'
       + '<span class="gl-dem" aria-live="polite"></span></div>'
       + '<button class="gl-nut gl-truoc" type="button" aria-label="Ảnh trước" data-i18n-al="g.prev">&#8249;</button>'
-      + '<button class="gl-nut gl-sau" type="button" aria-label="Ảnh sau" data-i18n-al="g.next">&#8250;</button>';
+      + '<button class="gl-nut gl-sau" type="button" aria-label="Ảnh sau" data-i18n-al="g.next">&#8250;</button>'
+      + '<div class="gl-dai" aria-label="Danh sách ảnh"></div>';
     document.body.appendChild(khung);
     nhoDich(khung);
 
     track = khung.querySelector(".gl-track");
     oDem = khung.querySelector(".gl-dem");
+    dai = khung.querySelector(".gl-dai");
+    dai.addEventListener("click", function (e) {
+      var b = e.target.closest ? e.target.closest(".gl-tn") : null;
+      if (b) nhay(Number(b.getAttribute("data-i")));
+    });
 
     khung.querySelector(".gl-x").addEventListener("click", nguoiDungDong);
     khung.querySelector(".gl-truoc").addEventListener("click", function () { nhay(viTri - 1); });
@@ -145,6 +168,22 @@
 
   function veDem() {
     oDem.textContent = (viTri + 1) + "/" + danhSach.length;
+    var truoc = khung.querySelector(".gl-truoc"), sau = khung.querySelector(".gl-sau");
+    if (truoc) truoc.disabled = viTri <= 0;
+    if (sau) sau.disabled = viTri >= danhSach.length - 1;
+    if (dai) {
+      var cu = dai.querySelector(".gl-tn.on"); if (cu) cu.classList.remove("on");
+      var moi = dai.children[viTri];
+      if (moi) {
+        moi.classList.add("on");
+        var l = moi.offsetLeft - (dai.clientWidth - moi.offsetWidth) / 2;
+        try { dai.scrollTo({ left: l, behavior: "smooth" }); } catch (e) { dai.scrollLeft = l; }
+      }
+    }
+  }
+  function anhNho(url) {
+    if (url.indexOf("drive.google.com") !== -1) return url.replace(/([?&]sz=)w\d+/, "$1w240");
+    return url;
   }
 
   function nhay(i) {
@@ -280,6 +319,16 @@
         ? '<div class="gl-slide"><video data-src="' + url + '" controls playsinline preload="none"></video></div>'
         : '<div class="gl-slide"><img data-src="' + to + '" alt=""></div>';
     }).join("");
+
+    /* Dải ảnh nhỏ: chỉ khi có từ 2 ảnh trở lên */
+    var coDai = danhSach.length > 1;
+    khung.classList.toggle("co-dai", coDai);
+    dai.style.display = coDai ? "" : "none";
+    dai.innerHTML = coDai ? danhSach.map(function (url, i) {
+      return laVideo(url)
+        ? '<button class="gl-tn" type="button" data-i="' + i + '" aria-label="Video ' + (i + 1) + '"><span style="color:#fff;font-size:20px">&#9654;</span></button>'
+        : '<button class="gl-tn" type="button" data-i="' + i + '" aria-label="Ảnh ' + (i + 1) + '"><img loading="lazy" decoding="async" alt="" src="' + anhNho(url) + '"></button>';
+    }).join("") : "";
 
     /* Khoá trang nền BẰNG CÁCH ghim đúng vị trí đang đứng. Chỉ dùng
        overflow:hidden thì Safari trên iPhone vẫn nhảy về đầu trang khi đóng. */
