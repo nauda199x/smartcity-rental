@@ -265,7 +265,8 @@ jobs:
           # giờ được ghi đè. Script không sửa file đó, nhưng vẫn chặn thêm ở đây.
           git checkout -- data.json || true
 
-          THEO_DOI="anh-can-ho sitemap-images.xml scripts/danh-sach-anh.json can-ho/danh-sach-trang.json sitemap-can-ho.xml"
+          node scripts/xuat-du-lieu-web.mjs || true
+          THEO_DOI="data-web.json anh-can-ho sitemap-images.xml scripts/danh-sach-anh.json can-ho/danh-sach-trang.json sitemap-can-ho.xml"
 
           if git diff --quiet -- $THEO_DOI '*.html' && \
              [ -z "$(git ls-files --others --exclude-standard -- $THEO_DOI)" ]; then

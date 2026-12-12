@@ -354,6 +354,7 @@ jobs:
           # Stage mọi file đã track mà generator thực sự sửa. Trước đây danh
           # sách thủ công đã bỏ sót bao-cao-seo-p0-p4.json, khiến commit xong
           # vẫn còn unstaged change và git pull --rebase thất bại.
+          node scripts/xuat-du-lieu-web.mjs || true
           git add -u
           git reset -- data.json 2>/dev/null || true
 

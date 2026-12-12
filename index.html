@@ -1496,14 +1496,19 @@
      *  vì được phục vụ bởi hạ tầng CDN của GitHub Pages, không phụ thuộc giới hạn của Apps Script. */
     async function loadStaticData() {
       if (!CONFIG.staticDataUrl) return null;
-      try {
-        const response = await fetch(CONFIG.staticDataUrl, { cache: "no-cache" });
-        if (!response.ok) return null;
-        const data = await response.json();
-        return Array.isArray(data) && data.length ? data : null;
-      } catch (err) {
-        return null; // im lặng rơi xuống phương án dự phòng bên dưới
+      // 12/12/2026: ưu tiên data-web.json (chỉ căn đang hiển thị, nhẹ ~5 lần),
+      // thiếu/hỏng thì quay về data.json đầy đủ như trước.
+      for (const url of ["data-web.json", CONFIG.staticDataUrl]) {
+        try {
+          const response = await fetch(url, { cache: "no-cache" });
+          if (!response.ok) continue;
+          const data = await response.json();
+          if (Array.isArray(data) && data.length) return data;
+        } catch (err) {
+          // thử nguồn kế tiếp, cuối cùng rơi xuống phương án dự phòng bên dưới
+        }
       }
+      return null;
     }
 
     /** Nạp bảng tra ảnh repo. Thiếu file, lỗi mạng hay JSON hỏng đều im lặng bỏ qua:
@@ -1525,7 +1530,8 @@
     let anhTheoMa = {};
     async function napNguonAnh() {
       try {
-        const response = await fetch("/anh-can-ho/nguon-anh.json", { cache: "no-cache" });
+        let response = await fetch("/anh-can-ho/nguon-anh-web.json", { cache: "no-cache" });
+        if (!response.ok) response = await fetch("/anh-can-ho/nguon-anh.json", { cache: "no-cache" });
         if (!response.ok) return;
         const data = await response.json();
         if (data && data.version === 1 && data.items) anhTheoMa = data.items;

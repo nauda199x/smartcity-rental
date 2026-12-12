@@ -40,6 +40,7 @@ jobs:
         run: |
           set -euo pipefail
           python3 -u scripts/quet-thu-muc-anh.py
+          node scripts/xuat-du-lieu-web.mjs
 
       - name: Công bố snapshot ảnh và kích hoạt Pages
         env:
@@ -48,7 +49,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add anh-can-ho/nguon-anh.json
+          git add anh-can-ho/nguon-anh.json anh-can-ho/nguon-anh-web.json data-web.json
           if git diff --cached --quiet; then
             echo "Snapshot ảnh không đổi. Không cần commit."
             exit 0

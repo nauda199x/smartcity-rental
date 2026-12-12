@@ -35,7 +35,8 @@
     let anhTheoMa = {};
     async function napNguonAnh() {
       try {
-        const response = await fetch("/anh-can-ho/nguon-anh.json", { cache: "no-cache" });
+        let response = await fetch("/anh-can-ho/nguon-anh-web.json", { cache: "no-cache" });
+        if (!response.ok) response = await fetch("/anh-can-ho/nguon-anh.json", { cache: "no-cache" });
         if (!response.ok) return;
         const data = await response.json();
         if (data && data.version === 1 && data.items) anhTheoMa = data.items;
@@ -834,8 +835,14 @@
        thẻ căn hộ không kịp hiện ảnh Drive/thiếu liên kết rồi mới đổi lại.
        Nạp lỗi ở bảng nào cũng vẫn đi tiếp. */
     Promise.all([napBanDoAnh(), napTrangChiTiet(), napVideo(), napNguonAnh()]).then(function () {
-      return fetch(NGUON, { cache: "no-cache" })
-        .then(function (r) { return r.ok ? r.json() : null; })
+      // 12/12/2026: ưu tiên data-web.json (chỉ căn đang hiển thị), lỗi thì dùng data.json.
+      var docJson = function (url) {
+        return fetch(url, { cache: "no-cache" })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .catch(function () { return null; });
+      };
+      return docJson("/data-web.json")
+        .then(function (d) { return Array.isArray(d) && d.length ? d : docJson(NGUON); })
         .then(function (d) { if (Array.isArray(d)) chay(d.map(apDungAnh), bl); });
     }).catch(function () { /* giữ nguyên nội dung tĩnh */ });
   }

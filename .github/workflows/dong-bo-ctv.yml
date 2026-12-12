@@ -104,7 +104,8 @@ jobs:
 
             node scripts/dong-bo-ctv.mjs
             node scripts/validate-listings.mjs
-            git add data.json
+            node scripts/xuat-du-lieu-web.mjs
+            git add data.json data-web.json anh-can-ho/nguon-anh-web.json
 
             if git diff --cached --quiet; then
               echo "data.json đã khớp Sheet CTV — không cần commit."
