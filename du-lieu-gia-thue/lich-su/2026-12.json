@@ -1,20 +1,20 @@
 {
   "updated": "2026-12-12",
   "source": "data.json",
-  "active_count": 1321,
+  "active_count": 1322,
   "min_sample": 3,
   "overall": {
-    "n": 1321,
+    "n": 1322,
     "min": 5000000,
     "max": 22000000,
-    "median": 9000000
+    "median": 9000000.0
   },
   "by_type": {
     "1 Ngủ": {
-      "n": 173,
+      "n": 174,
       "min": 5500000,
       "max": 14500000,
-      "median": 8500000
+      "median": 8500000.0
     },
     "1 Ngủ +": {
       "n": 197,
@@ -79,10 +79,10 @@
       "median": 9000000
     },
     "Sakura": {
-      "n": 128,
+      "n": 129,
       "min": 5400000,
       "max": 18000000,
-      "median": 9500000.0
+      "median": 9500000
     },
     "Sapphire": {
       "n": 298,
@@ -111,10 +111,10 @@
       "median": 9000000
     },
     "Full nội thất": {
-      "n": 686,
+      "n": 687,
       "min": 6000000,
       "max": 22000000,
-      "median": 10000000.0
+      "median": 10000000
     },
     "Nhà Nguyên Bản": {
       "n": 233,
@@ -188,19 +188,19 @@
       "zone": "Canopy",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 24,
+      "n": 25,
       "min": 10000000,
       "max": 16000000,
-      "median": 12000000.0
+      "median": 12000000
     },
     {
       "zone": "Canopy",
       "type": "2 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 12,
-      "min": 8000000,
+      "n": 11,
+      "min": 8500000,
       "max": 10000000,
-      "median": 9000000.0
+      "median": 9000000
     },
     {
       "zone": "Canopy",
@@ -569,7 +569,7 @@
       "n": 4,
       "min": 8000000,
       "max": 10000000,
-      "median": 8750000.0
+      "median": 8500000.0
     },
     {
       "zone": "Masteri",
@@ -899,10 +899,10 @@
       "zone": "Sakura",
       "type": "1 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 13,
+      "n": 14,
       "min": 6500000,
       "max": 7500000,
-      "median": 7000000
+      "median": 7000000.0
     },
     {
       "zone": "Sakura",
