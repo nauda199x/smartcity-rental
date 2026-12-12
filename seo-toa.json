@@ -646,7 +646,7 @@
         {
           "count": 8,
           "name": "2 Ngủ",
-          "price_max": 12500000,
+          "price_max": 12000000,
           "price_min": 10000000
         },
         {
@@ -714,7 +714,7 @@
       "area_max": 80,
       "area_min": 27,
       "code": "MAS",
-      "count": 81,
+      "count": 80,
       "data_code": "MAS",
       "district": "Masteri",
       "first_seen": "2026-10-30",
@@ -732,7 +732,7 @@
           "price_min": 10000000
         },
         {
-          "count": 25,
+          "count": 24,
           "name": "1 Ngủ",
           "price_max": 14000000,
           "price_min": 8000000
