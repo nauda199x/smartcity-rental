@@ -1863,6 +1863,14 @@
   "phan_khu": "Lumiere",
   "toa": "Lumiere"
  },
+ "cho-thue-can-ho-1-ngu-lumiere-47m2-tt-1n-7103": {
+  "dien_tich": 47,
+  "loai": "1 Ngủ",
+  "ma": "TT.1N.7103",
+  "ngay_xuat_hien": "2026-12-12",
+  "phan_khu": "Lumiere",
+  "toa": "Lumiere"
+ },
  "cho-thue-can-ho-1-ngu-lumiere-48m2-ct-1n-250": {
   "dien_tich": 48,
   "loai": "1 Ngủ",
@@ -27942,6 +27950,14 @@
   "ngay_xuat_hien": "2026-11-24",
   "phan_khu": "Sapphire",
   "toa": "S3"
+ },
+ "cho-thue-can-ho-studio-sapphire-30m2-tt-st-7119": {
+  "dien_tich": 30,
+  "loai": "Studio",
+  "ma": "TT.ST.7119",
+  "ngay_xuat_hien": "2026-12-12",
+  "phan_khu": "Sapphire",
+  "toa": "S2"
  },
  "cho-thue-can-ho-studio-sapphire-31m2-ct-stu-1006": {
   "dien_tich": 31,

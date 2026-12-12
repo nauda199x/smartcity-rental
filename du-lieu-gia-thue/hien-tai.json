@@ -11,10 +11,10 @@
   },
   "by_type": {
     "1 Ngủ": {
-      "n": 174,
+      "n": 173,
       "min": 5500000,
       "max": 14500000,
-      "median": 8500000.0
+      "median": 8500000
     },
     "1 Ngủ +": {
       "n": 199,
@@ -41,10 +41,10 @@
       "median": 13000000
     },
     "Studio": {
-      "n": 209,
+      "n": 210,
       "min": 5000000,
       "max": 9500000,
-      "median": 7000000
+      "median": 7000000.0
     }
   },
   "by_zone": {
@@ -79,16 +79,16 @@
       "median": 9000000.0
     },
     "Sakura": {
-      "n": 129,
+      "n": 128,
       "min": 5400000,
       "max": 18000000,
-      "median": 9500000
+      "median": 9500000.0
     },
     "Sapphire": {
-      "n": 298,
+      "n": 299,
       "min": 5000000,
       "max": 17000000,
-      "median": 9000000.0
+      "median": 9000000
     },
     "Sola Park": {
       "n": 312,
@@ -890,10 +890,10 @@
       "zone": "Sakura",
       "type": "1 Ngủ",
       "interior": "Full nội thất",
-      "n": 12,
+      "n": 11,
       "min": 8000000,
       "max": 10000000,
-      "median": 8750000.0
+      "median": 8500000
     },
     {
       "zone": "Sakura",
@@ -1205,10 +1205,10 @@
       "zone": "Sapphire",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 54,
+      "n": 55,
       "min": 6000000,
       "max": 8000000,
-      "median": 6800000.0
+      "median": 6800000
     },
     {
       "zone": "Sapphire",
