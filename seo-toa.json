@@ -160,7 +160,7 @@
           "count": 32,
           "name": "2 Ngủ",
           "price_max": 15000000,
-          "price_min": 8000000
+          "price_min": 7500000
         },
         {
           "count": 22,
@@ -362,7 +362,7 @@
       "area_max": 80,
       "area_min": 45,
       "code": "GS6",
-      "count": 11,
+      "count": 10,
       "data_code": "GS6",
       "district": "Miami",
       "first_seen": "2026-09-10",
@@ -387,15 +387,15 @@
         },
         {
           "count": 2,
-          "name": "1 Ngủ +",
-          "price_max": 8000000,
-          "price_min": 8000000
-        },
-        {
-          "count": 2,
           "name": "3 Ngủ",
           "price_max": 13200000,
           "price_min": 13000000
+        },
+        {
+          "count": 1,
+          "name": "1 Ngủ +",
+          "price_max": 8000000,
+          "price_min": 8000000
         }
       ]
     },
@@ -687,7 +687,7 @@
         {
           "count": 19,
           "name": "1 Ngủ",
-          "price_max": 15000000,
+          "price_max": 14500000,
           "price_min": 9000000
         },
         {
@@ -1470,7 +1470,7 @@
       "area_max": 64,
       "area_min": 31,
       "code": "S302",
-      "count": 9,
+      "count": 8,
       "data_code": "S302",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1489,12 +1489,6 @@
         },
         {
           "count": 2,
-          "name": "1 Ngủ +",
-          "price_max": 8500000,
-          "price_min": 8000000
-        },
-        {
-          "count": 2,
           "name": "2 Ngủ +",
           "price_max": 10500000,
           "price_min": 8000000
@@ -1504,6 +1498,12 @@
           "name": "Studio",
           "price_max": 7500000,
           "price_min": 6500000
+        },
+        {
+          "count": 1,
+          "name": "1 Ngủ +",
+          "price_max": 8500000,
+          "price_min": 8500000
         }
       ]
     },
@@ -2183,7 +2183,7 @@
         {
           "count": 6,
           "name": "Studio",
-          "price_max": 8500000,
+          "price_max": 7500000,
           "price_min": 6300000
         },
         {
