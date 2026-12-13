@@ -896,7 +896,7 @@
       "area_max": 75,
       "area_min": 30,
       "code": "MASD",
-      "count": 15,
+      "count": 14,
       "data_code": "MasD",
       "district": "Masteri",
       "first_seen": "2026-09-10",
@@ -915,15 +915,15 @@
         },
         {
           "count": 4,
-          "name": "2 Ngủ +",
-          "price_max": 16000000,
-          "price_min": 13000000
-        },
-        {
-          "count": 4,
           "name": "Studio",
           "price_max": 9000000,
           "price_min": 6000000
+        },
+        {
+          "count": 3,
+          "name": "2 Ngủ +",
+          "price_max": 16000000,
+          "price_min": 13000000
         },
         {
           "count": 1,
