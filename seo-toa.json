@@ -145,7 +145,7 @@
       "area_max": 82,
       "area_min": 26,
       "code": "GS",
-      "count": 88,
+      "count": 87,
       "data_code": "GS",
       "district": "Miami",
       "first_seen": "2026-10-30",
@@ -153,7 +153,7 @@
       "last_seen": "2026-12-13",
       "name": "GS Miami",
       "path": "/gs-miami-smart-city/",
-      "price_max": 17000000,
+      "price_max": 15500000,
       "price_min": 5500000,
       "types": [
         {
@@ -175,9 +175,9 @@
           "price_min": 5500000
         },
         {
-          "count": 13,
+          "count": 12,
           "name": "3 Ngủ",
-          "price_max": 17000000,
+          "price_max": 15500000,
           "price_min": 9500000
         },
         {
