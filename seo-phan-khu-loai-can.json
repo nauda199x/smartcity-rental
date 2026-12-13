@@ -8,7 +8,7 @@
     "updated": "2026-12-13"
   },
   "cho-thue-1pn-imperia-smart-city": {
-    "count": 19,
+    "count": 22,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -16,7 +16,7 @@
     "updated": "2026-12-13"
   },
   "cho-thue-1pn-lumiere-smart-city": {
-    "count": 38,
+    "count": 37,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -128,7 +128,7 @@
     "updated": "2026-12-13"
   },
   "cho-thue-2pn-imperia-smart-city": {
-    "count": 25,
+    "count": 26,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
