@@ -975,6 +975,14 @@
   "phan_khu": "Imperia",
   "toa": "Imperia"
  },
+ "cho-thue-can-ho-1-ngu-imperia-43m2-tt-1n-7151": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ",
+  "ma": "TT.1N.7151",
+  "ngay_xuat_hien": "2026-12-14",
+  "phan_khu": "Imperia",
+  "toa": "Imperia"
+ },
  "cho-thue-can-ho-1-ngu-imperia-47m2-ct-1n-505": {
   "dien_tich": 47,
   "loai": "1 Ngủ +",
@@ -13220,6 +13228,22 @@
   "loai": "2 Ngủ +",
   "ma": "TT.2NP.7009",
   "ngay_xuat_hien": "2026-12-09",
+  "phan_khu": "Masteri",
+  "toa": "MAS"
+ },
+ "cho-thue-can-ho-2-ngu-masteri-63m2-tt-2np-7150": {
+  "dien_tich": 63,
+  "loai": "2 Ngủ +",
+  "ma": "TT.2NP.7150",
+  "ngay_xuat_hien": "2026-12-14",
+  "phan_khu": "Masteri",
+  "toa": "MAS"
+ },
+ "cho-thue-can-ho-2-ngu-masteri-63m2-tt-2np-7154": {
+  "dien_tich": 63,
+  "loai": "2 Ngủ +",
+  "ma": "TT.2NP.7154",
+  "ngay_xuat_hien": "2026-12-14",
   "phan_khu": "Masteri",
   "toa": "MAS"
  },

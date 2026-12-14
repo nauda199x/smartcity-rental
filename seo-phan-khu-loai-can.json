@@ -8,7 +8,7 @@
     "updated": "2026-12-14"
   },
   "cho-thue-1pn-imperia-smart-city": {
-    "count": 23,
+    "count": 24,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -152,7 +152,7 @@
     "updated": "2026-12-14"
   },
   "cho-thue-2pn-miami-smart-city": {
-    "count": 52,
+    "count": 49,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -184,7 +184,7 @@
     "updated": "2026-12-14"
   },
   "cho-thue-2pn-plus-masteri-smart-city": {
-    "count": 24,
+    "count": 26,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ +",
@@ -232,7 +232,7 @@
     "updated": "2026-12-14"
   },
   "cho-thue-2pn-sapphire-smart-city": {
-    "count": 81,
+    "count": 80,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
