@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-14",
   "source": "data.json",
-  "active_count": 1208,
+  "active_count": 1207,
   "min_sample": 3,
   "overall": {
-    "n": 1208,
+    "n": 1207,
     "min": 5000000,
     "max": 22000000,
-    "median": 9000000.0
+    "median": 9000000
   },
   "by_type": {
     "1 Ngủ": {
@@ -29,10 +29,10 @@
       "median": 10000000
     },
     "2 Ngủ +": {
-      "n": 168,
+      "n": 167,
       "min": 7000000,
       "max": 18500000,
-      "median": 11000000.0
+      "median": 11000000
     },
     "3 Ngủ": {
       "n": 151,
@@ -67,10 +67,10 @@
       "median": 11000000
     },
     "Masteri": {
-      "n": 151,
+      "n": 150,
       "min": 6000000,
       "max": 22000000,
-      "median": 12000000
+      "median": 12000000.0
     },
     "Miami": {
       "n": 135,
@@ -111,10 +111,10 @@
       "median": 9000000.0
     },
     "Full nội thất": {
-      "n": 629,
+      "n": 628,
       "min": 6000000,
       "max": 22000000,
-      "median": 10000000
+      "median": 10000000.0
     },
     "Nhà Nguyên Bản": {
       "n": 218,
@@ -620,10 +620,10 @@
       "zone": "Masteri",
       "type": "2 Ngủ +",
       "interior": "Full nội thất",
-      "n": 21,
+      "n": 20,
       "min": 12000000,
       "max": 18500000,
-      "median": 14000000
+      "median": 14000000.0
     },
     {
       "zone": "Masteri",
