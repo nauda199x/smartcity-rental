@@ -57,7 +57,7 @@
       "area_max": 81,
       "area_min": 30,
       "code": "A2",
-      "count": 16,
+      "count": 17,
       "data_code": "A2",
       "district": "Lumiere",
       "first_seen": "2026-09-10",
@@ -75,7 +75,7 @@
           "price_min": 10500000
         },
         {
-          "count": 3,
+          "count": 4,
           "name": "1 Ngủ",
           "price_max": 12500000,
           "price_min": 8500000
@@ -667,7 +667,7 @@
       "area_max": 88,
       "area_min": 30,
       "code": "LUMIERE",
-      "count": 68,
+      "count": 67,
       "data_code": "Lumiere",
       "district": "Lumiere",
       "first_seen": "2026-10-30",
@@ -679,7 +679,7 @@
       "price_min": 7000000,
       "types": [
         {
-          "count": 35,
+          "count": 34,
           "name": "2 Ngủ",
           "price_max": 22000000,
           "price_min": 9000000
@@ -761,7 +761,7 @@
       "area_max": 79,
       "area_min": 42,
       "code": "MASA",
-      "count": 18,
+      "count": 19,
       "data_code": "MasA",
       "district": "Masteri",
       "first_seen": "2026-09-10",
@@ -773,7 +773,7 @@
       "price_min": 8000000,
       "types": [
         {
-          "count": 10,
+          "count": 11,
           "name": "1 Ngủ +",
           "price_max": 12000000,
           "price_min": 8000000
@@ -1054,7 +1054,7 @@
       "area_max": 74,
       "area_min": 32,
       "code": "S103",
-      "count": 11,
+      "count": 12,
       "data_code": "S103",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1072,7 +1072,7 @@
           "price_min": 7500000
         },
         {
-          "count": 3,
+          "count": 4,
           "name": "2 Ngủ",
           "price_max": 9500000,
           "price_min": 7000000
@@ -1593,7 +1593,7 @@
       "area_max": 75,
       "area_min": 32,
       "code": "S401",
-      "count": 11,
+      "count": 12,
       "data_code": "S401",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1609,6 +1609,12 @@
           "name": "1 Ngủ +",
           "price_max": 8000000,
           "price_min": 7000000
+        },
+        {
+          "count": 2,
+          "name": "2 Ngủ",
+          "price_max": 11000000,
+          "price_min": 8500000
         },
         {
           "count": 2,
@@ -1633,12 +1639,6 @@
           "name": "1 Ngủ",
           "price_max": 8000000,
           "price_min": 8000000
-        },
-        {
-          "count": 1,
-          "name": "2 Ngủ",
-          "price_max": 11000000,
-          "price_min": 11000000
         }
       ]
     },
