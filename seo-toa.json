@@ -1593,7 +1593,7 @@
       "area_max": 75,
       "area_min": 32,
       "code": "S401",
-      "count": 12,
+      "count": 13,
       "data_code": "S401",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1611,16 +1611,16 @@
           "price_min": 7000000
         },
         {
+          "count": 3,
+          "name": "2 Ngủ +",
+          "price_max": 12000000,
+          "price_min": 11000000
+        },
+        {
           "count": 2,
           "name": "2 Ngủ",
           "price_max": 11000000,
           "price_min": 8500000
-        },
-        {
-          "count": 2,
-          "name": "2 Ngủ +",
-          "price_max": 11000000,
-          "price_min": 11000000
         },
         {
           "count": 2,
