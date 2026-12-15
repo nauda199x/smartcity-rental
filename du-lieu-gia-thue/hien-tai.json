@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-15",
   "source": "data.json",
-  "active_count": 1210,
+  "active_count": 1211,
   "min_sample": 3,
   "overall": {
-    "n": 1210,
+    "n": 1211,
     "min": 5000000,
     "max": 22000000,
-    "median": 9000000.0
+    "median": 9000000
   },
   "by_type": {
     "1 Ngủ": {
@@ -17,10 +17,10 @@
       "median": 8500000
     },
     "1 Ngủ +": {
-      "n": 178,
+      "n": 179,
       "min": 6000000,
       "max": 12500000,
-      "median": 8000000.0
+      "median": 8000000
     },
     "2 Ngủ": {
       "n": 351,
@@ -55,10 +55,10 @@
       "median": 10500000
     },
     "Imperia": {
-      "n": 46,
+      "n": 47,
       "min": 6800000,
       "max": 14500000,
-      "median": 9000000.0
+      "median": 9000000
     },
     "Lumiere": {
       "n": 48,
@@ -111,10 +111,10 @@
       "median": 9000000.0
     },
     "Full nội thất": {
-      "n": 632,
+      "n": 633,
       "min": 6000000,
       "max": 22000000,
-      "median": 10000000.0
+      "median": 10000000
     },
     "Nhà Nguyên Bản": {
       "n": 219,
@@ -296,10 +296,10 @@
       "zone": "Imperia",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 7,
+      "n": 8,
       "min": 9000000,
       "max": 10500000,
-      "median": 9000000
+      "median": 9250000.0
     },
     {
       "zone": "Imperia",
