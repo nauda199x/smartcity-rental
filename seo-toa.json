@@ -667,7 +667,7 @@
       "area_max": 88,
       "area_min": 30,
       "code": "LUMIERE",
-      "count": 67,
+      "count": 68,
       "data_code": "Lumiere",
       "district": "Lumiere",
       "first_seen": "2026-10-30",
@@ -685,10 +685,10 @@
           "price_min": 9000000
         },
         {
-          "count": 19,
+          "count": 20,
           "name": "1 Ngủ",
           "price_max": 14500000,
-          "price_min": 8500000
+          "price_min": 8000000
         },
         {
           "count": 6,
@@ -931,7 +931,7 @@
       "area_max": 75,
       "area_min": 28,
       "code": "S1",
-      "count": 53,
+      "count": 56,
       "data_code": "S1",
       "district": "Sapphire",
       "first_seen": "2026-10-30",
@@ -943,13 +943,13 @@
       "price_min": 6000000,
       "types": [
         {
-          "count": 16,
+          "count": 18,
           "name": "2 Ngủ",
           "price_max": 10000000,
           "price_min": 6000000
         },
         {
-          "count": 15,
+          "count": 16,
           "name": "Studio",
           "price_max": 7500000,
           "price_min": 6000000
@@ -1734,7 +1734,7 @@
       "area_max": 95,
       "area_min": 26,
       "code": "SA",
-      "count": 73,
+      "count": 77,
       "data_code": "SA",
       "district": "Sakura",
       "first_seen": "2026-10-30",
@@ -1752,13 +1752,13 @@
           "price_min": 9000000
         },
         {
-          "count": 19,
+          "count": 22,
           "name": "1 Ngủ",
           "price_max": 10000000,
           "price_min": 6500000
         },
         {
-          "count": 15,
+          "count": 16,
           "name": "2 Ngủ",
           "price_max": 13000000,
           "price_min": 7500000

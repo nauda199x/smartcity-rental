@@ -1,20 +1,20 @@
 {
   "updated": "2026-12-15",
   "source": "data.json",
-  "active_count": 1211,
+  "active_count": 1218,
   "min_sample": 3,
   "overall": {
-    "n": 1211,
+    "n": 1218,
     "min": 5000000,
     "max": 22000000,
-    "median": 9000000
+    "median": 9000000.0
   },
   "by_type": {
     "1 Ngủ": {
-      "n": 167,
+      "n": 170,
       "min": 5500000,
       "max": 14000000,
-      "median": 8500000
+      "median": 8500000.0
     },
     "1 Ngủ +": {
       "n": 179,
@@ -23,10 +23,10 @@
       "median": 8000000
     },
     "2 Ngủ": {
-      "n": 351,
+      "n": 354,
       "min": 6000000,
       "max": 16000000,
-      "median": 9500000
+      "median": 9500000.0
     },
     "2 Ngủ +": {
       "n": 166,
@@ -41,10 +41,10 @@
       "median": 13000000
     },
     "Studio": {
-      "n": 199,
+      "n": 200,
       "min": 5000000,
       "max": 9500000,
-      "median": 7000000
+      "median": 7000000.0
     }
   },
   "by_zone": {
@@ -79,16 +79,16 @@
       "median": 9000000
     },
     "Sakura": {
-      "n": 120,
+      "n": 124,
       "min": 5000000,
       "max": 18000000,
       "median": 9000000.0
     },
     "Sapphire": {
-      "n": 286,
+      "n": 289,
       "min": 5000000,
       "max": 17000000,
-      "median": 9000000.0
+      "median": 9000000
     },
     "Sola Park": {
       "n": 276,
@@ -111,16 +111,16 @@
       "median": 9000000.0
     },
     "Full nội thất": {
-      "n": 633,
+      "n": 638,
       "min": 6000000,
       "max": 22000000,
-      "median": 10000000
+      "median": 10000000.0
     },
     "Nhà Nguyên Bản": {
-      "n": 219,
+      "n": 221,
       "min": 5000000,
       "max": 17000000,
-      "median": 8500000
+      "median": 8200000
     },
     "Đồ Cơ bản": {
       "n": 333,
@@ -863,19 +863,19 @@
       "zone": "Sakura",
       "type": "1 Ngủ",
       "interior": "Full nội thất",
-      "n": 11,
+      "n": 12,
       "min": 8000000,
       "max": 10000000,
-      "median": 8500000
+      "median": 8500000.0
     },
     {
       "zone": "Sakura",
       "type": "1 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 14,
+      "n": 16,
       "min": 6000000,
       "max": 7500000,
-      "median": 6500000.0
+      "median": 6750000.0
     },
     {
       "zone": "Sakura",
@@ -899,10 +899,10 @@
       "zone": "Sakura",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 18,
+      "n": 19,
       "min": 10500000,
       "max": 13000000,
-      "median": 11000000.0
+      "median": 11000000
     },
     {
       "zone": "Sakura",
@@ -1079,7 +1079,7 @@
       "zone": "Sapphire",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 63,
+      "n": 65,
       "min": 8000000,
       "max": 12000000,
       "median": 9500000
@@ -1178,10 +1178,10 @@
       "zone": "Sapphire",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 49,
+      "n": 50,
       "min": 6000000,
       "max": 8000000,
-      "median": 6800000
+      "median": 6800000.0
     },
     {
       "zone": "Sapphire",
