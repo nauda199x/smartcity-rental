@@ -439,6 +439,14 @@
   "phan_khu": "Canopy",
   "toa": "TC"
  },
+ "cho-thue-can-ho-1-ngu-canopy-50m2-tt-1n-7238": {
+  "dien_tich": 50,
+  "loai": "1 Ngủ",
+  "ma": "TT.1N.7238",
+  "ngay_xuat_hien": "2026-12-16",
+  "phan_khu": "Canopy",
+  "toa": "TC"
+ },
  "cho-thue-can-ho-1-ngu-imperia-42m2-tt-1n-5248": {
   "dien_tich": 42,
   "loai": "1 Ngủ",
@@ -1028,6 +1036,14 @@
   "loai": "1 Ngủ",
   "ma": "TT.1N.7200",
   "ngay_xuat_hien": "2026-12-15",
+  "phan_khu": "Imperia",
+  "toa": "Imperia"
+ },
+ "cho-thue-can-ho-1-ngu-imperia-43m2-tt-1n-7244": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ",
+  "ma": "TT.1N.7244",
+  "ngay_xuat_hien": "2026-12-16",
   "phan_khu": "Imperia",
   "toa": "Imperia"
  },
@@ -11055,6 +11071,14 @@
   "phan_khu": "Lumiere",
   "toa": "Lumiere"
  },
+ "cho-thue-can-ho-2-ngu-lumiere-61m2-tt-2n-7245": {
+  "dien_tich": 61,
+  "loai": "2 Ngủ",
+  "ma": "TT.2N.7245",
+  "ngay_xuat_hien": "2026-12-16",
+  "phan_khu": "Lumiere",
+  "toa": "Lumiere"
+ },
  "cho-thue-can-ho-2-ngu-lumiere-62m2-ct-2n2-294": {
   "dien_tich": 62,
   "loai": "2 Ngủ",
@@ -15132,6 +15156,14 @@
   "loai": "2 Ngủ",
   "ma": "TT.2N.6628",
   "ngay_xuat_hien": "2026-11-28",
+  "phan_khu": "Sakura",
+  "toa": "SA"
+ },
+ "cho-thue-can-ho-2-ngu-sakura-54m2-tt-2n-7243": {
+  "dien_tich": 54,
+  "loai": "2 Ngủ",
+  "ma": "TT.2N.7243",
+  "ngay_xuat_hien": "2026-12-16",
   "phan_khu": "Sakura",
   "toa": "SA"
  },
@@ -20351,6 +20383,14 @@
   "phan_khu": "Sola Park",
   "toa": "SolaPark"
  },
+ "cho-thue-can-ho-2-ngu-sola-park-61m2-tt-2n-7239": {
+  "dien_tich": 61,
+  "loai": "2 Ngủ",
+  "ma": "TT.2N.7239",
+  "ngay_xuat_hien": "2026-12-16",
+  "phan_khu": "Sola Park",
+  "toa": "SolaPark"
+ },
  "cho-thue-can-ho-2-ngu-sola-park-62m2-ct-2n2-614": {
   "dien_tich": 62,
   "loai": "2 Ngủ",
@@ -25527,6 +25567,14 @@
   "phan_khu": "Imperia",
   "toa": "Imperia"
  },
+ "cho-thue-can-ho-studio-imperia-31m2-tt-st-7240": {
+  "dien_tich": 31,
+  "loai": "Studio",
+  "ma": "TT.ST.7240",
+  "ngay_xuat_hien": "2026-12-16",
+  "phan_khu": "Imperia",
+  "toa": "Imperia"
+ },
  "cho-thue-can-ho-studio-imperia-32m2-ct-stu-1096": {
   "dien_tich": 32,
   "loai": "Studio",
@@ -29863,6 +29911,14 @@
   "phan_khu": "Sapphire",
   "toa": "S1"
  },
+ "cho-thue-can-ho-studio-sapphire-32m2-tt-st-7241": {
+  "dien_tich": 32,
+  "loai": "Studio",
+  "ma": "TT.ST.7241",
+  "ngay_xuat_hien": "2026-12-16",
+  "phan_khu": "Sapphire",
+  "toa": "S1"
+ },
  "cho-thue-can-ho-studio-sapphire-34m2-ct-stu-1001": {
   "dien_tich": 34,
   "loai": "Studio",
@@ -30835,6 +30891,14 @@
   "dien_tich": 32,
   "loai": "Studio",
   "ma": "TT.ST.7235",
+  "ngay_xuat_hien": "2026-12-16",
+  "phan_khu": "Sola Park",
+  "toa": "SolaPark"
+ },
+ "cho-thue-can-ho-studio-sola-park-32m2-tt-st-7242": {
+  "dien_tich": 32,
+  "loai": "Studio",
+  "ma": "TT.ST.7242",
   "ngay_xuat_hien": "2026-12-16",
   "phan_khu": "Sola Park",
   "toa": "SolaPark"
