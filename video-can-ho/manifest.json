@@ -96,23 +96,7 @@
         }
       },
       "cover": "/video-can-ho/85484ab0451f18f5b6c3.webp"
-    },
-    "CT.Stu.844": {
-      "videos": [
-        "https://drive.google.com/file/d/1Vz0rF063n1X9igrSd_j7Paw-b-omVrdX/preview"
-      ],
-      "sources": {
-        "https://drive.google.com/file/d/1Vz0rF063n1X9igrSd_j7Paw-b-omVrdX/preview": {
-          "src": "/video-can-ho/3abedbd77f96a1dbf822.mp4",
-          "width": 480,
-          "height": 854,
-          "duration": 39.71,
-          "bytes": 3542787,
-          "poster": "/video-can-ho/3abedbd77f96a1dbf822.webp"
-        }
-      },
-      "cover": "/video-can-ho/3abedbd77f96a1dbf822.webp"
     }
   },
-  "updatedAt": "2026-12-15T06:14:56+00:00"
+  "updatedAt": "2026-12-16T14:52:41+00:00"
 }
