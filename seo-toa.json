@@ -4,7 +4,7 @@
       "area_max": 85,
       "area_min": 30,
       "code": "A1",
-      "count": 19,
+      "count": 20,
       "data_code": "A1",
       "district": "Lumiere",
       "first_seen": "2026-09-16",
@@ -16,7 +16,7 @@
       "price_min": 8000000,
       "types": [
         {
-          "count": 9,
+          "count": 10,
           "name": "1 Ngủ",
           "price_max": 13000000,
           "price_min": 8500000
@@ -242,7 +242,7 @@
       "name": "GS2 The Miami",
       "path": "/gs2-the-miami-smart-city/",
       "price_max": 12000000,
-      "price_min": 5800000,
+      "price_min": 5500000,
       "types": [
         {
           "count": 5,
@@ -266,7 +266,7 @@
           "count": 2,
           "name": "Studio",
           "price_max": 7500000,
-          "price_min": 5800000
+          "price_min": 5500000
         },
         {
           "count": 1,
@@ -843,7 +843,7 @@
       "area_max": 62,
       "area_min": 27,
       "code": "MASC",
-      "count": 15,
+      "count": 14,
       "data_code": "MasC",
       "district": "Masteri",
       "first_seen": "2026-09-10",
@@ -855,16 +855,16 @@
       "price_min": 6500000,
       "types": [
         {
-          "count": 5,
-          "name": "Studio",
-          "price_max": 9000000,
-          "price_min": 6500000
-        },
-        {
           "count": 4,
           "name": "2 Ngủ +",
           "price_max": 14000000,
           "price_min": 10500000
+        },
+        {
+          "count": 4,
+          "name": "Studio",
+          "price_max": 9000000,
+          "price_min": 6500000
         },
         {
           "count": 3,
