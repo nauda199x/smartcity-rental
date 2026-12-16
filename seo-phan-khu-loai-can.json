@@ -8,7 +8,7 @@
     "updated": "2026-12-16"
   },
   "cho-thue-1pn-imperia-smart-city": {
-    "count": 26,
+    "count": 25,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -16,7 +16,7 @@
     "updated": "2026-12-16"
   },
   "cho-thue-1pn-lumiere-smart-city": {
-    "count": 36,
+    "count": 37,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -24,7 +24,7 @@
     "updated": "2026-12-16"
   },
   "cho-thue-1pn-masteri-smart-city": {
-    "count": 28,
+    "count": 29,
     "created": "2026-10-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -37,6 +37,14 @@
     "indexable": true,
     "loai": "1 Ngủ",
     "phanKhu": "Miami",
+    "updated": "2026-12-16"
+  },
+  "cho-thue-1pn-plus-canopy-smart-city": {
+    "count": 4,
+    "created": "2026-12-16",
+    "indexable": true,
+    "loai": "1 Ngủ +",
+    "phanKhu": "Canopy",
     "updated": "2026-12-16"
   },
   "cho-thue-1pn-plus-imperia-smart-city": {
@@ -136,7 +144,7 @@
     "updated": "2026-12-16"
   },
   "cho-thue-2pn-lumiere-smart-city": {
-    "count": 53,
+    "count": 54,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -192,7 +200,7 @@
     "updated": "2026-12-16"
   },
   "cho-thue-2pn-plus-miami-smart-city": {
-    "count": 21,
+    "count": 19,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ +",
@@ -280,7 +288,7 @@
     "updated": "2026-12-16"
   },
   "cho-thue-3pn-miami-smart-city": {
-    "count": 17,
+    "count": 18,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "3 Ngủ",
