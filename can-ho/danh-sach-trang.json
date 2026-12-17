@@ -2055,6 +2055,14 @@
   "phan_khu": "Lumiere",
   "toa": "A3"
  },
+ "cho-thue-can-ho-1-ngu-lumiere-47m2-ct-1n-927": {
+  "dien_tich": 47,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.927",
+  "ngay_xuat_hien": "2026-12-17",
+  "phan_khu": "Lumiere",
+  "toa": "A3"
+ },
  "cho-thue-can-ho-1-ngu-lumiere-47m2-tt-1n-5889": {
   "dien_tich": 47,
   "loai": "1 Ngủ",
@@ -2139,6 +2147,14 @@
   "dien_tich": 48,
   "loai": "1 Ngủ +",
   "ma": "CT.1N+.926",
+  "ngay_xuat_hien": "2026-12-17",
+  "phan_khu": "Lumiere",
+  "toa": "A3"
+ },
+ "cho-thue-can-ho-1-ngu-lumiere-48m2-ct-1n-928": {
+  "dien_tich": 48,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.928",
   "ngay_xuat_hien": "2026-12-17",
   "phan_khu": "Lumiere",
   "toa": "A3"

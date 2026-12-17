@@ -92,7 +92,7 @@
       "area_max": 85,
       "area_min": 32,
       "code": "A3",
-      "count": 14,
+      "count": 16,
       "data_code": "A3",
       "district": "Lumiere",
       "first_seen": "2026-09-10",
@@ -104,9 +104,9 @@
       "price_min": 7500000,
       "types": [
         {
-          "count": 4,
+          "count": 6,
           "name": "1 Ngủ +",
-          "price_max": 11000000,
+          "price_max": 12000000,
           "price_min": 9000000
         },
         {
