@@ -233,7 +233,7 @@
       "area_max": 75,
       "area_min": 28,
       "code": "GS2",
-      "count": 12,
+      "count": 13,
       "data_code": "GS2",
       "district": "Miami",
       "first_seen": "2026-09-10",
@@ -251,16 +251,16 @@
           "price_min": 8000000
         },
         {
+          "count": 3,
+          "name": "2 Ngủ",
+          "price_max": 10500000,
+          "price_min": 9500000
+        },
+        {
           "count": 2,
           "name": "1 Ngủ +",
           "price_max": 9000000,
           "price_min": 9000000
-        },
-        {
-          "count": 2,
-          "name": "2 Ngủ",
-          "price_max": 10500000,
-          "price_min": 10000000
         },
         {
           "count": 2,
@@ -614,7 +614,7 @@
       "area_max": 76,
       "area_min": 28,
       "code": "IMPERIA",
-      "count": 59,
+      "count": 60,
       "data_code": "Imperia",
       "district": "Imperia",
       "first_seen": "2026-10-30",
@@ -638,7 +638,7 @@
           "price_min": 10000000
         },
         {
-          "count": 9,
+          "count": 10,
           "name": "Studio",
           "price_max": 7500000,
           "price_min": 6500000
@@ -661,7 +661,7 @@
       "area_max": 88,
       "area_min": 30,
       "code": "LUMIERE",
-      "count": 71,
+      "count": 72,
       "data_code": "Lumiere",
       "district": "Lumiere",
       "first_seen": "2026-10-30",
@@ -673,7 +673,7 @@
       "price_min": 7000000,
       "types": [
         {
-          "count": 38,
+          "count": 39,
           "name": "2 Ngủ",
           "price_max": 23000000,
           "price_min": 9000000
@@ -708,7 +708,7 @@
       "area_max": 80,
       "area_min": 27,
       "code": "MAS",
-      "count": 85,
+      "count": 86,
       "data_code": "MAS",
       "district": "Masteri",
       "first_seen": "2026-10-30",
@@ -720,7 +720,7 @@
       "price_min": 7000000,
       "types": [
         {
-          "count": 29,
+          "count": 30,
           "name": "1 Ngủ",
           "price_max": 14000000,
           "price_min": 8000000
@@ -732,7 +732,7 @@
           "price_min": 10000000
         },
         {
-          "count": 11,
+          "count": 12,
           "name": "Studio",
           "price_max": 9500000,
           "price_min": 7000000
@@ -744,10 +744,10 @@
           "price_min": 12000000
         },
         {
-          "count": 9,
+          "count": 8,
           "name": "3 Ngủ",
           "price_max": 22000000,
-          "price_min": 11500000
+          "price_min": 15000000
         }
       ]
     },
@@ -1728,7 +1728,7 @@
       "area_max": 95,
       "area_min": 26,
       "code": "SA",
-      "count": 78,
+      "count": 79,
       "data_code": "SA",
       "district": "Sakura",
       "first_seen": "2026-10-30",
@@ -1758,7 +1758,7 @@
           "price_min": 7000000
         },
         {
-          "count": 10,
+          "count": 11,
           "name": "Studio",
           "price_max": 7500000,
           "price_min": 5500000
