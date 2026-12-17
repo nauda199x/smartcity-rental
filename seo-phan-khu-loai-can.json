@@ -16,7 +16,7 @@
     "updated": "2026-12-17"
   },
   "cho-thue-1pn-lumiere-smart-city": {
-    "count": 37,
+    "count": 39,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "1 Ngủ",
@@ -144,7 +144,7 @@
     "updated": "2026-12-17"
   },
   "cho-thue-2pn-lumiere-smart-city": {
-    "count": 57,
+    "count": 59,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -160,7 +160,7 @@
     "updated": "2026-12-17"
   },
   "cho-thue-2pn-miami-smart-city": {
-    "count": 49,
+    "count": 50,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -344,7 +344,7 @@
     "updated": "2026-12-17"
   },
   "cho-thue-studio-masteri-smart-city": {
-    "count": 21,
+    "count": 20,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "Studio",
