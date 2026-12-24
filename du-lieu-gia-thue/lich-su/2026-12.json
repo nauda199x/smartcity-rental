@@ -1,131 +1,125 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-24",
   "source": "data.json",
-  "active_count": 1260,
+  "active_count": 651,
   "min_sample": 3,
   "overall": {
-    "n": 1260,
+    "n": 651,
     "min": 5000000,
-    "max": 22000000,
-    "median": 9000000.0
+    "max": 24000000,
+    "median": 9000000
   },
   "by_type": {
     "1 Ngủ": {
-      "n": 180,
+      "n": 36,
       "min": 6000000,
-      "max": 14000000,
+      "max": 13000000,
       "median": 8500000.0
     },
     "1 Ngủ +": {
-      "n": 184,
+      "n": 153,
       "min": 6000000,
-      "max": 12500000,
-      "median": 8000000.0
+      "max": 12000000,
+      "median": 8000000
     },
     "2 Ngủ": {
-      "n": 371,
-      "min": 6000000,
+      "n": 183,
+      "min": 7000000,
       "max": 16000000,
       "median": 9500000
     },
     "2 Ngủ +": {
-      "n": 166,
-      "min": 7000000,
+      "n": 109,
+      "min": 7500000,
       "max": 18500000,
-      "median": 11000000.0
+      "median": 10000000
     },
     "3 Ngủ": {
-      "n": 150,
-      "min": 8500000,
-      "max": 22000000,
-      "median": 13000000.0
+      "n": 68,
+      "min": 9000000,
+      "max": 24000000,
+      "median": 12000000.0
     },
     "Studio": {
-      "n": 209,
+      "n": 102,
       "min": 5000000,
       "max": 9500000,
-      "median": 7000000
+      "median": 6800000.0
     }
   },
   "by_zone": {
     "Canopy": {
-      "n": 123,
+      "n": 45,
       "min": 5500000,
-      "max": 18000000,
-      "median": 10500000
+      "max": 15000000,
+      "median": 9500000
     },
     "Imperia": {
-      "n": 46,
-      "min": 6500000,
-      "max": 14500000,
-      "median": 9000000.0
+      "n": 49,
+      "min": 6000000,
+      "max": 14000000,
+      "median": 9000000
     },
     "Lumiere": {
-      "n": 56,
+      "n": 60,
       "min": 7500000,
-      "max": 17000000,
-      "median": 11000000.0
-    },
-    "Masteri": {
-      "n": 158,
-      "min": 6500000,
-      "max": 22000000,
+      "max": 24000000,
       "median": 11750000.0
     },
+    "Masteri": {
+      "n": 64,
+      "min": 6500000,
+      "max": 18500000,
+      "median": 11000000.0
+    },
     "Miami": {
-      "n": 140,
+      "n": 48,
       "min": 5500000,
-      "max": 18000000,
+      "max": 13200000,
       "median": 9000000.0
     },
     "Sakura": {
-      "n": 129,
+      "n": 52,
       "min": 5000000,
-      "max": 18000000,
-      "median": 9000000
+      "max": 16000000,
+      "median": 8500000.0
     },
     "Sapphire": {
-      "n": 298,
+      "n": 99,
       "min": 5000000,
       "max": 17000000,
-      "median": 9000000.0
+      "median": 8500000
     },
     "Sola Park": {
-      "n": 274,
-      "min": 6000000,
+      "n": 218,
+      "min": 5000000,
       "max": 15000000,
       "median": 8500000.0
     },
     "Tonkin": {
-      "n": 36,
-      "min": 6300000,
-      "max": 16000000,
+      "n": 16,
+      "min": 6500000,
+      "max": 15500000,
       "median": 10250000.0
     }
   },
   "by_interior": {
-    "Full gỗ": {
-      "n": 28,
-      "min": 6000000,
-      "max": 14500000,
-      "median": 9000000.0
-    },
     "Full nội thất": {
-      "n": 669,
+      "n": 310,
       "min": 6000000,
-      "max": 22000000,
-      "median": 10000000
+      "max": 24000000,
+      "median": 10000000.0
     },
     "Nhà Nguyên Bản": {
-      "n": 227,
+      "n": 105,
       "min": 5000000,
-      "max": 17000000,
+      "max": 16000000,
       "median": 8000000
     },
     "Đồ Cơ bản": {
-      "n": 336,
-      "min": 5500000,
-      "max": 17000000,
+      "n": 236,
+      "min": 5000000,
+      "max": 16000000,
       "median": 8500000.0
     }
   },
@@ -133,47 +127,38 @@
     {
       "zone": "Canopy",
       "type": "1 Ngủ",
-      "interior": "Full gỗ",
-      "n": 3,
+      "interior": "Full nội thất",
+      "n": 2,
       "min": 8500000,
       "max": 9000000,
-      "median": 9000000
-    },
-    {
-      "zone": "Canopy",
-      "type": "1 Ngủ",
-      "interior": "Full nội thất",
-      "n": 13,
-      "min": 8000000,
-      "max": 14000000,
-      "median": 10500000
+      "median": 8750000.0
     },
     {
       "zone": "Canopy",
       "type": "1 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 5,
-      "min": 6000000,
-      "max": 7500000,
-      "median": 7000000
+      "n": 2,
+      "min": 7000000,
+      "max": 7000000,
+      "median": 7000000.0
     },
     {
       "zone": "Canopy",
       "type": "1 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 6,
-      "min": 7000000,
-      "max": 9000000,
-      "median": 7100000.0
+      "n": 1,
+      "min": 7200000,
+      "max": 7200000,
+      "median": 7200000
     },
     {
       "zone": "Canopy",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 4,
+      "n": 3,
       "min": 9000000,
       "max": 10500000,
-      "median": 10250000.0
+      "median": 10000000
     },
     {
       "zone": "Canopy",
@@ -187,27 +172,18 @@
     {
       "zone": "Canopy",
       "type": "2 Ngủ",
-      "interior": "Full gỗ",
-      "n": 2,
-      "min": 9000000,
-      "max": 11000000,
-      "median": 10000000.0
-    },
-    {
-      "zone": "Canopy",
-      "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 23,
+      "n": 8,
       "min": 10000000,
-      "max": 16000000,
-      "median": 12000000
+      "max": 13000000,
+      "median": 11250000.0
     },
     {
       "zone": "Canopy",
       "type": "2 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 11,
-      "min": 8500000,
+      "n": 5,
+      "min": 9000000,
       "max": 10000000,
       "median": 9000000
     },
@@ -215,82 +191,82 @@
       "zone": "Canopy",
       "type": "2 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 9,
+      "n": 3,
       "min": 8500000,
-      "max": 11000000,
-      "median": 11000000
+      "max": 9000000,
+      "median": 9000000
     },
     {
       "zone": "Canopy",
       "type": "2 Ngủ +",
       "interior": "Full nội thất",
-      "n": 7,
-      "min": 12500000,
-      "max": 14000000,
-      "median": 13000000
+      "n": 3,
+      "min": 12000000,
+      "max": 13000000,
+      "median": 12500000
     },
     {
       "zone": "Canopy",
       "type": "2 Ngủ +",
       "interior": "Nhà Nguyên Bản",
       "n": 1,
-      "min": 11000000,
-      "max": 11000000,
-      "median": 11000000
+      "min": 10000000,
+      "max": 10000000,
+      "median": 10000000
     },
     {
       "zone": "Canopy",
       "type": "2 Ngủ +",
       "interior": "Đồ Cơ bản",
-      "n": 3,
-      "min": 10500000,
-      "max": 12000000,
-      "median": 12000000
+      "n": 1,
+      "min": 9500000,
+      "max": 9500000,
+      "median": 9500000
     },
     {
       "zone": "Canopy",
       "type": "3 Ngủ",
       "interior": "Full nội thất",
-      "n": 3,
+      "n": 1,
       "min": 15000000,
-      "max": 18000000,
-      "median": 15500000
+      "max": 15000000,
+      "median": 15000000
     },
     {
       "zone": "Canopy",
       "type": "3 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 6,
+      "n": 3,
       "min": 10000000,
-      "max": 13500000,
-      "median": 11500000.0
+      "max": 12000000,
+      "median": 11000000
     },
     {
       "zone": "Canopy",
       "type": "3 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 7,
+      "n": 2,
       "min": 11000000,
-      "max": 14000000,
-      "median": 13500000
+      "max": 13500000,
+      "median": 12250000.0
     },
     {
       "zone": "Canopy",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 16,
+      "n": 7,
       "min": 7000000,
-      "max": 8500000,
-      "median": 7500000.0
+      "max": 8000000,
+      "median": 7500000
     },
     {
       "zone": "Canopy",
       "type": "Studio",
       "interior": "Nhà Nguyên Bản",
-      "n": 2,
-      "min": 5500000,
+      "n": 1,
+      "min": 6000000,
       "max": 6000000,
-      "median": 5750000.0
+      "median": 6000000
     },
     {
       "zone": "Canopy",
@@ -305,55 +281,55 @@
       "zone": "Imperia",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 7,
-      "min": 9000000,
+      "n": 6,
+      "min": 8000000,
       "max": 10500000,
-      "median": 9500000
+      "median": 9500000.0
     },
     {
       "zone": "Imperia",
       "type": "1 Ngủ +",
       "interior": "Nhà Nguyên Bản",
       "n": 1,
-      "min": 7000000,
-      "max": 7000000,
-      "median": 7000000
+      "min": 6500000,
+      "max": 6500000,
+      "median": 6500000
     },
     {
       "zone": "Imperia",
       "type": "1 Ngủ +",
       "interior": "Đồ Cơ bản",
-      "n": 4,
+      "n": 6,
       "min": 7000000,
-      "max": 7500000,
-      "median": 7250000.0
+      "max": 8000000,
+      "median": 7500000.0
     },
     {
       "zone": "Imperia",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 9,
-      "min": 9000000,
+      "n": 8,
+      "min": 8500000,
       "max": 12000000,
-      "median": 10500000
+      "median": 10500000.0
     },
     {
       "zone": "Imperia",
       "type": "2 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 5,
+      "n": 4,
       "min": 8000000,
       "max": 9000000,
-      "median": 9000000
+      "median": 9000000.0
     },
     {
       "zone": "Imperia",
       "type": "2 Ngủ +",
       "interior": "Full nội thất",
-      "n": 5,
-      "min": 11000000,
+      "n": 6,
+      "min": 10000000,
       "max": 14000000,
-      "median": 12500000
+      "median": 12250000.0
     },
     {
       "zone": "Imperia",
@@ -368,35 +344,35 @@
       "zone": "Imperia",
       "type": "2 Ngủ +",
       "interior": "Đồ Cơ bản",
-      "n": 2,
-      "min": 10000000,
+      "n": 3,
+      "min": 9000000,
       "max": 10500000,
-      "median": 10250000.0
+      "median": 10000000
     },
     {
       "zone": "Imperia",
       "type": "3 Ngủ",
       "interior": "Full nội thất",
-      "n": 3,
-      "min": 11000000,
-      "max": 14500000,
-      "median": 14000000
+      "n": 2,
+      "min": 14000000,
+      "max": 14000000,
+      "median": 14000000.0
     },
     {
       "zone": "Imperia",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 9,
-      "min": 6500000,
+      "n": 12,
+      "min": 6000000,
       "max": 8000000,
-      "median": 7000000
+      "median": 7000000.0
     },
     {
       "zone": "Lumiere",
       "type": "1 Ngủ",
       "interior": "Full nội thất",
       "n": 7,
-      "min": 12000000,
+      "min": 11000000,
       "max": 13000000,
       "median": 13000000
     },
@@ -404,10 +380,10 @@
       "zone": "Lumiere",
       "type": "1 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 3,
+      "n": 2,
       "min": 9000000,
       "max": 9000000,
-      "median": 9000000
+      "median": 9000000.0
     },
     {
       "zone": "Lumiere",
@@ -440,42 +416,69 @@
       "zone": "Lumiere",
       "type": "1 Ngủ +",
       "interior": "Đồ Cơ bản",
-      "n": 2,
-      "min": 9000000,
+      "n": 3,
+      "min": 8500000,
       "max": 9500000,
-      "median": 9250000.0
+      "median": 9000000
     },
     {
       "zone": "Lumiere",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 6,
+      "n": 11,
       "min": 14000000,
       "max": 16000000,
-      "median": 15250000.0
+      "median": 14000000
     },
     {
       "zone": "Lumiere",
       "type": "2 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 4,
-      "min": 10500000,
+      "n": 3,
+      "min": 11000000,
       "max": 12000000,
-      "median": 11000000.0
+      "median": 11000000
     },
     {
       "zone": "Lumiere",
       "type": "2 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 9,
+      "n": 10,
       "min": 9000000,
       "max": 13000000,
-      "median": 11000000
+      "median": 11000000.0
     },
     {
       "zone": "Lumiere",
       "type": "2 Ngủ +",
       "interior": "Full nội thất",
+      "n": 1,
+      "min": 15000000,
+      "max": 15000000,
+      "median": 15000000
+    },
+    {
+      "zone": "Lumiere",
+      "type": "2 Ngủ +",
+      "interior": "Đồ Cơ bản",
+      "n": 1,
+      "min": 12000000,
+      "max": 12000000,
+      "median": 12000000
+    },
+    {
+      "zone": "Lumiere",
+      "type": "3 Ngủ",
+      "interior": "Full nội thất",
+      "n": 1,
+      "min": 24000000,
+      "max": 24000000,
+      "median": 24000000
+    },
+    {
+      "zone": "Lumiere",
+      "type": "3 Ngủ",
+      "interior": "Nhà Nguyên Bản",
       "n": 1,
       "min": 16000000,
       "max": 16000000,
@@ -483,48 +486,21 @@
     },
     {
       "zone": "Lumiere",
-      "type": "2 Ngủ +",
-      "interior": "Nhà Nguyên Bản",
-      "n": 1,
-      "min": 13000000,
-      "max": 13000000,
-      "median": 13000000
-    },
-    {
-      "zone": "Lumiere",
-      "type": "2 Ngủ +",
-      "interior": "Đồ Cơ bản",
-      "n": 2,
-      "min": 13000000,
-      "max": 13500000,
-      "median": 13250000.0
-    },
-    {
-      "zone": "Lumiere",
-      "type": "3 Ngủ",
-      "interior": "Nhà Nguyên Bản",
-      "n": 1,
-      "min": 17000000,
-      "max": 17000000,
-      "median": 17000000
-    },
-    {
-      "zone": "Lumiere",
       "type": "3 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 3,
-      "min": 15500000,
+      "n": 4,
+      "min": 15000000,
       "max": 16000000,
-      "median": 16000000
+      "median": 15500000.0
     },
     {
       "zone": "Lumiere",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 3,
-      "min": 8000000,
+      "n": 2,
+      "min": 9000000,
       "max": 9500000,
-      "median": 9000000
+      "median": 9250000.0
     },
     {
       "zone": "Lumiere",
@@ -546,120 +522,39 @@
     },
     {
       "zone": "Masteri",
-      "type": "1 Ngủ",
-      "interior": "Full gỗ",
-      "n": 1,
-      "min": 8000000,
-      "max": 8000000,
-      "median": 8000000
-    },
-    {
-      "zone": "Masteri",
-      "type": "1 Ngủ",
-      "interior": "Full nội thất",
-      "n": 23,
-      "min": 9000000,
-      "max": 14000000,
-      "median": 11000000
-    },
-    {
-      "zone": "Masteri",
-      "type": "1 Ngủ",
-      "interior": "Nhà Nguyên Bản",
-      "n": 1,
-      "min": 8500000,
-      "max": 8500000,
-      "median": 8500000
-    },
-    {
-      "zone": "Masteri",
-      "type": "1 Ngủ",
-      "interior": "Đồ Cơ bản",
-      "n": 6,
-      "min": 8000000,
-      "max": 10000000,
-      "median": 9000000.0
-    },
-    {
-      "zone": "Masteri",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 28,
-      "min": 8500000,
+      "n": 24,
+      "min": 8000000,
       "max": 12000000,
-      "median": 10750000.0
+      "median": 10500000.0
     },
     {
       "zone": "Masteri",
       "type": "1 Ngủ +",
       "interior": "Đồ Cơ bản",
-      "n": 3,
+      "n": 4,
       "min": 8000000,
       "max": 9000000,
-      "median": 8000000
-    },
-    {
-      "zone": "Masteri",
-      "type": "2 Ngủ",
-      "interior": "Full gỗ",
-      "n": 3,
-      "min": 10000000,
-      "max": 13500000,
-      "median": 10500000
+      "median": 8000000.0
     },
     {
       "zone": "Masteri",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 31,
-      "min": 11000000,
+      "n": 11,
+      "min": 10500000,
       "max": 16000000,
       "median": 13000000
     },
     {
       "zone": "Masteri",
-      "type": "2 Ngủ",
-      "interior": "Nhà Nguyên Bản",
-      "n": 1,
-      "min": 11000000,
-      "max": 11000000,
-      "median": 11000000
-    },
-    {
-      "zone": "Masteri",
-      "type": "2 Ngủ",
-      "interior": "Đồ Cơ bản",
-      "n": 3,
-      "min": 10000000,
-      "max": 14000000,
-      "median": 10500000
-    },
-    {
-      "zone": "Masteri",
-      "type": "2 Ngủ +",
-      "interior": "Full gỗ",
-      "n": 2,
-      "min": 12000000,
-      "max": 12000000,
-      "median": 12000000.0
-    },
-    {
-      "zone": "Masteri",
       "type": "2 Ngủ +",
       "interior": "Full nội thất",
-      "n": 19,
+      "n": 11,
       "min": 12000000,
       "max": 18500000,
       "median": 14000000
-    },
-    {
-      "zone": "Masteri",
-      "type": "2 Ngủ +",
-      "interior": "Nhà Nguyên Bản",
-      "n": 1,
-      "min": 11000000,
-      "max": 11000000,
-      "median": 11000000
     },
     {
       "zone": "Masteri",
@@ -674,37 +569,37 @@
       "zone": "Masteri",
       "type": "3 Ngủ",
       "interior": "Full nội thất",
-      "n": 8,
-      "min": 12500000,
-      "max": 22000000,
-      "median": 17500000.0
+      "n": 2,
+      "min": 15000000,
+      "max": 18000000,
+      "median": 16500000.0
     },
     {
       "zone": "Masteri",
       "type": "3 Ngủ",
       "interior": "Nhà Nguyên Bản",
       "n": 1,
-      "min": 15000000,
-      "max": 15000000,
-      "median": 15000000
+      "min": 13000000,
+      "max": 13000000,
+      "median": 13000000
     },
     {
       "zone": "Masteri",
       "type": "3 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 5,
-      "min": 15000000,
-      "max": 17000000,
-      "median": 15000000
+      "n": 2,
+      "min": 10000000,
+      "max": 15000000,
+      "median": 12500000.0
     },
     {
       "zone": "Masteri",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 17,
-      "min": 8000000,
+      "n": 6,
+      "min": 7500000,
       "max": 9500000,
-      "median": 8500000
+      "median": 8750000.0
     },
     {
       "zone": "Masteri",
@@ -719,160 +614,115 @@
       "zone": "Masteri",
       "type": "Studio",
       "interior": "Đồ Cơ bản",
+      "n": 1,
+      "min": 6500000,
+      "max": 6500000,
+      "median": 6500000
+    },
+    {
+      "zone": "Miami",
+      "type": "1 Ngủ",
+      "interior": "Nhà Nguyên Bản",
       "n": 3,
       "min": 6500000,
-      "max": 7000000,
-      "median": 7000000
+      "max": 6500000,
+      "median": 6500000
     },
     {
       "zone": "Miami",
-      "type": "1 Ngủ",
-      "interior": "Full gỗ",
-      "n": 4,
-      "min": 7500000,
-      "max": 8000000,
-      "median": 8000000.0
-    },
-    {
-      "zone": "Miami",
-      "type": "1 Ngủ",
+      "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 8,
+      "n": 3,
       "min": 8500000,
-      "max": 11000000,
-      "median": 9250000.0
+      "max": 9000000,
+      "median": 9000000
     },
     {
       "zone": "Miami",
-      "type": "1 Ngủ",
+      "type": "1 Ngủ +",
       "interior": "Nhà Nguyên Bản",
-      "n": 12,
-      "min": 6500000,
+      "n": 1,
+      "min": 8000000,
       "max": 8000000,
-      "median": 7000000.0
+      "median": 8000000
     },
     {
       "zone": "Miami",
-      "type": "1 Ngủ",
+      "type": "1 Ngủ +",
       "interior": "Đồ Cơ bản",
       "n": 1,
-      "min": 7000000,
-      "max": 7000000,
-      "median": 7000000
+      "min": 6500000,
+      "max": 6500000,
+      "median": 6500000
     },
     {
       "zone": "Miami",
-      "type": "1 Ngủ +",
+      "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 4,
-      "min": 9000000,
-      "max": 12500000,
-      "median": 9000000.0
+      "n": 12,
+      "min": 8800000,
+      "max": 12000000,
+      "median": 10250000.0
     },
     {
       "zone": "Miami",
-      "type": "1 Ngủ +",
+      "type": "2 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 2,
+      "n": 5,
+      "min": 7500000,
+      "max": 8500000,
+      "median": 8000000
+    },
+    {
+      "zone": "Miami",
+      "type": "2 Ngủ",
+      "interior": "Đồ Cơ bản",
+      "n": 1,
       "min": 8000000,
       "max": 8000000,
-      "median": 8000000.0
+      "median": 8000000
     },
     {
       "zone": "Miami",
-      "type": "2 Ngủ",
-      "interior": "Full gỗ",
-      "n": 1,
-      "min": 11000000,
-      "max": 11000000,
-      "median": 11000000
-    },
-    {
-      "zone": "Miami",
-      "type": "2 Ngủ",
+      "type": "2 Ngủ +",
       "interior": "Full nội thất",
-      "n": 29,
-      "min": 8500000,
-      "max": 15000000,
-      "median": 10500000
+      "n": 6,
+      "min": 9000000,
+      "max": 12000000,
+      "median": 11000000.0
     },
     {
       "zone": "Miami",
-      "type": "2 Ngủ",
+      "type": "2 Ngủ +",
       "interior": "Nhà Nguyên Bản",
-      "n": 12,
-      "min": 8000000,
+      "n": 4,
+      "min": 7500000,
       "max": 10000000,
       "median": 8500000.0
     },
     {
       "zone": "Miami",
-      "type": "2 Ngủ",
-      "interior": "Đồ Cơ bản",
-      "n": 9,
-      "min": 7500000,
-      "max": 10000000,
-      "median": 8500000
-    },
-    {
-      "zone": "Miami",
-      "type": "2 Ngủ +",
-      "interior": "Full gỗ",
-      "n": 1,
-      "min": 10000000,
-      "max": 10000000,
-      "median": 10000000
-    },
-    {
-      "zone": "Miami",
-      "type": "2 Ngủ +",
-      "interior": "Full nội thất",
-      "n": 12,
-      "min": 9000000,
-      "max": 14000000,
-      "median": 11500000.0
-    },
-    {
-      "zone": "Miami",
-      "type": "2 Ngủ +",
-      "interior": "Nhà Nguyên Bản",
-      "n": 6,
-      "min": 7500000,
-      "max": 11000000,
-      "median": 8600000.0
-    },
-    {
-      "zone": "Miami",
       "type": "3 Ngủ",
       "interior": "Full nội thất",
-      "n": 5,
+      "n": 2,
       "min": 12000000,
-      "max": 18000000,
-      "median": 15000000
+      "max": 13200000,
+      "median": 12600000.0
     },
     {
       "zone": "Miami",
       "type": "3 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 10,
-      "min": 9500000,
-      "max": 13000000,
-      "median": 11000000.0
-    },
-    {
-      "zone": "Miami",
-      "type": "3 Ngủ",
-      "interior": "Đồ Cơ bản",
       "n": 3,
-      "min": 12000000,
-      "max": 14000000,
-      "median": 13000000
+      "min": 11000000,
+      "max": 12000000,
+      "median": 11000000
     },
     {
       "zone": "Miami",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 15,
+      "n": 5,
       "min": 6300000,
       "max": 7500000,
       "median": 7000000
@@ -881,42 +731,87 @@
       "zone": "Miami",
       "type": "Studio",
       "interior": "Nhà Nguyên Bản",
-      "n": 4,
+      "n": 1,
       "min": 5500000,
-      "max": 6000000,
-      "median": 5950000.0
+      "max": 5500000,
+      "median": 5500000
     },
     {
       "zone": "Miami",
       "type": "Studio",
       "interior": "Đồ Cơ bản",
-      "n": 2,
+      "n": 1,
       "min": 5500000,
       "max": 5500000,
-      "median": 5500000.0
+      "median": 5500000
     },
     {
       "zone": "Sakura",
       "type": "1 Ngủ",
       "interior": "Full nội thất",
-      "n": 13,
+      "n": 3,
       "min": 8000000,
       "max": 10000000,
-      "median": 8500000
+      "median": 9000000
     },
     {
       "zone": "Sakura",
       "type": "1 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 16,
+      "n": 6,
       "min": 6000000,
-      "max": 7500000,
-      "median": 6750000.0
+      "max": 7000000,
+      "median": 6500000.0
     },
     {
       "zone": "Sakura",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
+      "n": 2,
+      "min": 9000000,
+      "max": 9000000,
+      "median": 9000000.0
+    },
+    {
+      "zone": "Sakura",
+      "type": "1 Ngủ +",
+      "interior": "Nhà Nguyên Bản",
+      "n": 2,
+      "min": 7000000,
+      "max": 7500000,
+      "median": 7250000.0
+    },
+    {
+      "zone": "Sakura",
+      "type": "1 Ngủ +",
+      "interior": "Đồ Cơ bản",
+      "n": 1,
+      "min": 7000000,
+      "max": 7000000,
+      "median": 7000000
+    },
+    {
+      "zone": "Sakura",
+      "type": "2 Ngủ",
+      "interior": "Full nội thất",
+      "n": 11,
+      "min": 10000000,
+      "max": 12000000,
+      "median": 11000000
+    },
+    {
+      "zone": "Sakura",
+      "type": "2 Ngủ",
+      "interior": "Nhà Nguyên Bản",
+      "n": 4,
+      "min": 8000000,
+      "max": 9000000,
+      "median": 8500000.0
+    },
+    {
+      "zone": "Sakura",
+      "type": "2 Ngủ",
+      "interior": "Đồ Cơ bản",
       "n": 1,
       "min": 9000000,
       "max": 9000000,
@@ -924,48 +819,21 @@
     },
     {
       "zone": "Sakura",
-      "type": "1 Ngủ +",
-      "interior": "Nhà Nguyên Bản",
-      "n": 2,
-      "min": 7500000,
-      "max": 7500000,
-      "median": 7500000.0
-    },
-    {
-      "zone": "Sakura",
-      "type": "2 Ngủ",
+      "type": "2 Ngủ +",
       "interior": "Full nội thất",
-      "n": 19,
-      "min": 10500000,
-      "max": 13000000,
-      "median": 11000000
-    },
-    {
-      "zone": "Sakura",
-      "type": "2 Ngủ",
-      "interior": "Nhà Nguyên Bản",
-      "n": 9,
-      "min": 7000000,
-      "max": 10000000,
-      "median": 8500000
-    },
-    {
-      "zone": "Sakura",
-      "type": "2 Ngủ",
-      "interior": "Đồ Cơ bản",
-      "n": 3,
-      "min": 7500000,
-      "max": 9000000,
-      "median": 9000000
+      "n": 1,
+      "min": 12000000,
+      "max": 12000000,
+      "median": 12000000
     },
     {
       "zone": "Sakura",
       "type": "2 Ngủ +",
-      "interior": "Full nội thất",
-      "n": 2,
-      "min": 11000000,
-      "max": 13500000,
-      "median": 12250000.0
+      "interior": "Nhà Nguyên Bản",
+      "n": 1,
+      "min": 9500000,
+      "max": 9500000,
+      "median": 9500000
     },
     {
       "zone": "Sakura",
@@ -979,108 +847,45 @@
     {
       "zone": "Sakura",
       "type": "3 Ngủ",
-      "interior": "Full gỗ",
-      "n": 3,
+      "interior": "Full nội thất",
+      "n": 4,
       "min": 12000000,
-      "max": 14500000,
-      "median": 14500000
-    },
-    {
-      "zone": "Sakura",
-      "type": "3 Ngủ",
-      "interior": "Full nội thất",
-      "n": 13,
-      "min": 13000000,
-      "max": 18000000,
-      "median": 15000000
-    },
-    {
-      "zone": "Sakura",
-      "type": "3 Ngủ",
-      "interior": "Nhà Nguyên Bản",
-      "n": 7,
-      "min": 9000000,
-      "max": 14000000,
-      "median": 11000000
-    },
-    {
-      "zone": "Sakura",
-      "type": "3 Ngủ",
-      "interior": "Đồ Cơ bản",
-      "n": 9,
-      "min": 11000000,
-      "max": 13000000,
-      "median": 12500000
+      "max": 16000000,
+      "median": 14500000.0
     },
     {
       "zone": "Sakura",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 17,
-      "min": 6500000,
+      "n": 10,
+      "min": 6800000,
       "max": 8500000,
-      "median": 7000000
+      "median": 7000000.0
     },
     {
       "zone": "Sakura",
       "type": "Studio",
       "interior": "Nhà Nguyên Bản",
-      "n": 12,
+      "n": 5,
       "min": 5000000,
       "max": 6000000,
-      "median": 5900000.0
-    },
-    {
-      "zone": "Sakura",
-      "type": "Studio",
-      "interior": "Đồ Cơ bản",
-      "n": 2,
-      "min": 6000000,
-      "max": 6000000,
-      "median": 6000000.0
-    },
-    {
-      "zone": "Sapphire",
-      "type": "1 Ngủ",
-      "interior": "Full gỗ",
-      "n": 3,
-      "min": 7000000,
-      "max": 9000000,
-      "median": 7300000
+      "median": 5800000
     },
     {
       "zone": "Sapphire",
       "type": "1 Ngủ",
       "interior": "Full nội thất",
-      "n": 33,
-      "min": 7500000,
-      "max": 10000000,
-      "median": 8100000
-    },
-    {
-      "zone": "Sapphire",
-      "type": "1 Ngủ",
-      "interior": "Nhà Nguyên Bản",
-      "n": 3,
-      "min": 7000000,
-      "max": 7500000,
-      "median": 7200000
-    },
-    {
-      "zone": "Sapphire",
-      "type": "1 Ngủ",
-      "interior": "Đồ Cơ bản",
-      "n": 4,
-      "min": 6000000,
+      "n": 1,
+      "min": 8000000,
       "max": 8000000,
-      "median": 7000000.0
+      "median": 8000000
     },
     {
       "zone": "Sapphire",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 21,
-      "min": 7300000,
+      "n": 17,
+      "min": 7000000,
       "max": 9200000,
       "median": 8500000
     },
@@ -1097,72 +902,54 @@
       "zone": "Sapphire",
       "type": "1 Ngủ +",
       "interior": "Đồ Cơ bản",
-      "n": 2,
-      "min": 8000000,
-      "max": 8500000,
-      "median": 8250000.0
-    },
-    {
-      "zone": "Sapphire",
-      "type": "2 Ngủ",
-      "interior": "Full gỗ",
-      "n": 2,
+      "n": 1,
       "min": 8500000,
-      "max": 10500000,
-      "median": 9500000.0
+      "max": 8500000,
+      "median": 8500000
     },
     {
       "zone": "Sapphire",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 68,
+      "n": 14,
       "min": 8000000,
-      "max": 12000000,
+      "max": 11000000,
       "median": 9500000.0
     },
     {
       "zone": "Sapphire",
       "type": "2 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 14,
-      "min": 6000000,
-      "max": 10000000,
-      "median": 8000000.0
+      "n": 4,
+      "min": 7000000,
+      "max": 7500000,
+      "median": 7250000.0
     },
     {
       "zone": "Sapphire",
       "type": "2 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 5,
+      "n": 2,
       "min": 7500000,
-      "max": 9500000,
-      "median": 8500000
-    },
-    {
-      "zone": "Sapphire",
-      "type": "2 Ngủ +",
-      "interior": "Full gỗ",
-      "n": 1,
-      "min": 11000000,
-      "max": 11000000,
-      "median": 11000000
+      "max": 8000000,
+      "median": 7750000.0
     },
     {
       "zone": "Sapphire",
       "type": "2 Ngủ +",
       "interior": "Full nội thất",
-      "n": 36,
+      "n": 21,
       "min": 9000000,
       "max": 12000000,
-      "median": 11000000.0
+      "median": 11000000
     },
     {
       "zone": "Sapphire",
       "type": "2 Ngủ +",
       "interior": "Nhà Nguyên Bản",
-      "n": 8,
-      "min": 7000000,
-      "max": 9000000,
+      "n": 2,
+      "min": 8000000,
+      "max": 8000000,
       "median": 8000000.0
     },
     {
@@ -1178,19 +965,10 @@
       "zone": "Sapphire",
       "type": "3 Ngủ",
       "interior": "Full nội thất",
-      "n": 16,
+      "n": 5,
       "min": 12000000,
       "max": 17000000,
-      "median": 14000000.0
-    },
-    {
-      "zone": "Sapphire",
-      "type": "3 Ngủ",
-      "interior": "Nhà Nguyên Bản",
-      "n": 7,
-      "min": 8500000,
-      "max": 12500000,
-      "median": 11000000
+      "median": 14000000
     },
     {
       "zone": "Sapphire",
@@ -1204,29 +982,20 @@
     {
       "zone": "Sapphire",
       "type": "Studio",
-      "interior": "Full gỗ",
-      "n": 2,
-      "min": 6000000,
-      "max": 6500000,
-      "median": 6250000.0
-    },
-    {
-      "zone": "Sapphire",
-      "type": "Studio",
       "interior": "Full nội thất",
-      "n": 54,
+      "n": 18,
       "min": 6000000,
-      "max": 8000000,
-      "median": 6800000.0
+      "max": 7500000,
+      "median": 6500000.0
     },
     {
       "zone": "Sapphire",
       "type": "Studio",
       "interior": "Nhà Nguyên Bản",
-      "n": 11,
+      "n": 6,
       "min": 5000000,
       "max": 6000000,
-      "median": 6000000
+      "median": 5500000.0
     },
     {
       "zone": "Sapphire",
@@ -1241,43 +1010,43 @@
       "zone": "Sola Park",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 12,
+      "n": 9,
       "min": 7500000,
-      "max": 10000000,
-      "median": 8750000.0
+      "max": 9500000,
+      "median": 9000000
     },
     {
       "zone": "Sola Park",
       "type": "1 Ngủ +",
       "interior": "Nhà Nguyên Bản",
-      "n": 11,
-      "min": 6500000,
+      "n": 6,
+      "min": 7000000,
       "max": 8000000,
-      "median": 7000000
+      "median": 7500000.0
     },
     {
       "zone": "Sola Park",
       "type": "1 Ngủ +",
       "interior": "Đồ Cơ bản",
-      "n": 69,
+      "n": 52,
       "min": 6000000,
       "max": 8500000,
-      "median": 7000000
+      "median": 7000000.0
     },
     {
       "zone": "Sola Park",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 5,
-      "min": 9000000,
+      "n": 8,
+      "min": 8500000,
       "max": 13000000,
-      "median": 11000000
+      "median": 9750000.0
     },
     {
       "zone": "Sola Park",
       "type": "2 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 14,
+      "n": 8,
       "min": 7500000,
       "max": 9500000,
       "median": 8500000.0
@@ -1286,37 +1055,37 @@
       "zone": "Sola Park",
       "type": "2 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 58,
+      "n": 45,
       "min": 7000000,
       "max": 10000000,
-      "median": 8500000.0
+      "median": 8500000
     },
     {
       "zone": "Sola Park",
       "type": "2 Ngủ +",
       "interior": "Full nội thất",
-      "n": 2,
+      "n": 1,
       "min": 11000000,
-      "max": 13000000,
-      "median": 12000000.0
+      "max": 11000000,
+      "median": 11000000
     },
     {
       "zone": "Sola Park",
       "type": "2 Ngủ +",
       "interior": "Nhà Nguyên Bản",
-      "n": 9,
+      "n": 8,
       "min": 8000000,
       "max": 11000000,
-      "median": 9500000
+      "median": 9000000.0
     },
     {
       "zone": "Sola Park",
       "type": "2 Ngủ +",
       "interior": "Đồ Cơ bản",
-      "n": 37,
+      "n": 33,
       "min": 8000000,
       "max": 10000000,
-      "median": 9500000
+      "median": 9000000
     },
     {
       "zone": "Sola Park",
@@ -1331,17 +1100,17 @@
       "zone": "Sola Park",
       "type": "3 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 7,
-      "min": 10500000,
+      "n": 6,
+      "min": 11000000,
       "max": 13000000,
-      "median": 12000000
+      "median": 12500000.0
     },
     {
       "zone": "Sola Park",
       "type": "3 Ngủ",
       "interior": "Đồ Cơ bản",
       "n": 24,
-      "min": 10000000,
+      "min": 9000000,
       "max": 12000000,
       "median": 11000000.0
     },
@@ -1349,109 +1118,82 @@
       "zone": "Sola Park",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 7,
-      "min": 7000000,
-      "max": 8000000,
-      "median": 7500000
+      "n": 4,
+      "min": 6500000,
+      "max": 7500000,
+      "median": 7000000.0
     },
     {
       "zone": "Sola Park",
       "type": "Studio",
       "interior": "Nhà Nguyên Bản",
-      "n": 3,
+      "n": 2,
       "min": 6000000,
       "max": 6500000,
-      "median": 6500000
+      "median": 6250000.0
     },
     {
       "zone": "Sola Park",
       "type": "Studio",
       "interior": "Đồ Cơ bản",
-      "n": 15,
-      "min": 6000000,
-      "max": 6500000,
+      "n": 11,
+      "min": 5000000,
+      "max": 6000000,
       "median": 6000000
     },
     {
       "zone": "Tonkin",
       "type": "1 Ngủ",
       "interior": "Full nội thất",
-      "n": 8,
-      "min": 8500000,
-      "max": 11000000,
-      "median": 9500000.0
+      "n": 2,
+      "min": 9500000,
+      "max": 10000000,
+      "median": 9750000.0
     },
     {
       "zone": "Tonkin",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
       "n": 3,
-      "min": 8500000,
-      "max": 10000000,
-      "median": 9000000
+      "min": 8000000,
+      "max": 10500000,
+      "median": 8500000
     },
     {
       "zone": "Tonkin",
       "type": "2 Ngủ",
-      "interior": "Full nội thất",
-      "n": 6,
-      "min": 11000000,
-      "max": 15000000,
-      "median": 12000000.0
-    },
-    {
-      "zone": "Tonkin",
-      "type": "2 Ngủ",
-      "interior": "Đồ Cơ bản",
-      "n": 1,
-      "min": 11500000,
-      "max": 11500000,
-      "median": 11500000
-    },
-    {
-      "zone": "Tonkin",
-      "type": "2 Ngủ +",
-      "interior": "Full nội thất",
-      "n": 3,
-      "min": 13500000,
-      "max": 14000000,
-      "median": 13500000
-    },
-    {
-      "zone": "Tonkin",
-      "type": "3 Ngủ",
       "interior": "Full nội thất",
       "n": 5,
-      "min": 15000000,
-      "max": 16000000,
-      "median": 16000000
+      "min": 11500000,
+      "max": 13000000,
+      "median": 12000000
     },
     {
       "zone": "Tonkin",
       "type": "3 Ngủ",
-      "interior": "Nhà Nguyên Bản",
-      "n": 1,
-      "min": 14500000,
-      "max": 14500000,
-      "median": 14500000
+      "interior": "Full nội thất",
+      "n": 2,
+      "min": 15000000,
+      "max": 15500000,
+      "median": 15250000.0
     },
     {
       "zone": "Tonkin",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 6,
-      "min": 7000000,
+      "n": 3,
+      "min": 6500000,
       "max": 7500000,
-      "median": 7500000.0
+      "median": 7000000
     },
     {
       "zone": "Tonkin",
       "type": "Studio",
       "interior": "Đồ Cơ bản",
-      "n": 3,
-      "min": 6300000,
+      "n": 1,
+      "min": 7000000,
       "max": 7000000,
-      "median": 6500000
+      "median": 7000000
     }
   ]
 }
