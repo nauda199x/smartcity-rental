@@ -10,7 +10,7 @@
       "url": "/",
       "label": "Trang thuê Smart City",
       "reason": "landing chính cho cụm từ khóa thuê Smart City",
-      "inbound_pages": 801,
+      "inbound_pages": 803,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -20,7 +20,7 @@
       "url": "/can-ho/",
       "label": "Căn hộ đang cho thuê",
       "reason": "hub URL chi tiết căn active",
-      "inbound_pages": 752,
+      "inbound_pages": 754,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -30,7 +30,7 @@
       "url": "/studio/",
       "label": "Thuê Studio",
       "reason": "intent theo loại căn",
-      "inbound_pages": 789,
+      "inbound_pages": 791,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -50,7 +50,7 @@
       "url": "/1pn-plus/",
       "label": "Thuê 1PN+",
       "reason": "intent theo loại căn",
-      "inbound_pages": 789,
+      "inbound_pages": 791,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -60,7 +60,7 @@
       "url": "/2pn/",
       "label": "Thuê 2PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 789,
+      "inbound_pages": 791,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -80,7 +80,7 @@
       "url": "/3pn/",
       "label": "Thuê 3PN",
       "reason": "intent theo loại căn",
-      "inbound_pages": 789,
+      "inbound_pages": 791,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -90,7 +90,7 @@
       "url": "/bang-gia-thue-vinhomes-smart-city.html",
       "label": "Bảng giá thuê",
       "reason": "intent giá thuê có dữ liệu thực tế",
-      "inbound_pages": 791,
+      "inbound_pages": 793,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -100,7 +100,7 @@
       "url": "/sapphire/",
       "label": "Thuê Sapphire",
       "reason": "phân khu có quỹ căn active lớn",
-      "inbound_pages": 172,
+      "inbound_pages": 174,
       "exists": true,
       "indexable": true,
       "self_canonical": true,
@@ -245,6 +245,24 @@
   ],
   "tier_3": [
     {
+      "url": "/can-ho/cho-thue-can-ho-studio-sapphire-32m2-ct-stu-1195/",
+      "first_seen": "2026-12-25",
+      "code": "CT.Stu.1195",
+      "tower": "S202",
+      "type": "Studio",
+      "district": "Sapphire",
+      "inbound_pages": 10
+    },
+    {
+      "url": "/can-ho/cho-thue-can-ho-studio-sapphire-32m2-ct-stu-1194/",
+      "first_seen": "2026-12-25",
+      "code": "CT.Stu.1194",
+      "tower": "S202",
+      "type": "Studio",
+      "district": "Sapphire",
+      "inbound_pages": 10
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-studio-sapphire-32m2-ct-stu-1193/",
       "first_seen": "2026-12-25",
       "code": "CT.Stu.1193",
@@ -260,7 +278,7 @@
       "tower": "S401",
       "type": "Studio",
       "district": "Sapphire",
-      "inbound_pages": 13
+      "inbound_pages": 11
     },
     {
       "url": "/can-ho/cho-thue-can-ho-studio-sapphire-32m2-ct-stu-1190/",
@@ -278,7 +296,7 @@
       "tower": "S101",
       "type": "Studio",
       "district": "Sapphire",
-      "inbound_pages": 16
+      "inbound_pages": 18
     },
     {
       "url": "/can-ho/cho-thue-can-ho-studio-sapphire-32m2-ct-stu-1187/",
@@ -287,7 +305,7 @@
       "tower": "S101",
       "type": "Studio",
       "district": "Sapphire",
-      "inbound_pages": 17
+      "inbound_pages": 19
     },
     {
       "url": "/can-ho/cho-thue-can-ho-studio-sapphire-28m2-ct-stu-1192/",
@@ -405,28 +423,10 @@
       "type": "Studio",
       "district": "Miami",
       "inbound_pages": 12
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-studio-imperia-32m2-ct-stu-1182/",
-      "first_seen": "2026-12-24",
-      "code": "CT.Stu.1182",
-      "tower": "I2",
-      "type": "Studio",
-      "district": "Imperia",
-      "inbound_pages": 12
-    },
-    {
-      "url": "/can-ho/cho-thue-can-ho-studio-imperia-32m2-ct-stu-1181/",
-      "first_seen": "2026-12-24",
-      "code": "CT.Stu.1181",
-      "tower": "I2",
-      "type": "Studio",
-      "district": "Imperia",
-      "inbound_pages": 13
     }
   ],
   "district_inventory": {
-    "Sapphire": 107,
+    "Sapphire": 109,
     "Masteri": 64,
     "Lumiere": 60,
     "Sakura": 53,

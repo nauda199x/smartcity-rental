@@ -1077,9 +1077,9 @@
     },
     "S202": {
       "area_max": 75,
-      "area_min": 43,
+      "area_min": 32,
       "code": "S202",
-      "count": 7,
+      "count": 9,
       "data_code": "S202",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1100,6 +1100,12 @@
           "count": 2,
           "name": "1 Ngủ +",
           "price_max": 8000000,
+          "price_min": 7000000
+        },
+        {
+          "count": 2,
+          "name": "Studio",
+          "price_max": 7000000,
           "price_min": 7000000
         },
         {
