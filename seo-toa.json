@@ -1124,9 +1124,9 @@
     },
     "S203": {
       "area_max": 63,
-      "area_min": 43,
+      "area_min": 28,
       "code": "S203",
-      "count": 3,
+      "count": 4,
       "data_code": "S203",
       "district": "Sapphire",
       "first_seen": "2026-09-18",
@@ -1135,7 +1135,7 @@
       "name": "S2.03",
       "path": "/s2-03-vinhomes-smart-city/",
       "price_max": 10500000,
-      "price_min": 8500000,
+      "price_min": 7000000,
       "types": [
         {
           "count": 1,
@@ -1154,6 +1154,12 @@
           "name": "2 Ngủ +",
           "price_max": 10500000,
           "price_min": 10500000
+        },
+        {
+          "count": 1,
+          "name": "Studio",
+          "price_max": 7000000,
+          "price_min": 7000000
         }
       ]
     },
