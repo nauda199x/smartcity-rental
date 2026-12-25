@@ -290,7 +290,7 @@
       "area_max": 82,
       "area_min": 45,
       "code": "GS5",
-      "count": 6,
+      "count": 7,
       "data_code": "GS5",
       "district": "Miami",
       "first_seen": "2026-09-10",
@@ -312,6 +312,12 @@
           "name": "1 Ngủ",
           "price_max": 6500000,
           "price_min": 6500000
+        },
+        {
+          "count": 1,
+          "name": "1 Ngủ +",
+          "price_max": 7500000,
+          "price_min": 7500000
         },
         {
           "count": 1,
@@ -1327,7 +1333,7 @@
       "area_max": 75,
       "area_min": 32,
       "code": "S401",
-      "count": 10,
+      "count": 11,
       "data_code": "S401",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1345,6 +1351,12 @@
           "price_min": 11000000
         },
         {
+          "count": 3,
+          "name": "Studio",
+          "price_max": 6800000,
+          "price_min": 5500000
+        },
+        {
           "count": 2,
           "name": "2 Ngủ",
           "price_max": 10000000,
@@ -1355,12 +1367,6 @@
           "name": "3 Ngủ",
           "price_max": 14000000,
           "price_min": 12000000
-        },
-        {
-          "count": 2,
-          "name": "Studio",
-          "price_max": 6000000,
-          "price_min": 5500000
         },
         {
           "count": 1,
