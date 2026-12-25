@@ -821,9 +821,9 @@
     },
     "S101": {
       "area_max": 62,
-      "area_min": 30,
+      "area_min": 28,
       "code": "S101",
-      "count": 7,
+      "count": 10,
       "data_code": "S101",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -832,13 +832,13 @@
       "name": "S1.01",
       "path": "/s1-01-vinhomes-smart-city/",
       "price_max": 12000000,
-      "price_min": 6500000,
+      "price_min": 6200000,
       "types": [
         {
-          "count": 4,
+          "count": 7,
           "name": "Studio",
           "price_max": 7500000,
-          "price_min": 6500000
+          "price_min": 6200000
         },
         {
           "count": 2,
