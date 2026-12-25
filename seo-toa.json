@@ -1383,7 +1383,7 @@
       "name": "S4.02",
       "path": "/s4-02-vinhomes-smart-city/",
       "price_max": 11500000,
-      "price_min": 6000000,
+      "price_min": 5500000,
       "types": [
         {
           "count": 3,
@@ -1406,8 +1406,8 @@
         {
           "count": 1,
           "name": "Studio",
-          "price_max": 6000000,
-          "price_min": 6000000
+          "price_max": 5500000,
+          "price_min": 5500000
         }
       ]
     },
@@ -1587,7 +1587,7 @@
           "count": 2,
           "name": "1 Ngủ +",
           "price_max": 9000000,
-          "price_min": 7000000
+          "price_min": 6500000
         },
         {
           "count": 2,

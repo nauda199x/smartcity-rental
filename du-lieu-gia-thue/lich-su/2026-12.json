@@ -106,7 +106,7 @@
   "by_interior": {
     "Full nội thất": {
       "n": 316,
-      "min": 6000000,
+      "min": 5500000,
       "max": 24000000,
       "median": 10000000.0
     },
@@ -777,9 +777,9 @@
       "type": "1 Ngủ +",
       "interior": "Nhà Nguyên Bản",
       "n": 2,
-      "min": 7000000,
+      "min": 6500000,
       "max": 7500000,
-      "median": 7250000.0
+      "median": 7000000.0
     },
     {
       "zone": "Sakura",
@@ -984,7 +984,7 @@
       "type": "Studio",
       "interior": "Full nội thất",
       "n": 22,
-      "min": 6000000,
+      "min": 5500000,
       "max": 7500000,
       "median": 6500000.0
     },

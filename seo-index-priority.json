@@ -245,6 +245,15 @@
   ],
   "tier_3": [
     {
+      "url": "/can-ho/cho-thue-can-ho-studio-sapphire-32m2-ct-stu-1190/",
+      "first_seen": "2026-12-25",
+      "code": "CT.Stu.1190",
+      "tower": "S101",
+      "type": "Studio",
+      "district": "Sapphire",
+      "inbound_pages": 15
+    },
+    {
       "url": "/can-ho/cho-thue-can-ho-studio-sapphire-32m2-ct-stu-1188/",
       "first_seen": "2026-12-25",
       "code": "CT.Stu.1188",
@@ -263,15 +272,6 @@
       "inbound_pages": 16
     },
     {
-      "url": "/can-ho/cho-thue-can-ho-studio-sapphire-28m2-ct-stu-1190/",
-      "first_seen": "2026-12-25",
-      "code": "CT.Stu.1190",
-      "tower": "S101",
-      "type": "Studio",
-      "district": "Sapphire",
-      "inbound_pages": 15
-    },
-    {
       "url": "/can-ho/cho-thue-can-ho-studio-sapphire-28m2-ct-stu-1189/",
       "first_seen": "2026-12-25",
       "code": "CT.Stu.1189",
@@ -287,7 +287,7 @@
       "tower": "G3",
       "type": "1 Ngủ +",
       "district": "Sola Park",
-      "inbound_pages": 3
+      "inbound_pages": 5
     },
     {
       "url": "/can-ho/cho-thue-can-ho-1-ngu-sakura-43m2-ct-1n-942/",
