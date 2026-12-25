@@ -864,7 +864,7 @@
       "area_max": 63,
       "area_min": 32,
       "code": "S102",
-      "count": 4,
+      "count": 5,
       "data_code": "S102",
       "district": "Sapphire",
       "first_seen": "2026-09-16",
@@ -875,6 +875,12 @@
       "price_max": 10000000,
       "price_min": 6500000,
       "types": [
+        {
+          "count": 2,
+          "name": "Studio",
+          "price_max": 6500000,
+          "price_min": 6500000
+        },
         {
           "count": 1,
           "name": "1 Ngủ +",
@@ -892,12 +898,6 @@
           "name": "2 Ngủ +",
           "price_max": 10000000,
           "price_min": 10000000
-        },
-        {
-          "count": 1,
-          "name": "Studio",
-          "price_max": 6500000,
-          "price_min": 6500000
         }
       ]
     },
@@ -1077,9 +1077,9 @@
     },
     "S202": {
       "area_max": 75,
-      "area_min": 32,
+      "area_min": 28,
       "code": "S202",
-      "count": 9,
+      "count": 10,
       "data_code": "S202",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1088,7 +1088,7 @@
       "name": "S2.02",
       "path": "/s2-02-vinhomes-smart-city/",
       "price_max": 11000000,
-      "price_min": 7000000,
+      "price_min": 5500000,
       "types": [
         {
           "count": 3,
@@ -1097,15 +1097,15 @@
           "price_min": 7500000
         },
         {
-          "count": 2,
-          "name": "1 Ngủ +",
-          "price_max": 8000000,
-          "price_min": 7000000
+          "count": 3,
+          "name": "Studio",
+          "price_max": 7000000,
+          "price_min": 5500000
         },
         {
           "count": 2,
-          "name": "Studio",
-          "price_max": 7000000,
+          "name": "1 Ngủ +",
+          "price_max": 8000000,
           "price_min": 7000000
         },
         {
@@ -1282,7 +1282,7 @@
       "area_max": 64,
       "area_min": 25,
       "code": "S303",
-      "count": 10,
+      "count": 11,
       "data_code": "S303",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1294,7 +1294,7 @@
       "price_min": 5000000,
       "types": [
         {
-          "count": 5,
+          "count": 6,
           "name": "Studio",
           "price_max": 7000000,
           "price_min": 5000000
