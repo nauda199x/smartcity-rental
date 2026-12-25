@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-25",
   "source": "data.json",
-  "active_count": 660,
+  "active_count": 663,
   "min_sample": 3,
   "overall": {
-    "n": 660,
+    "n": 663,
     "min": 5000000,
     "max": 24000000,
-    "median": 9000000.0
+    "median": 9000000
   },
   "by_type": {
     "1 Ngủ": {
@@ -17,10 +17,10 @@
       "median": 8500000.0
     },
     "1 Ngủ +": {
-      "n": 157,
+      "n": 158,
       "min": 6000000,
       "max": 12000000,
-      "median": 8000000
+      "median": 8000000.0
     },
     "2 Ngủ": {
       "n": 183,
@@ -41,7 +41,7 @@
       "median": 12000000.0
     },
     "Studio": {
-      "n": 107,
+      "n": 109,
       "min": 5000000,
       "max": 9500000,
       "median": 6800000
@@ -85,10 +85,10 @@
       "median": 8500000
     },
     "Sapphire": {
-      "n": 104,
+      "n": 107,
       "min": 5000000,
       "max": 17000000,
-      "median": 8500000.0
+      "median": 8100000
     },
     "Sola Park": {
       "n": 219,
@@ -105,16 +105,16 @@
   },
   "by_interior": {
     "Full nội thất": {
-      "n": 317,
+      "n": 319,
       "min": 5500000,
       "max": 24000000,
       "median": 10000000
     },
     "Nhà Nguyên Bản": {
-      "n": 106,
+      "n": 107,
       "min": 5000000,
       "max": 16000000,
-      "median": 8000000.0
+      "median": 8000000
     },
     "Đồ Cơ bản": {
       "n": 237,
@@ -884,10 +884,10 @@
       "zone": "Sapphire",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 17,
+      "n": 18,
       "min": 7000000,
       "max": 9200000,
-      "median": 8500000
+      "median": 8300000.0
     },
     {
       "zone": "Sapphire",
@@ -983,19 +983,19 @@
       "zone": "Sapphire",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 23,
+      "n": 24,
       "min": 5500000,
       "max": 7500000,
-      "median": 6500000
+      "median": 6650000.0
     },
     {
       "zone": "Sapphire",
       "type": "Studio",
       "interior": "Nhà Nguyên Bản",
-      "n": 6,
+      "n": 7,
       "min": 5000000,
       "max": 6000000,
-      "median": 5500000.0
+      "median": 5500000
     },
     {
       "zone": "Sapphire",
