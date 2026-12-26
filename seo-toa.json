@@ -687,7 +687,7 @@
       "name": "West B Masteri",
       "path": "/west-b-masteri-smart-city/",
       "price_max": 18500000,
-      "price_min": 7500000,
+      "price_min": 7000000,
       "types": [
         {
           "count": 10,
@@ -711,7 +711,7 @@
           "count": 2,
           "name": "Studio",
           "price_max": 9500000,
-          "price_min": 7500000
+          "price_min": 7000000
         },
         {
           "count": 1,
@@ -993,7 +993,7 @@
       "area_max": 62,
       "area_min": 28,
       "code": "S106",
-      "count": 4,
+      "count": 5,
       "data_code": "S106",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1015,6 +1015,12 @@
           "name": "1 Ngủ +",
           "price_max": 7500000,
           "price_min": 7500000
+        },
+        {
+          "count": 1,
+          "name": "2 Ngủ",
+          "price_max": 8500000,
+          "price_min": 8500000
         },
         {
           "count": 1,
@@ -1407,7 +1413,7 @@
           "count": 3,
           "name": "1 Ngủ +",
           "price_max": 8500000,
-          "price_min": 8500000
+          "price_min": 8000000
         },
         {
           "count": 2,
