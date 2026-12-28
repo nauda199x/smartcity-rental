@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-28",
   "source": "data.json",
-  "active_count": 696,
+  "active_count": 697,
   "min_sample": 3,
   "overall": {
-    "n": 696,
+    "n": 697,
     "min": 5000000,
     "max": 24000000,
-    "median": 9000000.0
+    "median": 9000000
   },
   "by_type": {
     "1 Ngủ": {
@@ -41,10 +41,10 @@
       "median": 12000000.0
     },
     "Studio": {
-      "n": 123,
+      "n": 124,
       "min": 5000000,
       "max": 9500000,
-      "median": 7000000
+      "median": 7000000.0
     }
   },
   "by_zone": {
@@ -85,10 +85,10 @@
       "median": 8500000
     },
     "Sapphire": {
-      "n": 121,
+      "n": 122,
       "min": 5000000,
       "max": 17000000,
-      "median": 8000000
+      "median": 8000000.0
     },
     "Sola Park": {
       "n": 233,
@@ -111,10 +111,10 @@
       "median": 10000000.0
     },
     "Nhà Nguyên Bản": {
-      "n": 109,
+      "n": 110,
       "min": 5000000,
       "max": 16000000,
-      "median": 8000000
+      "median": 8000000.0
     },
     "Đồ Cơ bản": {
       "n": 249,
@@ -992,10 +992,10 @@
       "zone": "Sapphire",
       "type": "Studio",
       "interior": "Nhà Nguyên Bản",
-      "n": 8,
+      "n": 9,
       "min": 5000000,
       "max": 6000000,
-      "median": 5500000.0
+      "median": 5500000
     },
     {
       "zone": "Sapphire",
