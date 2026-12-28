@@ -5503,6 +5503,22 @@
   "phan_khu": "Sapphire",
   "toa": "S103"
  },
+ "cho-thue-can-ho-1-ngu-sapphire-43m2-ct-1n-951": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.951",
+  "ngay_xuat_hien": "2026-12-28",
+  "phan_khu": "Sapphire",
+  "toa": "S203"
+ },
+ "cho-thue-can-ho-1-ngu-sapphire-43m2-ct-1n-952": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.952",
+  "ngay_xuat_hien": "2026-12-28",
+  "phan_khu": "Sapphire",
+  "toa": "S203"
+ },
  "cho-thue-can-ho-1-ngu-sapphire-43m2-tt-1n-2692": {
   "dien_tich": 43,
   "loai": "1 Ngủ",
@@ -30070,6 +30086,14 @@
   "ngay_xuat_hien": "2026-12-02",
   "phan_khu": "Sapphire",
   "toa": "S302"
+ },
+ "cho-thue-can-ho-studio-sapphire-31m2-ct-stu-1207": {
+  "dien_tich": 31,
+  "loai": "Studio",
+  "ma": "CT.Stu.1207",
+  "ngay_xuat_hien": "2026-12-28",
+  "phan_khu": "Sapphire",
+  "toa": "S105"
  },
  "cho-thue-can-ho-studio-sapphire-31m2-ct-stu-771": {
   "dien_tich": 31,
