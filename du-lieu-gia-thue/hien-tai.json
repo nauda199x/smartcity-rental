@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-28",
   "source": "data.json",
-  "active_count": 671,
+  "active_count": 690,
   "min_sample": 3,
   "overall": {
-    "n": 671,
+    "n": 690,
     "min": 5000000,
     "max": 24000000,
-    "median": 9000000
+    "median": 9000000.0
   },
   "by_type": {
     "1 Ngủ": {
@@ -17,16 +17,16 @@
       "median": 8500000.0
     },
     "1 Ngủ +": {
-      "n": 158,
+      "n": 160,
       "min": 6000000,
       "max": 12000000,
       "median": 8000000.0
     },
     "2 Ngủ": {
-      "n": 184,
+      "n": 189,
       "min": 7000000,
       "max": 16000000,
-      "median": 9500000.0
+      "median": 9500000
     },
     "2 Ngủ +": {
       "n": 109,
@@ -35,13 +35,13 @@
       "median": 10000000
     },
     "3 Ngủ": {
-      "n": 68,
+      "n": 76,
       "min": 9000000,
       "max": 24000000,
-      "median": 12000000.0
+      "median": 11500000.0
     },
     "Studio": {
-      "n": 116,
+      "n": 120,
       "min": 5000000,
       "max": 9500000,
       "median": 6900000.0
@@ -55,7 +55,7 @@
       "median": 9500000
     },
     "Imperia": {
-      "n": 50,
+      "n": 52,
       "min": 6000000,
       "max": 14000000,
       "median": 9000000.0
@@ -85,13 +85,13 @@
       "median": 8500000
     },
     "Sapphire": {
-      "n": 115,
+      "n": 118,
       "min": 5000000,
       "max": 17000000,
-      "median": 8000000
+      "median": 8000000.0
     },
     "Sola Park": {
-      "n": 219,
+      "n": 233,
       "min": 5000000,
       "max": 15000000,
       "median": 8500000
@@ -105,7 +105,7 @@
   },
   "by_interior": {
     "Full nội thất": {
-      "n": 327,
+      "n": 333,
       "min": 5500000,
       "max": 24000000,
       "median": 10000000
@@ -117,10 +117,10 @@
       "median": 8000000.0
     },
     "Đồ Cơ bản": {
-      "n": 236,
+      "n": 249,
       "min": 5000000,
       "max": 16000000,
-      "median": 8500000.0
+      "median": 8500000
     }
   },
   "zone_type_interior": [
@@ -281,10 +281,10 @@
       "zone": "Imperia",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 7,
+      "n": 8,
       "min": 8000000,
       "max": 10500000,
-      "median": 9500000
+      "median": 9250000.0
     },
     {
       "zone": "Imperia",
@@ -362,10 +362,10 @@
       "zone": "Imperia",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 12,
+      "n": 13,
       "min": 6000000,
       "max": 8000000,
-      "median": 7000000.0
+      "median": 7000000
     },
     {
       "zone": "Lumiere",
@@ -886,7 +886,7 @@
       "interior": "Full nội thất",
       "n": 18,
       "min": 7000000,
-      "max": 9200000,
+      "max": 9000000,
       "median": 8050000.0
     },
     {
@@ -983,10 +983,10 @@
       "zone": "Sapphire",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 30,
+      "n": 32,
       "min": 5500000,
       "max": 7500000,
-      "median": 6800000.0
+      "median": 6900000.0
     },
     {
       "zone": "Sapphire",
@@ -1001,10 +1001,10 @@
       "zone": "Sapphire",
       "type": "Studio",
       "interior": "Đồ Cơ bản",
-      "n": 1,
+      "n": 2,
       "min": 5500000,
-      "max": 5500000,
-      "median": 5500000
+      "max": 5700000,
+      "median": 5600000.0
     },
     {
       "zone": "Sola Park",
@@ -1028,19 +1028,19 @@
       "zone": "Sola Park",
       "type": "1 Ngủ +",
       "interior": "Đồ Cơ bản",
-      "n": 53,
+      "n": 54,
       "min": 6000000,
       "max": 8500000,
-      "median": 7000000
+      "median": 7000000.0
     },
     {
       "zone": "Sola Park",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 9,
+      "n": 10,
       "min": 8500000,
       "max": 13000000,
-      "median": 9500000
+      "median": 9750000.0
     },
     {
       "zone": "Sola Park",
@@ -1055,7 +1055,7 @@
       "zone": "Sola Park",
       "type": "2 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 44,
+      "n": 48,
       "min": 7000000,
       "max": 10000000,
       "median": 8500000.0
@@ -1091,10 +1091,10 @@
       "zone": "Sola Park",
       "type": "3 Ngủ",
       "interior": "Full nội thất",
-      "n": 1,
-      "min": 15000000,
+      "n": 2,
+      "min": 12000000,
       "max": 15000000,
-      "median": 15000000
+      "median": 13500000.0
     },
     {
       "zone": "Sola Park",
@@ -1109,10 +1109,10 @@
       "zone": "Sola Park",
       "type": "3 Ngủ",
       "interior": "Đồ Cơ bản",
-      "n": 24,
+      "n": 31,
       "min": 9000000,
       "max": 12000000,
-      "median": 11000000.0
+      "median": 11000000
     },
     {
       "zone": "Sola Park",
