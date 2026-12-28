@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-28",
   "source": "data.json",
-  "active_count": 691,
+  "active_count": 693,
   "min_sample": 3,
   "overall": {
-    "n": 691,
+    "n": 693,
     "min": 5000000,
     "max": 24000000,
     "median": 9000000
@@ -41,18 +41,18 @@
       "median": 12000000.0
     },
     "Studio": {
-      "n": 120,
+      "n": 122,
       "min": 5000000,
       "max": 9500000,
-      "median": 6900000.0
+      "median": 7000000.0
     }
   },
   "by_zone": {
     "Canopy": {
-      "n": 45,
+      "n": 46,
       "min": 5500000,
       "max": 15000000,
-      "median": 9500000
+      "median": 9250000.0
     },
     "Imperia": {
       "n": 53,
@@ -73,10 +73,10 @@
       "median": 11000000.0
     },
     "Miami": {
-      "n": 49,
+      "n": 50,
       "min": 5500000,
       "max": 13200000,
-      "median": 9000000
+      "median": 9000000.0
     },
     "Sakura": {
       "n": 53,
@@ -105,7 +105,7 @@
   },
   "by_interior": {
     "Full nội thất": {
-      "n": 334,
+      "n": 336,
       "min": 5500000,
       "max": 24000000,
       "median": 10000000.0
@@ -254,10 +254,10 @@
       "zone": "Canopy",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 7,
+      "n": 8,
       "min": 7000000,
       "max": 8000000,
-      "median": 7500000
+      "median": 7500000.0
     },
     {
       "zone": "Canopy",
@@ -722,10 +722,10 @@
       "zone": "Miami",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 5,
+      "n": 6,
       "min": 6300000,
       "max": 7500000,
-      "median": 7000000
+      "median": 7000000.0
     },
     {
       "zone": "Miami",
