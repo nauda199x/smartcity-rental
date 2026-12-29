@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-29",
   "source": "data.json",
-  "active_count": 705,
+  "active_count": 708,
   "min_sample": 3,
   "overall": {
-    "n": 705,
+    "n": 708,
     "min": 5000000,
     "max": 24000000,
-    "median": 9000000
+    "median": 9000000.0
   },
   "by_type": {
     "1 Ngủ": {
@@ -17,13 +17,13 @@
       "median": 8500000.0
     },
     "1 Ngủ +": {
-      "n": 167,
+      "n": 168,
       "min": 6300000,
       "max": 12000000,
-      "median": 8000000
+      "median": 8000000.0
     },
     "2 Ngủ": {
-      "n": 191,
+      "n": 193,
       "min": 7000000,
       "max": 16000000,
       "median": 9500000
@@ -85,13 +85,13 @@
       "median": 8500000
     },
     "Sapphire": {
-      "n": 128,
+      "n": 129,
       "min": 5000000,
       "max": 17000000,
-      "median": 8000000.0
+      "median": 8000000
     },
     "Sola Park": {
-      "n": 235,
+      "n": 237,
       "min": 5000000,
       "max": 15000000,
       "median": 8500000
@@ -105,16 +105,16 @@
   },
   "by_interior": {
     "Full nội thất": {
-      "n": 344,
+      "n": 346,
       "min": 5500000,
       "max": 24000000,
       "median": 10000000.0
     },
     "Nhà Nguyên Bản": {
-      "n": 111,
+      "n": 112,
       "min": 5000000,
       "max": 16000000,
-      "median": 8000000
+      "median": 8000000.0
     },
     "Đồ Cơ bản": {
       "n": 250,
@@ -884,10 +884,10 @@
       "zone": "Sapphire",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 22,
+      "n": 23,
       "min": 7000000,
       "max": 9000000,
-      "median": 8300000.0
+      "median": 8100000
     },
     {
       "zone": "Sapphire",
@@ -1037,19 +1037,19 @@
       "zone": "Sola Park",
       "type": "2 Ngủ",
       "interior": "Full nội thất",
-      "n": 10,
+      "n": 11,
       "min": 8500000,
       "max": 13000000,
-      "median": 9750000.0
+      "median": 9500000
     },
     {
       "zone": "Sola Park",
       "type": "2 Ngủ",
       "interior": "Nhà Nguyên Bản",
-      "n": 8,
+      "n": 9,
       "min": 7500000,
       "max": 9500000,
-      "median": 8500000.0
+      "median": 8500000
     },
     {
       "zone": "Sola Park",
