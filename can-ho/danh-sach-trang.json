@@ -5519,6 +5519,30 @@
   "phan_khu": "Sapphire",
   "toa": "S203"
  },
+ "cho-thue-can-ho-1-ngu-sapphire-43m2-ct-1n-953": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.953",
+  "ngay_xuat_hien": "2026-12-29",
+  "phan_khu": "Sapphire",
+  "toa": "S202"
+ },
+ "cho-thue-can-ho-1-ngu-sapphire-43m2-ct-1n-955": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.955",
+  "ngay_xuat_hien": "2026-12-29",
+  "phan_khu": "Sapphire",
+  "toa": "S202"
+ },
+ "cho-thue-can-ho-1-ngu-sapphire-43m2-ct-1n-956": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.956",
+  "ngay_xuat_hien": "2026-12-29",
+  "phan_khu": "Sapphire",
+  "toa": "S302"
+ },
  "cho-thue-can-ho-1-ngu-sapphire-43m2-tt-1n-2692": {
   "dien_tich": 43,
   "loai": "1 Ngủ",
@@ -8766,6 +8790,14 @@
   "ngay_xuat_hien": "2026-12-28",
   "phan_khu": "Sola Park",
   "toa": "G3"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-48m2-ct-1n-954": {
+  "dien_tich": 48,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.954",
+  "ngay_xuat_hien": "2026-12-29",
+  "phan_khu": "Sola Park",
+  "toa": "G2"
  },
  "cho-thue-can-ho-1-ngu-sola-park-48m2-tt-1n-5712": {
   "dien_tich": 48,
@@ -25159,6 +25191,14 @@
   "phan_khu": "Sola Park",
   "toa": "G2"
  },
+ "cho-thue-can-ho-3-ngu-sola-park-75m2-ct-3n-289": {
+  "dien_tich": 75,
+  "loai": "3 Ngủ",
+  "ma": "CT.3N.289",
+  "ngay_xuat_hien": "2026-12-29",
+  "phan_khu": "Sola Park",
+  "toa": "G3"
+ },
  "cho-thue-can-ho-3-ngu-sola-park-75m2-tt-3n-5606": {
   "dien_tich": 75,
   "loai": "3 Ngủ",
@@ -30103,6 +30143,14 @@
   "phan_khu": "Sapphire",
   "toa": "S301"
  },
+ "cho-thue-can-ho-studio-sapphire-31m2-ct-stu-1209": {
+  "dien_tich": 31,
+  "loai": "Studio",
+  "ma": "CT.Stu.1209",
+  "ngay_xuat_hien": "2026-12-29",
+  "phan_khu": "Sapphire",
+  "toa": "S105"
+ },
  "cho-thue-can-ho-studio-sapphire-31m2-ct-stu-771": {
   "dien_tich": 31,
   "loai": "Studio",
@@ -31118,6 +31166,22 @@
   "ngay_xuat_hien": "2026-11-29",
   "phan_khu": "Sapphire",
   "toa": "S4"
+ },
+ "cho-thue-can-ho-studio-sapphire-36m2-ct-stu-1210": {
+  "dien_tich": 36,
+  "loai": "Studio",
+  "ma": "CT.Stu.1210",
+  "ngay_xuat_hien": "2026-12-29",
+  "phan_khu": "Sapphire",
+  "toa": "S201"
+ },
+ "cho-thue-can-ho-studio-sapphire-36m2-ct-stu-1211": {
+  "dien_tich": 36,
+  "loai": "Studio",
+  "ma": "CT.Stu.1211",
+  "ngay_xuat_hien": "2026-12-29",
+  "phan_khu": "Sapphire",
+  "toa": "S201"
  },
  "cho-thue-can-ho-studio-sapphire-36m2-tt-st-6016": {
   "dien_tich": 36,
