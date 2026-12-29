@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-29",
   "source": "data.json",
-  "active_count": 709,
+  "active_count": 710,
   "min_sample": 3,
   "overall": {
-    "n": 709,
+    "n": 710,
     "min": 5000000,
     "max": 24000000,
-    "median": 9000000
+    "median": 9000000.0
   },
   "by_type": {
     "1 Ngủ": {
@@ -17,10 +17,10 @@
       "median": 8500000.0
     },
     "1 Ngủ +": {
-      "n": 169,
+      "n": 170,
       "min": 6300000,
       "max": 12000000,
-      "median": 8000000
+      "median": 8000000.0
     },
     "2 Ngủ": {
       "n": 193,
@@ -91,10 +91,10 @@
       "median": 8000000
     },
     "Sola Park": {
-      "n": 238,
+      "n": 239,
       "min": 5000000,
       "max": 15000000,
-      "median": 8500000.0
+      "median": 8500000
     },
     "Tonkin": {
       "n": 16,
@@ -105,10 +105,10 @@
   },
   "by_interior": {
     "Full nội thất": {
-      "n": 346,
+      "n": 347,
       "min": 5500000,
       "max": 24000000,
-      "median": 10000000.0
+      "median": 10000000
     },
     "Nhà Nguyên Bản": {
       "n": 112,
@@ -1010,10 +1010,10 @@
       "zone": "Sola Park",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 11,
+      "n": 12,
       "min": 7000000,
       "max": 9500000,
-      "median": 8500000
+      "median": 8750000.0
     },
     {
       "zone": "Sola Park",
