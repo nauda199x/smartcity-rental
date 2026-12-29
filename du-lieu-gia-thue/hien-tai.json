@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-29",
   "source": "data.json",
-  "active_count": 715,
+  "active_count": 718,
   "min_sample": 3,
   "overall": {
-    "n": 715,
+    "n": 718,
     "min": 5000000,
     "max": 24000000,
-    "median": 9000000
+    "median": 9000000.0
   },
   "by_type": {
     "1 Ngủ": {
@@ -17,7 +17,7 @@
       "median": 8500000.0
     },
     "1 Ngủ +": {
-      "n": 173,
+      "n": 175,
       "min": 6300000,
       "max": 12000000,
       "median": 8000000
@@ -41,10 +41,10 @@
       "median": 11500000
     },
     "Studio": {
-      "n": 129,
+      "n": 130,
       "min": 5000000,
       "max": 9500000,
-      "median": 7000000
+      "median": 6900000.0
     }
   },
   "by_zone": {
@@ -85,7 +85,7 @@
       "median": 8500000
     },
     "Sapphire": {
-      "n": 132,
+      "n": 134,
       "min": 5000000,
       "max": 17000000,
       "median": 8000000.0
@@ -97,18 +97,18 @@
       "median": 8500000
     },
     "Tonkin": {
-      "n": 17,
+      "n": 18,
       "min": 6500000,
       "max": 15500000,
-      "median": 10000000
+      "median": 9600000.0
     }
   },
   "by_interior": {
     "Full nội thất": {
-      "n": 352,
+      "n": 355,
       "min": 5500000,
       "max": 24000000,
-      "median": 10000000.0
+      "median": 9500000
     },
     "Nhà Nguyên Bản": {
       "n": 112,
@@ -284,7 +284,7 @@
       "n": 8,
       "min": 8500000,
       "max": 10500000,
-      "median": 9250000.0
+      "median": 9000000.0
     },
     {
       "zone": "Imperia",
@@ -884,7 +884,7 @@
       "zone": "Sapphire",
       "type": "1 Ngủ +",
       "interior": "Full nội thất",
-      "n": 25,
+      "n": 27,
       "min": 7000000,
       "max": 9000000,
       "median": 8100000
@@ -1181,10 +1181,10 @@
       "zone": "Tonkin",
       "type": "Studio",
       "interior": "Full nội thất",
-      "n": 4,
+      "n": 5,
       "min": 6500000,
       "max": 7500000,
-      "median": 7000000.0
+      "median": 7000000
     },
     {
       "zone": "Tonkin",
