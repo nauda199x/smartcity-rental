@@ -88,7 +88,7 @@
     "updated": "2026-12-30"
   },
   "cho-thue-1pn-plus-sapphire-smart-city": {
-    "count": 33,
+    "count": 34,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "1 Ngủ +",
@@ -240,7 +240,7 @@
     "updated": "2026-12-30"
   },
   "cho-thue-2pn-sapphire-smart-city": {
-    "count": 21,
+    "count": 22,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "2 Ngủ",
@@ -344,7 +344,7 @@
     "updated": "2026-12-30"
   },
   "cho-thue-studio-masteri-smart-city": {
-    "count": 8,
+    "count": 9,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "Studio",
@@ -368,7 +368,7 @@
     "updated": "2026-12-30"
   },
   "cho-thue-studio-sapphire-smart-city": {
-    "count": 47,
+    "count": 48,
     "created": "2026-08-30",
     "indexable": true,
     "loai": "Studio",
@@ -376,7 +376,7 @@
     "updated": "2026-12-30"
   },
   "cho-thue-studio-tonkin-smart-city": {
-    "count": 6,
+    "count": 7,
     "created": "2026-09-04",
     "indexable": true,
     "loai": "Studio",
