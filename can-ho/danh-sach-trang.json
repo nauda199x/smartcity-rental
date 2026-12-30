@@ -7087,6 +7087,38 @@
   "phan_khu": "Sola Park",
   "toa": "G2"
  },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-966": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.966",
+  "ngay_xuat_hien": "2026-12-30",
+  "phan_khu": "Sola Park",
+  "toa": "G1"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-967": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.967",
+  "ngay_xuat_hien": "2026-12-30",
+  "phan_khu": "Sola Park",
+  "toa": "G1"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-968": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.968",
+  "ngay_xuat_hien": "2026-12-30",
+  "phan_khu": "Sola Park",
+  "toa": "G1"
+ },
+ "cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-969": {
+  "dien_tich": 43,
+  "loai": "1 Ngủ +",
+  "ma": "CT.1N+.969",
+  "ngay_xuat_hien": "2026-12-30",
+  "phan_khu": "Sola Park",
+  "toa": "G1"
+ },
  "cho-thue-can-ho-1-ngu-sola-park-43m2-tt-1n-5614": {
   "dien_tich": 43,
   "loai": "1 Ngủ",
@@ -17435,6 +17467,14 @@
   "dien_tich": 55,
   "loai": "2 Ngủ",
   "ma": "CT.2N1.349",
+  "ngay_xuat_hien": "2026-12-30",
+  "phan_khu": "Sapphire",
+  "toa": "S101"
+ },
+ "cho-thue-can-ho-2-ngu-sapphire-55m2-ct-2n1-350": {
+  "dien_tich": 55,
+  "loai": "2 Ngủ",
+  "ma": "CT.2N1.350",
   "ngay_xuat_hien": "2026-12-30",
   "phan_khu": "Sapphire",
   "toa": "S101"

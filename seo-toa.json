@@ -829,7 +829,7 @@
       "area_max": 62,
       "area_min": 28,
       "code": "S101",
-      "count": 11,
+      "count": 12,
       "data_code": "S101",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -848,6 +848,12 @@
         },
         {
           "count": 2,
+          "name": "2 Ngủ",
+          "price_max": 9000000,
+          "price_min": 8500000
+        },
+        {
+          "count": 2,
           "name": "2 Ngủ +",
           "price_max": 12000000,
           "price_min": 11000000
@@ -857,12 +863,6 @@
           "name": "1 Ngủ +",
           "price_max": 9000000,
           "price_min": 9000000
-        },
-        {
-          "count": 1,
-          "name": "2 Ngủ",
-          "price_max": 8500000,
-          "price_min": 8500000
         }
       ]
     },
