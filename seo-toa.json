@@ -1463,7 +1463,7 @@
       "area_max": 92,
       "area_min": 25,
       "code": "S403",
-      "count": 8,
+      "count": 9,
       "data_code": "S403",
       "district": "Sapphire",
       "first_seen": "2026-09-10",
@@ -1481,9 +1481,9 @@
           "price_min": 6000000
         },
         {
-          "count": 1,
+          "count": 2,
           "name": "1 Ngủ +",
-          "price_max": 8000000,
+          "price_max": 8500000,
           "price_min": 8000000
         },
         {
@@ -1928,7 +1928,7 @@
       "area_max": 83,
       "area_min": 25,
       "code": "TK2",
-      "count": 13,
+      "count": 14,
       "data_code": "TK2",
       "district": "Tonkin",
       "first_seen": "2026-09-10",
@@ -1953,6 +1953,12 @@
         },
         {
           "count": 2,
+          "name": "1 Ngủ",
+          "price_max": 9200000,
+          "price_min": 9000000
+        },
+        {
+          "count": 2,
           "name": "1 Ngủ +",
           "price_max": 10500000,
           "price_min": 8000000
@@ -1962,12 +1968,6 @@
           "name": "3 Ngủ",
           "price_max": 15500000,
           "price_min": 15000000
-        },
-        {
-          "count": 1,
-          "name": "1 Ngủ",
-          "price_max": 9200000,
-          "price_min": 9200000
         }
       ]
     }
