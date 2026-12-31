@@ -278,7 +278,7 @@
       "tower": "S105",
       "type": "Studio",
       "district": "Sapphire",
-      "inbound_pages": 15
+      "inbound_pages": 16
     },
     {
       "url": "/can-ho/cho-thue-can-ho-studio-masteri-29m2-ct-stu-1217/",
@@ -332,7 +332,7 @@
       "tower": "G1",
       "type": "1 Ngủ +",
       "district": "Sola Park",
-      "inbound_pages": 4
+      "inbound_pages": 3
     },
     {
       "url": "/can-ho/cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-968/",
@@ -341,7 +341,7 @@
       "tower": "G1",
       "type": "1 Ngủ +",
       "district": "Sola Park",
-      "inbound_pages": 9
+      "inbound_pages": 10
     },
     {
       "url": "/can-ho/cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-967/",
@@ -350,7 +350,7 @@
       "tower": "G1",
       "type": "1 Ngủ +",
       "district": "Sola Park",
-      "inbound_pages": 14
+      "inbound_pages": 15
     },
     {
       "url": "/can-ho/cho-thue-can-ho-1-ngu-sola-park-43m2-ct-1n-966/",
@@ -368,7 +368,7 @@
       "tower": "S202",
       "type": "1 Ngủ +",
       "district": "Sapphire",
-      "inbound_pages": 13
+      "inbound_pages": 14
     },
     {
       "url": "/can-ho/cho-thue-can-ho-1-ngu-sapphire-37m2-ct-1n-268/",
@@ -422,7 +422,7 @@
       "tower": "S105",
       "type": "Studio",
       "district": "Sapphire",
-      "inbound_pages": 15
+      "inbound_pages": 16
     }
   ],
   "district_inventory": {
