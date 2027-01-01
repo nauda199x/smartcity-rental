@@ -147,9 +147,9 @@
       "type": "1 Ngủ",
       "interior": "Đồ Cơ bản",
       "n": 1,
-      "min": 7200000,
-      "max": 7200000,
-      "median": 7200000
+      "min": 6500000,
+      "max": 6500000,
+      "median": 6500000
     },
     {
       "zone": "Canopy",

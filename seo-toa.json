@@ -1750,8 +1750,8 @@
         {
           "count": 2,
           "name": "1 Ngủ",
-          "price_max": 7200000,
-          "price_min": 7000000
+          "price_max": 7000000,
+          "price_min": 6500000
         },
         {
           "count": 2,
